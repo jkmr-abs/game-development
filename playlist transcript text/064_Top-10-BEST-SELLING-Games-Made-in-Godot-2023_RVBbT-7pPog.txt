@@ -1,0 +1,31 @@
+Title: Top 10 BEST SELLING Games Made in Godot 2023
+Playlist index: 64
+URL: https://www.youtube.com/watch?v=RVBbT-7pPog
+Segments: 23
+Source: Local automatic transcription of supplied MP3
+Audio duration: 5:24 (324.3 seconds)
+Notes: Timestamps mark approximate excerpt starts; automatic wording may contain errors.
+
+[0:00] Some people think that games made in Godot are not popular enough to make actual money. But there are plenty of Godot games that have made some serious dough. These are the top 10 best-selling games made in the Godot engine. Endoparasitic starts like most games do, with you having three limbs ripped off and having to move with one arm. Infected by a deadly parasite, you must save your research facility. Drag yourself through the corridors of a secret research lab on a remote asteroid. Fight off mutated monsters and use various vaccines to stave off the parasite.
+[0:36] Despite having lots to manage, everything can be done with the mouse. You only have one arm anyway. Solve puzzles, stay hidden, fight bosses, and most importantly, stay alive. Number nine. If you like your games with a mix of NAND gates and CPU architectures, then check out Turing Complete. Described as a way to learn how CPUs work, Turing Complete challenges you with a series of puzzles that guides you from the use of NAND gates to arithmetic, memory, and CPUs. Learn how if statements, loops, and functions work in assembly and hardware.
+[1:11] Become a better game developer by playing a game. Master your technique, execute flashy combos and outsmart opponents across the world frame by frame.
+[1:22] In YOMI Hustle, you can choreograph epic fight scenes with friends online. Take control of an overpowered fighter and use the power of precognition to plan out every move. No training mode needed.
+[1:34] take on the world, battle in a fight to the death, or choreograph a dance of fists and blades. You must train the skill to read your opponent's mind before he can enter yours.
+[1:45] Luck Be a Landlord is a roguelike deck builder about using a slot machine to earn rent money and defeat capitalism. And though the game does not contain any real
+[1:57] If you don't contain any real-world currency gambling or microtransactions, you'll feel like you're in Vegas as you try to beat your landlord. With plenty of symbols and items, there are tons of interesting strategies to try.
+[2:08] Try. Test your luck with Luck Be a Landlord. Slay hordes of terrifying monsters in this survival roguelite. Descend into the Halls of Torment.
+[2:19] where the Lords of the Underworld await you. Treasures, magic trinkets, and a growing cast of heroes will grant you the power
+[2:26] to vanquish the horrors from beyond. How long can you survive? Check out Halls of Torment on Steam.
+[2:39] free thinking and investigation reign. Dive into 12 eerie deaths spanning 50 years intricately linked.
+[2:46] linked. Piece together clues, form theories, and expose the shocking truth. Reconstruct scenes and deduce suspects, motives,
+[2:53] and murder weapons. Delve into the enigma of the golden idol and the treachery surrounding it. Get ready for an immersive detective adventure like no other. At number 4 is a monster collecting game built in an open world RPG. In Cassette Beasts, you can find and collect monsters to use during turn-based battles. Combine any two monsters using the fusion system to create unique powerful monsters. You've come to a remote island inhabited by strange creatures
+[3:28] that you can record using your trusty cassette tapes. With a deep battle system to master, you'll explore a rich world, solve puzzles, and locate dungeons. But you don't
+[3:39] have to fight alone. Form friendships with a diverse cast of companions as you build a strong team. You can wishlist and play the demo right now on Steam.
+[3:50] Defend against waves of alien attackers in this roguelike survival miner game. Dig for resources and choose from powerful upgrade paths
+[4:00] but manage your time wisely. Will you have enough time to go a little deeper in the mine, or should you go back and defend your dome from oncoming alien attackers? Balance your defenses against air and ground attacks
+[4:12] and take control when needed to defeat the alien scum. You can buy Dome Keeper right now on Steam.
+[4:24] set in the hardcore gig economy of corporate liquidations. You're an emotionally dead combat substance fueled front of Cruelty Squad. A depraved subsidiary company tasked with performing what
+[4:35] company tasked with performing wetworks for its host conglomerate. Will you make the corporate arched demoness proud or succumb to better tears of failure? Cruelty Squad has gained a strong cult following and has
+[4:47] performed strongly when it comes to sales. If you haven't checked out Brotato yet, do yourself a favor and head over to the Steam page. It's one of the most successful titles
+[4:59] made in the Godot engine. Brotato is a top-down arena shooter roguelite where you play as a potato, wielding up to six weapons to fight off hordes of aliens. Why are you a potato?
+[5:11] Why are they aliens? It doesn't matter because it's so much fun to play. With hundreds of weapons and items to choose from and dozens of characters to customize your runs, you'll be mashing the alien horde for hours on end.
