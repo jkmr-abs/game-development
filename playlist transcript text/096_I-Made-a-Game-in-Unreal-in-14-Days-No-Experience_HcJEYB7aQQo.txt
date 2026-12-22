@@ -1,0 +1,303 @@
+Title: I Made a Game in Unreal in 14 Days... (No Experience)
+Playlist index: 96
+URL: https://www.youtube.com/watch?v=HcJEYB7aQQo
+Segments: 263
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: The dream and the plan
+[0:00] I don't know if you guys know this about me, but I like video games kind of a lot and I think I want to start making my
+[0:08] own. Don't worry, the YouTube channel is not going anywhere. YouTube will always remain king. I love making funny, informative videos the most. And even during this process while making games
+[0:17] for 2 weeks, I started to like really miss making videos. But making games is something that I really want to invest my time in on the side. And I'm not
+[0:24] trying to start like a large scale studio right away. I'm not trying to put the cart in front of the horse. I don't I don't even have a cart. I'm just a horse with a YouTube channel. That being said, if this horse continues to
+[0:33] flourish on YouTube and get a bunch of views, then I might want to start looking for a cart with a couple of game devs to pull around. This analogy is weird. I've also noticed while making
+[0:41] videos about video games, there is a couple of pain points that I keep running across, which is as I'm critiquing developers work, I feel a little bit of guilt about the fact that
+[0:50] I don't participate in this medium. I don't make video games. And I'm not saying that you need to make video games to have a good opinion about them. You don't need to make your own wine to be a
+[0:58] somo. Yes, I know a little bit of French. You don't need to step on grapes to know that the wine tastes good. But I bet if you stepped on them grapes, you
+[1:05] would have a broader, better understanding of what goes into it. So before we talk about my attempt to learn Unreal in 2 weeks, I do want to bring up
+[1:12] kind of like a dream thing for mainly my subscribers. So if you don't really care or if you're new to the channel, you can just skip to this part in the video where I actually like start the process.
+
+## Chapter 2: Why create a game studio
+[1:21] The main reason why I want to make games is selfishly, conceitedly, I think I have really good ideas for video games.
+[1:28] And I also feel like I've gathered like a lot of random tool sets in my life that kind of feel like it's building towards this. I was a graphic designer for 9 years. I didn't go to college. I
+[1:36] worked in teams pretty much that entire career. I've played thousands and thousands of hours of video games and I clearly love them. And now the craziest
+[1:44] thing is I make a living talking about what's good and bad about them. I think I'm a decent communicator. I'm working really hard on that listening part.
+[1:50] We'll get there. I've been drawing since I was five. Mainly want to be concept art and creating videos has taught me so much with just like the deep process from beginning to end, from conceptualization to like final product.
+[2:01] It's taught me how to like follow my instinct and where to cut the fat in a video. Even if I really love something, you just you can just feel that it's not working. And most importantly, every day
+[2:09] that I've thought about realistically making a game studio and making my own games, I'm extremely excited and passionate about it. like I really
+[2:17] really want to do this. I also have you guys, my subscribers, my audience. If I'm developing a game, I can have you guys test it and give me feedback about
+[2:25] it. And you guys are an audience that hopefully if I were to launch a game, you would also buy it. Or maybe that's helping me with like a GoFundMe if I don't want to get a publisher and we just like raise the money ourselves.
+[2:35] It's a lot to think of. It's a big dream and it's going to take time. So, you might be wondering, what kind of video games would I want to make? And I thought really hard about this and kept
+
+## Chapter 3: Game concepts and vision
+[2:42] it pretty high level, which is I want to make thirdp person co-op, not turn-based, no offense, Ballersgate, adventure games. I know that might sound
+[2:50] kind of open-ended, but that's intentional. I don't want to like shut down different ideas. I want to have people comfortably collaborate in the early stages. The main inspirations for
+[2:58] the game would be games like Valheim and Risk of Rain 2, both made by very small teams. I think Risk of Rain 2 was made by three people, Valheim by five. And I
+[3:07] want to be realistic here. I'm not trying to make the next Skyrim right away. Even Valheim, I think, is way too big of an idea for like our first game.
+[3:13] High level, I picture that the studio would make like two overwhelmingly positive reviewed Steam games at first.
+[3:19] Then we take a big swing for our third game where maybe we try like the balls type game that I was talking about in my Banner Lord video. I just want to
+[3:26] underpromise and overd deliver and learn a million different lessons while making our first couple of games. Then we can really go for it and just like shatter
+[3:34] the entire video game landscape with our unbelievable game. Like I said, this is going to take a long time. This is going to take years. And that's the reason that I want to start now. I'm 27. I
+
+## Chapter 4: Finding collaborators
+[3:43] turned 28 in a month. And before I'm 30, I want to get this game studio started.
+[3:48] And yes, I do have a name for the studio that we will reveal once we're working on our first project that we can announce. Also, if this idea and concept
+[3:56] like genuinely excites you and you wouldn't hate working with me, I'm actually going to set up an email so you guys can reach out to me cuz I'm
+[4:03] definitely interested in working with people. send me an email at jackstherstudio@gmail.com.
+[4:08] I think the first people I would need to bring on board is somebody that really knows Unreal Engine, just like a general game developer. And the next person
+[4:16] would be somebody that's a really good 3D modeler. If you're one of those two things and have experience, definitely send me an email. But if you're not, but
+[4:23] you're just still super excited about this idea and want to get involved, still send me an email and tell me about what you're feeling and what you want to
+[4:30] do. Something about the studio is like if it ends up being something where like people can come and work and have like full-time salaries and stuff, I want
+[4:38] every single person there to be thrilled to be working at the studio. I want people to love the work that they do and really feel like they're a part of
+[4:46] building something that is actually going to have an impact in the world.
+[4:49] That's something that I feel like was missing my entire graphic design career.
+[4:52] Also, I can offer you no money at the beginning of this. This is a free endeavor. I'm just surviving on YouTube
+[5:00] right now. I've just recently started my second life and taxes are coming up, which yes, I know I should do them quarterly, whatever. Who knows? This
+[5:08] might just cut my whole YouTube career off at the knees. The other reason why I want to start now is because there is no better time in history to learn game
+
+## Chapter 5: Why learn game design now
+[5:16] design. Indie games are blowing AAA games out of the water. Like, didn't like Lethal Company out sell Call of Duty for like months? That game was made
+[5:23] by one guy. Virtually all the software to make these games now is free. Unreal Engine, GDAU, Blender, uh, Casketer, all the software is free for us to use.
+[5:33] There's hundreds of hours of free tutorials on YouTube. And things inside the engines themselves are getting so accessible. Like in Unreal, you you don't even need to know like technical
+[5:41] code anymore. You just need to know the visual sc uh scripting blueprint method, which I got to say is a little oversold as being like super easy to understand.
+[5:48] It's still hard if you don't know code, but it is much more easy to learn than having to learn like a whole coding language from the ground up. It's just
+[5:56] crazy when you listen to like old game devs talk about learning code. Like Todd Howard building his first games on the Apple 2, which is basically making a game on the freaking Fallout 3 terminal.
+[6:04] And if you're not an artist, like there's so much free assets out there now and like good cheap assets online in the Unreal marketplace. Like in
+[6:11] Quickixel Bridge, you have all their free mega scans of like everything you can picture outside, leaves, trees,
+[6:18] rocks, grass, like everything. There's just no excuse to find to not get into game design today. So, I did. And I
+[6:27] spent the last two weeks trying to figure this thing out.
+[6:31] All right, so let's get into it. First of all, I want to say if you're a real game designer and you're actually watching this video, if you have any tips or constructive criticism on how I
+[6:40] learned things or advice for newbies that are getting into this, your comments are more than welcome and appreciated. Comment down below. My plan for the two weeks was constant exposure.
+
+## Chapter 6: Starting Unreal Engine
+[6:49] Unreal Engine is an intimidating program and I just wanted to live in it for 2 weeks straight. And by the way, any tutorials that I found really useful, I'm going to include in the link in the
+[6:57] description. There should be a bunch of them. And I began where most of us do, which is going straight to the master of Unreal Sensei.
+[7:05] This 5hour long tutorial is the most viewed learning Unreal video out there and it's for good reason. This is a beast of a video with a ton of great information and the teacher is amazing.
+[7:16] Full transparency, I actually watched this Unreal Sensei video last year at some point, but I feel like I've kind of forgotten most of it. So, I started with it on this journey of making my own game and my descent into madness.
+[7:28] The first thing I did was I wrote out a list of what I could realistically do in a matter of two weeks as a complete newbie. So, I came up with make a
+[7:36] third-p person world, make a small environment, have grass, trees, etc. Maybe add fog if we're feeling crazy.
+[7:41] Create a Viking character or just have a character in Unreal Engine work.
+[7:45] Possibly create a physics ponytail because physics rule and so do ponytails. Create an enemy. Implement those characters. Create an axe. Have
+[7:52] swing animations like a top and a swipe chop. Keep combat simple. have a damage system. But that's the whole list. I think I could do that in two weeks,
+[8:01] right? I started Unreal Sensei's video and a lot of the basics kind of came back to me pretty quick. Like you can set up the lighting system in a game and
+[8:08] just feel like a god right away. Just commanding the sun with a simple hotkey.
+[8:13] circle of life
+[8:17] [Applause]
+[8:18] and it moves.
+[8:20] In that tutorial, you're also introduced to Quixle Bridge that has a bunch of mega scans, which are basically super highquality assets that you can import into your game free of charge. And this
+
+## Chapter 7: Overcoming initial struggles
+[8:28] is also my introduction to my first problem, which I'm just going to call overdownloading. Basically, while learning something, they would teach you about like how to import a certain
+[8:37] asset, and I'll be like, I got it. And then instead of like the tutorial saying download three or four and just get started, I would be like, let me go
+[8:44] download everything that would possibly be in my world and just spending hours in Quixlebridge getting every single asset that I think I'll ever need when
+[8:51] I'm trying to make this tiny little game. I you just heard my list. In reality, I should have just gotten two or three and just kept it moving. I finished up my first day cruising
+[9:00] through the tutorial until I realized that I kind of wanted to get a different volutric clouds and skybox in the background. But here is where my second
+[9:07] problem, my second big personal issue comes into play, which is as soon as I started to look up a tutorial on YouTube about this, the recommended page on
+[9:14] YouTube for an ADD, possibly I've never been diagnosed brain of mine gets so distracted at looking at anything on the recommended page. It's an absolute war
+[9:23] zone fighting for my attention. Of course, I want to see Mark Rebier's apartment. Get the out of bed, [ __ ] Go.
+[9:30] [Music]
+[9:31] I kept watching the Unreal Sensei video and once you got to like putting into mountains, for some reason my brain was like, "Some fog will look good on them mountains." And I'm pretty sure I saw a
+[9:39] tutorial about that. So I went to YouTube and immediately got distracted again and watched a 15-minute long video on black holes from Epic Space Man. Go watch it. It is actually so awesome.
+[9:48] Then I watched a video about Biden being an NPC from Skyrim.
+[9:52] Hello. Then I watched a girl get 5 million views for a cat slightly grazing her breasts.
+[10:00] Oh, that's awesome. I love putting in so much effort into my videos. And then I watched about 20 more videos after that and then played a couple of games at TFT
+[10:08] because apparently I play that now. Then I decided I was exhausted from all that work and decided to take a break. Then I came back and then I finished up Unreal Sensei's tutorial.
+[10:16] Pat yourself on the back since this was a lot of work.
+[10:18] And then I called it a day. I had finished Unreal Sensei's tutorial, but like I said, I did it last year, so I didn't implement all of the stuff that he did. So, by day three, I had a floor.
+
+## Chapter 8: Fixing world textures
+[10:31] So, I decided to actually start doing his tutorial and added in some mountains. Then, I added a plugin called Interactive World, which is actually like a super awesome plugin that can
+[10:39] make your game look super AAA. It can make you have like mud footprints and like push things around in the snow. And most importantly, it has interactive foliage that your character can touch that I was about to put down.
+[10:48] Unfortunately, the guy doesn't really explain that well how to put it into your game. And apparently he just made this plugin cuz he was trying to find a job. But it's a pretty popular plugin.
+[10:58] So I decided to look up some tutorials on it. And this is the third problem that I've run into. There's like no proper tutorials on this plugin. And I'm
+[11:05] not blaming the plugin. I'm actually talking about Unreal Engine 5 in general is such a new software. Unreal Engine 5 specifically, that there's actually a
+[11:13] lot of missing tutorials out there. I tried to find a lot of stuff on interactive foliage and just like any way that it could be implemented. And I got sent down a bunch of different
+[11:22] rabbit holes with a lot of errors and things not working properly.
+[11:26] Yeah, I wasn't thinking about foliage that you can pick up. I was talking about fi that you could push around. I just want to put this out there. If you
+[11:33] really know game design and Unreal Engine 5, you could start a huge channel and make a ton of money explaining this stuff to people on YouTube. So,
+[11:40] something that I recognized early on and was just like blatantly obvious and disgusting was the grid lines and texture repetition on my floor. And I
+[11:49] wanted to solve this before putting in foliage. And I knew that there was a way to solve this. So, I went to YouTube, got distracted again because I saw that Shane Gillis is hosting SNL in February.
+[11:57] If I ever get on SNL, I will butt Dwire.
+[12:00] I'll be like live from my mouth this [ __ ] gun.
+[12:02] Then I started watching some tutorials on how to fix the grass. I thought it was going to be like a onebutton solution, but next thing I know, I'm like studying micro and macro variations
+[12:11] and textures in the red channel of the result of the micro variation blend to drive a transition between the two variations.
+[12:18] And when I thought I had it figured out, I tried implementing it into the game, but what do you know? On like the last step, it just doesn't work for some reason.
+[12:26] Nothing [ __ ] changed. That has happened to me a lot in Unreal Engine.
+[12:31] that kind of stuff and stuff like I follow a tutorial to a t but for some reason a tool shows up on their screen and it doesn't show up on mine. The
+[12:39] texture repetition problem would just not go away. I tried to fix this for a while. I tried to fix this for hours. I
+[12:46] tried to fix this for the next two full days. On day five, I finally found a solution.
+[12:53] Turns out I should have done Unreal Sensei's tutorial because his auto landscape brush comes with a feature that's called cellbombing that basically
+[13:00] takes any natural texture and completely randomizes it on textures and seamlessly makes it so it all combines together so
+[13:07] all the grid lines disappear. You can't do this with like a brick texture because it cuts it up, but with any natural asset, it works extremely well.
+[13:14] I tossed the material onto my grass and started painting and things were starting to look pretty dang good.
+[13:19] Pretty dang good for just a floor by day five. At this time, I was frustrated that I was still walking around as like the normal mannequin, and I wanted to
+
+## Chapter 9: Adding a metahuman
+[13:26] start adding in my own character. And I'd heard about Metahuman, and I was wondering like, does that actually apply to a little indie game dev like this?
+[13:32] And so, I decided to give it a shot. And yes, Metahuman is freaking awesome. I'm surprised that you make your character through like a browser. It seems pretty
+[13:40] intense for that. But, I loved making my character. It's super intuitive and easy to learn. I made my character in like under an hour, and that's me being a
+[13:47] total nut job when it comes to creating characters. I love the character that I made and he's just chalk full of detail and like Blizzard cinematic level ready.
+[13:54] I wasn't sure how much my game would need this level of detail. So, I put him into a game which is, you know, you have to go look up another tutorial about how to do that cuz nothing explains it. Put
+[14:03] him into my game doing a simple retargeting method and that seemed to work pretty well actually. Look at that.
+[14:07] I got him walking around in the sunlight. It's beautiful. He looks a little blurry from where the camera's at, but this felt very awesome. It felt awesome to actually start progressing
+[14:15] into making a game. I actually got to talk about that for a second, which is progress in making a game because I definitely didn't give myself enough of
+[14:23] this early on. And I started becoming extremely discouraged at this point for what I had made so far, which was a flaw. It was my fault. It was my
+[14:31] arrogance and perfectionism that got in the way and wanted to skip ahead to exactly what I wanted to put into the game and make sure it's perfect before moving on to the next step. when you're
+[14:40] learning something and I got to get better at this. When I'm learning something, I got to get better at realizing when to move on. Things are definitely not going to be perfect when
+[14:48] you get started. And if you start fixating on these small little issues, you're going to go down rabbit holes just like me for hours and hours. It makes you feel like you're wasting your
+[14:55] time. Even though in the end, I don't think you really are, but it will feel discouraging. If I had just followed a tutorial again, like Gorka's first game,
+[15:03] I would have felt so much more satisfied and encouraged because of how much I could have progressed with just a little bit of guidance.
+[15:11] So, I found the updated version of Unreal Sensei's landscape brush and started implementing it into the game. I also started watching the part of his tutorial going over virtual textures,
+[15:18] which is basically putting textures on your assets that blend into the landscape below it. I hugged Ralphie for some muchneeded comfort in my journey so far. And little did I know that I was about to start losing my mind.
+
+## Chapter 10: Rabbit holes and plug-ins
+[15:31] I started watching some Prismatica dev videos, which are really great. He's a phenomenal presenter and he has a lot of videos and now his own plug-in on interactivity in game worlds and I
+[15:40] wanted to know more about it. So I started watching a bunch of his videos.
+[15:43] His stuff is pretty high level and I came into my next mistake that I made which is trying to understand information like I'm drinking water out
+[15:51] of a fire hose. Prismatica is providing great information, but a noob like me does not need to be this into the weeds yet. Which once again I am at the level of just having a floor.
+[16:05] I watched a bunch of his videos and then I end up just calling it a day, completing our first week. There's no way I can make a game in just a week. I
+[16:13] started the day deciding to start over and actually use the updated landscape brush effectively this time. Then I got distracted and watched Dene Villanu
+[16:20] interview Christopher Nolan, which was extremely interesting. Those guys are masters of the craft. I was about to start laying down some foliage, but then I thought, wait, what if I just go back
+[16:29] to Prismatica Dev's videos and just buy his plugin for his interactive world and just throw it into my game. I know how to do that, right? So, I bought it and
+[16:37] then I joined his Discord. Then, I started looking at like the people that have been using this and it's it's crazy the results that people are getting from
+[16:44] using this plugin. It's awesome. I started watching the tutorials on how to put it into your own game, but it's not a straightforward process. So, as a newbie, I just got kind of overwhelmed
+[16:53] and ended up just putting it off to the side, saying, "I'll figure it out later after I'm not making a video about how to make a game in 2 weeks." After that, for some reason, I watched my favorite
+[17:00] scene from Nodding Hill, which is, I guess, how I felt after scrapping all my work so far, which was just a floor.
+
+## Chapter 11: Debugging technical issues
+[17:07] Then I kept over downloading, but eventually I started downloading trees, which is a big step. And after that, I ended up going plug-in shopping for some
+[17:14] reason, which I will say there is one good thing that came out of this, and that is if you're willing to spend money, the best bane for your buck, I think universally, tell me if I'm wrong
+[17:23] or not, but is a thing called UDS, ultra dynamic skies. And I wasn't going to spend any money for this video, but come on, man. I I hadn't gotten anything
+[17:30] done. It's crazy. It adds any weather effect you can possibly think of into your game seamlessly. And it's highly customizable whether it's rain, snow,
+[17:39] thunderstorm, dust storm, sandstorm, lightning, clouds, different skies, aurora borealis, aurora bor. Like I
+[17:46] said, I speak French. Whatever the northern lights, stars, and everything is just so high quality. Most of the things have sounds included. And with everything that I put into the game, it seemed to perform actually really well.
+[17:57] This plugin that I paid money for really made me feel like I was starting to get somewhere, especially with those trees.
+[18:02] Look at those trees. That's not just a floor, that's a forest. But of course, for whatever reason, it just didn't work. Whenever I started actually
+[18:10] playing the game, the UDS would just turn off on this game alone. I tried it on another project. Worked fine. Then I started going over to a rock texture and
+[18:17] for some reason it had a bunch of black squares all over it. I don't know why the hell that happened, but I had to fix that, too. I started to fix it, and then I eventually just got a headache and
+[18:25] went to bed. I started day eight scrapping my world again because UDS and theing rock textures wouldn't work. I
+
+## Chapter 12: Virtual texture crisis
+[18:33] started making the game just using Unreal Sensei's principles. I started laying down some mountains. Definitely started over downloading again, but this time it's it's for a reason. It's
+[18:41] because I'm going to make the game this time. I've only got a week left. But I actually made a landscape that I legitimately liked. I started making progress until I decided to start
+[18:50] working on the virtual textures. So, I was trying to get my assets to just melt into the floor and match the landscape they were above. I added in the two
+[18:58] runtime virtual textures that you need to incorporate it. And boom, 90% of my landscape disappeared. I do not know
+[19:05] why. I still don't know why. If you know why, please, for the love of God, tell me. This is where I started to crack.
+[19:13] Why? Why? Why? Why? How? Why? What? What? Why? How? Why?
+[19:22] What?
+[19:23] Why? Like literally like everything works fine. Even to the point where I can do this this like next step, whatever. I'm like, "Oh, great. It works.
+[19:32] It's like great. Awesome. This makes my [ __ ] bump blood boil, man.
+[19:40] Why? Luckily, I had Ralphie beside me who was able to comfort me in my moments of absolute sheer rage. I tried to fix
+[19:47] it for hours on end. I Googled everything. Like, just give me something. Unreal's Google sucks [ __ ]
+[19:55] [ __ ] There's never a solution. What the [ __ ] I looked at Unreal discussion forums. I even I'm pretty sure have like joined an Unreal Discord and asked if anybody could help me with this problem.
+[20:04] Nobody got back to me and I just said, "Fuck it. I have to leave." I had to go out that night.
+
+## Chapter 13: Starting over and inspiration
+[20:11] Started day nine thinking, "I need a clean slate." I was running out of time to make a game. So, I was like, "Okay, I should just follow a big tutorial and take a
+[20:20] game from start to finish, then customize from there and make it my own." Get out of town. Jordan Peterson interviewed more plates, more dates,
+[20:27] Derek. Then I was like, well, if I'm going to do that, I should probably make my own character first. That's a stupid idea, Jack. So, I started drawing my
+[20:34] own. I started looking at references. My favorite place to go is Art Station.
+[20:38] It's I love Art Station. It's crazy what will inspire you. Like, I found this one image that I found to be so intriguing and it made me start thinking of a smaller game that I could make kind of
+[20:46] based around the concept of what I felt in this image. It's funny cuz this is like a fairly futuristic looking setting and I wanted to go more medieval. But I like love things like the setting. I was
+[20:55] thinking about like a storm and a foggy kind of setting and I could easily make that with UDS. And I like that beacon looking thing where the ground looks really healthy around it. And it made me
+[21:04] start thinking about what the actual game part of the game would be. Like what if you're a winter Viking with a two-handed hammer and you're caught in a blizzard and all you see is this vague
+[21:12] beacon of light in the distance. And once you get to it, you realize it's like this giant green glowing rock with grass around it. And if you smash it with your hammer, the rock crumbles and
+[21:20] it heals you and the grass around you dies. But in the distance, another glow appears and you have to go to that one next. But on your way to that one, ice
+[21:28] cannibal things start coming out and trying to kill you on your way to it.
+[21:31] And every time you get to a new beacon, the journey to the next one becomes harder and harder until you get to the 10th one and you like, I don't know, ascend to a Valhalla or something like that. Seems simple enough, right? Right?
+[21:42] Wrong. Wrong. I had a floor at this point. I can't make this in a week. But I decided it was worth a shot. I ended up starting to make my character in
+[21:50] Blender, another program that I had little to no experience in. I also discovered that you could download 3D models from SketchFab at this point, and
+[21:58] started over downloading like crazy on all the characters that were going to be in my small game.
+[22:05] It was 10 days into making my game, and I had gotten virtually nowhere. For some reason, I was still optimistic in an
+[22:14] insane kind of way. Today is the day I make a video game. Something you can
+
+## Chapter 14: Animating in cascadeur
+[22:20] play. From the fateful day when stinking bits of slime first crawled from the sea and shouted to the cold stars, "I am
+[22:29] man." Our greatest dread has always been the knowledge of our own morality. But tonight we shall hurl the gauntlets of
+[22:37] science into the frightful face of death itself. Tonight we shall ascend into the heavens. We shall mock the earthquake.
+[22:46] We shall command the thunders and penetrate into the very womb of imperous nature herself.
+[22:54] And we'll be able to play it. It's uh it's going to be a fun time. I got a zombie mesh and put them into Miximo, which is a place where you can get free animations and characters from. And I
+[23:01] ended up getting a bunch of different animations for this zombie that, spoiler alert, I never used and over downloaded the crap out of them for hours. But I
+[23:09] also found on SketchFab my character, the character that I would want to play as. Unfortunately, he had a bunch of like weapons on the side. So, I had to figure out in Blender how to be able to
+[23:18] take those off. And I actually managed to do this. And then I ended up finding a free program called Acurig that automatically rigs your characters once
+[23:25] you have a few points set up. And that seemed to work. I'm not sure how well Acurig works with Unreal, but it did allow me to get an FBX file where I
+[23:32] could put into Cascader to make my own idle animation and walking animation.
+[23:41] Oh boy. Oh, I suck.
+
+## Chapter 15: Creating custom animations
+[23:46] And this begins day 11, which I worked on this game for 15 hours straight from the moment I woke up to basically the
+[23:54] moment I fell asleep. I put my character into Cascader and it looked good. I made an idle animation and it worked. That's
+[24:01] o sick, bro. But I also realized that the cloak was going to be an issue not moving properly and stuff. So, I decided to take it off. One problem there,
+[24:09] though. Taking off the cloak for this character also takes off his head. So, I made a new head and figured out how to gorilla glue it on top of this model in
+[24:17] Blender. I re-rigged it and put it back into cascader to do my walk animation.
+[24:21] And I started realizing if I'm going to like walk and make an idle animation for this guy, he should also be holding something since I want a two-handed hammer. Unfortunately, to put your
+[24:29] weapon in your game in Cascader, that's a paid part of Cascader. So, I was just going to have to eyeball it. And the way I was going to eyeball it is to use
+[24:36] reference. How do you get reference for free? You just do it yourself. As cringey as it sounds, I asked my girlfriend to film me standing and
+[24:44] walking around and even sprinting like I was in a video game.
+[24:49] So, I got to do an idle, walk, run, sprint, slash, like three different slashes. Okay.
+[24:58] This is so [ __ ] cringe. Here we go. Jump. I need to jump. You do? Oh gosh. I went too under the fan.
+[25:06] Yeah. Come on. Front idle. Got it.
+[25:14] Side. Same one. That was a sneezing animation.
+[25:22] [Music]
+[25:24] And you can stop.
+[25:30] I think everyone looks bad when they run. Are we bats?
+[25:33] Everyone knows he's dorky. Are you watching me?
+[25:39] Stop swinging
+[25:42] [Music]
+[25:45] [ __ ] back straight like this. Swimming. That's adorable.
+[25:50] Also, while getting these poses, I put a freaking hole in the wall.
+[25:53] Now, slash is going to be holding like this. Whoa.
+[26:01] Did you dent the wall? That's okay.
+[26:04] But this was actually really useful. I also needed a weapon, which I ended up for some reason not choosing a hammer cuz I guess I couldn't find one. And I
+[26:12] used a dragon glass battle axe. I got to work on my walk cycle. And Cascador is awesome. It's so intuitive and really fun to use. And there's even like AI
+[26:20] capabilities to make things look super realistic. And I think the walk I made, as crippled as it looks, kind of fits the vibe I was looking for, but also makes me concerned about that reference
+[26:29] was my walk. I had the walk cycle, but the big test was if this is actually going to work in my game. And fortunately, thank the Lord, it actually
+[26:37] somehow worked. And I even got a battle hacks to like get into my hands. It all came together. I did discover that this animation process was actually like kind
+[26:45] of my favorite process so far, which is a good sign because you have to add in a lot of animations into games. Then I tried to get the cape physics to work
+[26:52] and that was just a process. And another thing that there's just not a lot of like efficient tutorials on in on YouTube for Unreal Engine 5. It just I just could not get this thing to work.
+[27:02] But let's not focus on that. I actually got my guy to walk around and hold an axe and look cool. It was the first day
+[27:09] where I fell asleep a little proud of myself. It's crazy that I'm actually doing this. This is wild.
+
+## Chapter 16: Final development push
+[27:17] Day 12 began with surprise surprise over downloading once again. I wanted a new character without a cape this time and a Thompson for some reason cuz it was my
+[27:26] favorite looking gun. I ended up finding a character that matched the Thompson and the setting that I was kind of like thinking and manipulating the game in my head. But again, I got to the physics
+[27:34] part and he just kept exploding like a hot air balloon and just it just didn't work and that was a waste of a day. Day
+[27:41] 13, the day before my last. I started the day by talking directly to the camera and getting some stuff off my chest. So, I've been going crazy the
+[27:48] past few days because I can't seem to get anywhere because I keep getting sidetracked on these things that are important to me, but I end up not making
+[27:55] an actual playable experience. I would argue I haven't played a playable experience this entire time. So, today we're going to go through a tutorial that is strictly just making a game.
+[28:07] It's five hours long and I think I'll learn a lot and I think I'll actually have something to play. So that was the
+[28:14] plan. Just finish this one tutorial. So at least I have something to show. But first, I know that tutorial doesn't cover how to put your own character into the game. So I got to do it. So I wanted
+[28:23] to simply add my own, which is a bad idea. Surprisingly, I actually got a character into the game. Changed some colors on him and he looked pretty
+[28:31] decent moving around besides the oxygen tank on the back that looked like a wet black hot dog moving around. I followed this tutorial and worked on it for 6
+[28:40] hours and went a little crazy in the process. But check it out. After all that work, I had a guy shooting a gun.
+[28:47] Oh, there we go. That's starting to feel like I'm actually making a game, dude. [ __ ] finally.
+[28:54] That feels so good.
+[28:59] And it looks pretty decent. Don't look at it from the side or see the floating magazine. That's who cares.
+[29:06] This was the last day and I tried to finish the tutorial by MSO Friszzo that I realized was 6 hours long. And I was following every step of the tutorial,
+[29:14] but then I realized I'm just following every step of the tutorial. I'm not like even grasping these concepts. I was doing the thing that you should avoid while doing tutorials, which is just clicking wherever the teacher clicks.
+[29:25] And so many parts of this project were just not going right. Things were breaking left and right. The physics asset, the holding of the gun, the character himself.
+[29:34] Oh, I hate this. Arms deflated. Unreal.
+[29:43] Okay, I'm I'm done. So, that day I scrapped what I had and my time was up.
+
+## Chapter 17: Showcasing the final project
+[29:50] So, what I have to show is, drum roll please, virtually nothing. Hold the phone. We're not done here. Yes, this is
+[29:59] the end of the two weeks, but I felt like I was doing you guys a disservice of not showing you the product of what I've learned over the past two weeks.
+[30:07] So, I decided to keep on going. So, I spent the next two days starting from scratch and making my own game, doing my best to dodge all my past pitfalls and doing things the right fundamental way.
+[30:17] I went back to that Viking game idea and here's what I made.
+[30:39] three freak. It's lowkey kind of hard.
+[30:46] There we go. Three is 10.
+[30:52] Got to trip him up in the forest for this one.
+[31:06] Oh gosh, look at that line of them. I'm going to make them kill themselves.
+[31:15] Making this little thing, I feel like I'm about to do the pursuit of happiness. This one little moment is happiness. this one little game I made
+[31:22] after the two weeks of just like ups and downs and torturous problems and problem solving. This makes up for all of it and
+[31:30] much much more because through this video I thought I was failing the whole time and I feel like it shows that failure isn't the only thing that
+[31:38] failure is. I don't know. Does that make sense? I was learning the whole time and I knew that I could do this. I just needed one last shot. And I know it
+[31:46] might not look like much, but I genuinely impressed myself by the end of this. Even though, if I'm being honest, it's mainly just an extension of the Gorka games first game tutorial, it's
+[31:54] super rewarding, and I can't wait to keep plunging deeper and deeper into Unreal Engine and go learn that Prismatica dev interactive system. And
+[32:01] maybe in a few months or some big chunk of time, we'll come back and do this experiment again and see what else I've learned. I want to give a personal thank you to all the YouTubers that are
+[32:09] teaching game design and Unreal Engine for free. Unreal Sensei, Gorka Games, Thomas Brush, Prismatica Dev, what you guys are doing is awesome and inspiring
+[32:17] wannabe game devs like me to actually give this thing a real shot. So, thank you. But thanks for all the support, guys. Uh, like I said, if you are
+[32:25] interested in this concept and and just like talking to me about game studio and game design stuff, uh, email me at jackstherstudio@gmail.com.
+[32:33] If you're a 3D artist or just really familiar with Unreal Engine, I would love to talk to you. I've also got merch that you guys can buy, Save There's Arcade, and a Patreon where you can have
+[32:41] your name show up at the end of this video, like the ones that are happening right now. So, thanks guys for watching this video, uh, and thanks for supporting me, and I'll see you in the next one.
+[32:51] [Music]

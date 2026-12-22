@@ -1,0 +1,78 @@
+Title: Project Madras - OpenWorld Gameplay Showcase
+Playlist index: 52
+URL: https://www.youtube.com/watch?v=ra-lYQAhbB8
+Segments: 66
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction
+[0:00] Hello everyone, I'm Royston. I'm the developer of Project Madras. I'm the developer of Project Madras.
+[0:03] It's a small semi-linear open world game based in Chennai city.
+[0:06] First of all, thank you for all your support.
+[0:08] We are a small team of people working on the game.
+[0:10] I'm the developer/artist as of now and we are looking into expanding the team soon.
+[0:14] There are various other people working on the story, music, audio other aspects of the game.
+[0:19] Even though we are a small team of people our goal is to push the boundaries of what's being made in India.
+[0:24] We are doing this at our own pace I think everybody will like the final game. The hero of the game is the city.
+[0:28] Chennai is such a diverse place with lots of moving paths and lots of stories to uncover.
+[0:32] As with any game, story is the most important aspect, We are hard at work crafting an interesting story that is so connected to the city makes you a part of the game.
+[0:40] We will share more about the story in the future.
+[0:42] In recent comments Open world Genre as Gta Yes, it's one of the most popular game.
+[0:47] Project Madras is a small hitman style, or watchdogs type game.
+[0:51] But instead of western style It will be in tamil cinema vibe With rooted story telling.
+[0:55] In terms of release platforms Its primarily made for PC and consoles in a later stage. And a quick disclaimer before getting into the gameplay.
+[1:01] Everything you are about to see is a work-in-progress version of the game. And it's more like an environmental showcase.
+[1:06] Give us your feedback and we are looking into improving every aspect of the game. Let's jump into the gameplay.
+
+## Chapter 2: Beach environment
+[1:14] Hello guys, this is the beach environment.
+[1:16] Here we tried to create the famous marina beach.
+[1:20] The sun is set to a time-lapse mode so that you can see all the lighting variations on the day to night cycle.
+[1:37] The water here is just for the visuals.
+[1:40] The final game will be interactive and you can go swimming and do other stuff.
+[2:00] All the objects you see here are all physics simulated so we can always interact with them. First all the objects are interactable.
+[2:13] I will go into this objective. All the cutscenes you see here are all
+[2:20] just a placeholder assets They are not the final quality.
+[2:24] This is just to demonstrate how the cutscenes will work.
+[2:28] As the sun goes down you can see all the lights turn on in a random way like just like the real world.
+[2:34] Also you can see arrow planes flying in the sky.
+[2:42] Let's also start this objective, These animations are only placeholders. This is not a real mission or anything.
+[2:54] That's it with the object too. Let's go and see this corn stalls.
+[2:57] This is a very rough work in progress corn stall.
+[3:00] I tried to recreate the fire particles that comes from the burning of the corn And about the characters they are all metahumans from Unreal Engine.
+[3:10] There are more than 300 characters present at this map right now.
+[3:13] These are all optimized metahumans so that the performance is playable in most computers. Let's take the auto for a ride.
+[3:24] Auto-rickshaw is the only drivable vehicle as of now.
+[3:27] We chose to do the auto because it has only 3 wheels and it's bit tricky to balance the Physics So I took it as a challenge and tried to make it work.
+[3:37] This camera angle here is just for fun. It's not in the final game. With this angle you cannot drive. So it's just a cinematic angle.
+[3:49] Also all the characters are all physics simulated so you can hit them.
+[3:54] And the ragdoll is a bit buggy right now but it is also exaggerated for a funny purpose.
+[4:09] Most of the shops you see are all empty because we didn't have the time to fill every one of them.
+[4:15] But we try to recreate many of the shops from the real world and with the further development it will be in a really better place.
+[4:32] Let's go to the other environment. We'll complete this objective.
+
+## Chapter 3: City Environment
+[4:47] This is the other environment.
+[4:48] It's like a semi urban city style environment.
+[4:52] There are more than 50-60 buildings here on this map.
+[4:56] And we took a procedural approach to make this kind of environment so that almost all the buildings even though they are similar they look decent.
+[5:08] All the stuff you see here like the clothes, the electric poles trash, grass and other decals, AC etc etc.
+[5:17] These are all procedurally placed.
+[5:19] It's like you make the tools to do the job and you ask the tools to do it every time.
+[5:24] So we are investing heavily on these tools right now so that a vast scale of open world can be made in a reasonable time and budget.
+[5:34] All the environments here are all semi-accessible.
+[5:39] They are not accessible in terms of interiors but you can go into the buildings and do stuff.
+[5:45] And they are all semi populated with random assets so that every building looks unique.
+[5:50] And it is also kept in check for the performance cost. Let's continue with the mission.
+[5:58] Let's go to the target
+[6:27] I heard your feedback about the animations looking stiff. These are all placeholder animations.
+[6:33] We didn't invest any time on the animations because our plan is to go mocap and that way we can save a lot of time.
+[6:42] Speaking of assets, most of the 3D models you see here are all hand modeled and stuff like these trash cans and cardboard boxes
+[6:50] are generic assets sourced from the internet.
+[7:22] We are trying to add lots of detail wherever possible but also we have to keep in mind the size of the team and the time constraints we have.
+[7:30] We are a small team and we are not a funded game development studio so we are doing this at our own pace and trying to balance the time and budget.
+[8:27] So that's it guys.
+[8:28] I really hope you guys liked the gameplay.
+[8:31] This is just the beginning and we'll share more about the game soon.
+[8:34] Share it with your friends and support us if you guys liked it.
+[8:37] Follow us on your socials and join our discord if you are interested. I'll see you in the next one. Thank you.

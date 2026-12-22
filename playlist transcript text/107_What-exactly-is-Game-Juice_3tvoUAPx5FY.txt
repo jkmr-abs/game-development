@@ -1,0 +1,59 @@
+Title: What exactly is Game Juice?
+Playlist index: 107
+URL: https://www.youtube.com/watch?v=3tvoUAPx5FY
+Segments: 43
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: What is game juice?
+[0:00] what is game juice well it's something that makes your games juicy so in all seriousness game juice
+[0:09] is a combination of the little things it's the small details that make your game feel so good it's the juice blowing out of your steak the sad thing about
+[0:17] game juice is that it's often not really noticed when a game has it but when a game doesn't have it the game feels off it feels cheap and you never want your
+[0:26] game to feel cheap you obviously want people to feel like they are getting Di premium experience with your product so how do you add this game juice to your
+
+## Chapter 2: Categories of game juice
+[0:34] game well there are quite a few ways to juice up your game but I'll be focusing on three main categories responsive feedback interactive environment and the
+[0:43] last one I want you to try and guess tell me down below in the comments what you think is the third category and with that said let's jump straight into the
+[0:52] first category responsive feedback responsive feedback is responsible in creating a direct and satisfying connection between the players action
+
+## Chapter 3: Responsive feedback
+[1:00] and the game's response it's about ensuring that every interaction within the game feels impactful meaningful and
+[1:09] satisfying nice all in all responsive feedback can be grouped into three elements impact which refers to the visual auditory and sometimes tactile
+[1:18] response that occurs when a player interacts with the game world for example when a character jumps lands hits an enemy or interacts with an
+[1:25] object there should be a noticeable and satisfying reaction this could be a visual effect a sound a screen shake or
+[1:32] ideally a mix of all three the second element is consistency this basically means ensuring consistency in the feedback your game provides once you've
+[1:41] established a pattern you need to make sure that the same level and style of feedback is applied to any other similar action this helps in building up a sense
+[1:48] of familiarity and predictability which is crucial for your players's immersion if we take the previous example of Mr Jelly Bean well-deserved faith and swap
+[1:56] out the rock for a big log and then drop it yeah that was disappointing wasn't it that's how your players will feel if
+[2:05] things that have been established don't happen when expected the last element of responsive feedback is timeliness this
+[2:11] refers to the timing of the feedback immediate and appropriately timed responses are crucial delayed or
+[2:19] out of sync feedback will break immersion and frustrate your players even more than if there was no feedback at all out of sync feedback feels kind
+[2:26] of like those fake satisfaction videos where right before the the satisfying part they mess it up on
+[2:34] purpose the second category is interactive nonstatic environments this involves creating a game world that reacts and changes in response to your
+
+## Chapter 4: Interactive environments
+[2:42] player's action or events within the game this can either be tied directly to the first category where when a player cuts a rope The Rock Falls but it can
+[2:50] also be more nuanced where if you kill an NPC the other NPCs you cross in the future might have heard about it and act differently towards you but that's not
+[2:58] all an interactive in environment is also an environment that feels like it's still alive when the player isn't around this reinforces immersion enormously
+[3:06] creating a connection and Intrigue with the player it's simple if the environment feels alive and real your players will take it more seriously and
+[3:15] personally this can be again grouped into two overarching groups starting with Dynamic environmental elements this
+[3:23] simply means to incorporate elements that change over time or in response to your player's action this could be anything from environmental changes like
+[3:31] day and night cycle to interactive objects that players can manipulate in some way for example if your player killed a dragon like a boss then he
+[3:39] should be from now on treated like a boss the second element is environmental storytelling this is achieved by using the environment itself to tell a story
+[3:48] or provide context enhancing the player's engagement with the game World a very obvious way to do this would be to have two NPCs discuss the mysterious
+[3:56] murder of Mr Jelly Bean and then add more context like the fact that he liked young boys yeah let's do this one more
+[4:04] time shall we one game that I've always admired for its environmental storytelling is escape from tarov Escape from tarov is an
+[4:12] extraction shooter and it's very common to find little stories throughout their world like this room that has a little Hall on this side and if you go to the
+[4:19] other side you'll find a room with a very sus Mayo stain on the wall which indicates that at some point somebody was now to the final mystery category
+
+## Chapter 5: Sound design and conclusion
+[4:28] sound design one of my most favorite topics is sound design sound designs play such a crucial role in Game Juice
+[4:36] by adding depth and realism to the game World it involves more than just background music it's about how every sound contributes to the overall
+[4:43] experience almost everything in your world should have some sort of sound but like we did in the previous two categories this again can be grouped
+[4:50] into two elements environmental audio creating a soundscape that reflects the environment of the game including ambient sounds character voices and
+[4:58] sound effects that change change with context and feedback through sound using audio cues to provide feedback for player action such as the sound of
+[5:05] footsteps changing on different surfaces The Clash of Swords or an old screeching door opening as a YouTuber I've played
+[5:13] with sound design quite a bit and just by adding a few Sounds here and there I can Elevate the experience of my videos enormously but this is even more the
+[5:21] case with games so yeah game juice can be incredibly powerful to add immersion and a polished premium feel to a game
+[5:28] but if you don't understand the fundamentals of fun your game might still flop luckily I've made a videos
+[5:35] covering exactly that topic so click right here

@@ -1,0 +1,101 @@
+Title: How do Major Video Games Render Grass?
+Playlist index: 37
+URL: https://www.youtube.com/watch?v=bp7REZBV4P4
+Segments: 73
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction to grass
+[0:00] have you ever looked at a game like ghost of sushima and wondered wow how did they do this luckily they were pretty open about talking about how they
+[0:08] did it let's go through their GDC talk and we'll Implement something similar based on their ideas so to get started they begin by chopping up the world into
+
+## Chapter 2: Generating grass data
+[0:16] tiles tiles are used to drive various parameters of the world from artists and whoever else then they move on to
+[0:23] describe their compute Shader setup from the sounds of it this is used to generate the per instance grass blade dat
+[0:30] so where they are how they Bend basically everything about each blade of grass that'll be consumed by the vertex Shader so I mean the gist of it is they
+[0:39] generate a bunch of data per grass plate so the first order of business is of course making that tile of grass we'll
+
+## Chapter 3: Creating grass blades
+[0:46] build an individual blade of grass using these vertex IDs or vert IDs and I'll just use the vertex Shader to create
+[0:54] positions from that then we'll instance this a number of times generating a unique position for each blade of grass
+[1:01] this gets us our very first completely uniform set of grass in the talk they place the individual Blades of grass
+
+## Chapter 4: Placement and styling
+[1:08] using a jittered grid of points so you start with evenly spaced points and then just apply a small random offset to each
+[1:15] one this ensures reasonably uniform coverage they also talk about using voronoi noise to give them some ways of
+[1:23] clumping the grass for artistic purposes giving them controls for clumping and clustering we can pretty much just copy
+[1:31] this Jitter approach verbatim so what I do here is just apply a small random offset to each blade of grass as they mentioned in the talk I'm going to skip
+[1:40] out on the voronoi for the time being I get the feeling that it's not absolutely necessary and we can just start simple
+[1:47] we can also add some angle variation by rotating each blade I'm just doing that in the Shader via per blade hash value
+[1:55] that I generate why am I not using web GPU good question I probably should but I'm doing this in JavaScript and doing
+[2:03] it this way will probably make it more broadly compatible with anybody who wants to try the code out later let's move on to some details of the grass
+
+## Chapter 5: Shaping with curves
+[2:11] itself in their talk Sucker Punch mentions they use a cubic bezi a curve to model the shape of the grass they
+[2:18] have a few parameters including a tilt and bend which is used to curve the grass blade so the basic idea at least what I'm getting out of it is that you
+[2:27] need a mechanism to shape the grass blade so that it curves they use a bezier as pictured here since you can
+[2:34] manipulate the control points to give you a lot of control over the shape of the curve and animation I mean we could just go with
+[2:42] that the code is right here since I had to make the animation but I fiddled around a bit and ended up just using a simple rotation of the vertex on the x-
+[2:51] axis based on the height and a random per blade curve value gives me a really similar effect so I'm content and it
+[2:59] show shows that there are multiple paths to achieve the effect although who knows this may come back to bite me later but
+[3:06] let's not dwell on what ifs the next additions they make are by using a slightly rounded normal in place of the
+
+## Chapter 6: Lighting and normals
+[3:13] flat grass normal so you can see here that they've got an artist Supply normal map for the blade of grass I don't have
+[3:20] an artist handy so I chose to hack this into the Shader with two rotated normals and I blend between them if I'm not
+[3:28] supervised I will will just hack at things the effect seems to be pretty similar I get a rounding of each blade
+[3:35] in my lighting test bed everything seems good the lighting seems to work just fine I guess I could have just taken their texture by screencapping the video
+[3:43] but oh well and then they apply a subtle view space adjustment based on your viewing angle and the direction the
+
+## Chapter 7: View space adjustment
+[3:51] blade is facing they say that they slightly shift the verts and view space there's no real details here but I kind
+[3:58] of screwed around with with it I kind of just shift the verts in view space before the final transform is written out based on this kind of view space
+[4:06] thickening factor which is based on the dot product of the view Direction and the grass normal I just fed that through this easing function and then ramp it
+[4:15] down as we go completely orthogonal otherwise you get this weird crisscross with the other side I didn't spend a lot of time experimenting here you can
+[4:24] definitely see that the grass is Lusher and Fuller like this we can zoom in and see this individual blade as I Pan the
+[4:31] camera around kind of trying its best to stay on screen and then it gives up at some point it's an awesome trick it
+[4:38] works great even with my incredibly lame phoned inversion let's move on to lighting and colors so they have some
+
+## Chapter 8: Color and occlusion
+[4:45] artists authored textures for their grass which controls gloss and color they enable specular but blend it with
+[4:52] the terrain normal to avoid aliasing and probably the biggest thing is that they generate their own simple ambient occlusion
+[5:00] now we've cranked up the amount of grass a bit and I'll do the exact same thing I'll have a simple gradient going from base to tip and I'm going to pick my own
+[5:08] colors here so we'll go with a darkish green at the base and a sort of yellowish at the tip I can control this
+[5:15] with a simple shaping function with the specular I'm just blending the normal with the up Vector based on distance I'll fiddle more with the parameters
+[5:24] later but we've got the code in place now and finally the ambient occlusion term so this value is being generated in
+[5:32] a really basic way starting with some overall density we'll assume that we fill that in later and we'll remap that
+[5:40] into a shading range fully dense areas will get a lot more shading than sparer ones and then we adjust based on the
+[5:47] height so this is kind of starting to resemble grass so they mentioned that they have some sort of global wind
+
+## Chapter 9: Wind simulation
+[5:54] system driven by pein noise and that can be sampled on both the CPU in the GPU there's apparently a second talk that
+[6:02] goes into more details but I don't feel like watching that I'm going to run with the pearlin noise keyword so first I
+[6:10] want to get some basic movement going so I take a sample of the noise based on the grass position and I scroll that with time and I just add that on top of
+[6:19] the curve of the grass blade this kind of adds some subtle movement then I take another couple samples of noise one is interpreted as
+[6:27] the direction of the wind and get get remapped into the range 0 to 360° the second sample is the strength
+[6:35] of the wind and then we just scroll both of those with time then I apply that as a rotation on the vertices in the same way we do the curve but based on the
+[6:44] wind direction the end result is a lot stiffer instead of that Flappy effect they showed which looks awesome their whole game looks awesome but similarly
+[6:53] I'm seeing what other ways we can do this and how those turn out I based this on some footage of plants in the wind I I captured a few weeks ago on my way to
+[7:01] Toronto in reality you just do whatever looks good to you I feel like this looks pretty nice but keep in mind I don't
+[7:08] have an artistic Vision here if a lot of this has looked interesting to you and you want to be able to do similar work I happen to have a Shader and math course
+[7:17] that teaches you from the ground up we work from Total beginner to some pretty Advanced topics like we're doing right
+[7:23] now there links in the description now the final piece of the puzzle is the L of detail system they have two levels
+
+## Chapter 10: Level of detail
+[7:32] High which has 15 vertices and low which has seven then they blend from high to low I'm going to do something hand wavy
+[7:41] similar I'll Define high and low and that'll determine how many vertices are in each blade of grass I'm going to be
+[7:48] super cheap and make the far away grass just a single quad so the high detail will lose its curvature as it transitions from high to low and I'll
+[7:57] just hot swap them for each other once that's in you can see that I've placed like at least a jillion more Blades of grass into the scene where
+[8:06] somewhere in the millions at this point but this is taking something like 1.5 milliseconds on the GPU we could definitely ring out more performance
+[8:15] they're way more aggressive and swap out four high level of detail tiles for one low it may be worth checking that out
+[8:22] but they were productionizing the system and I'm just screwing around here at this point it's probably up to you to
+
+## Chapter 11: Final scene and polish
+[8:29] hone in on some settings that work pretty well for you ghost of sushima uses thinner Blades of grass and bends them a lot so they get that nice
+[8:38] specular reflection going which I sort of have a similar setting here after fiddling around with the parameters tweaking the lighting and
+[8:46] colors a bit more and I added a layer of basically crap on top the little butterflies and puffs are just Shader
+[8:54] driven nonsense but I really like the wind swep planes look that we have going so what we have looks pretty decent as
+[9:02] is I've gone ahead and added some other stuff into the scene some terrain some different sky and fog settings tweak the lighting water with a screen space
+[9:11] reflection and tens of thousands of trees I know we didn't follow the talk 100% but at the same time I always view
+[9:19] these as more inspiration and a Rough Guide rather than a rigid set of steps to follow the end result looks pretty
+[9:26] nice so I'm content and as always this is running in the browser which is really neat cheers

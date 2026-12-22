@@ -1,0 +1,177 @@
+Title: Let’s go whaling: Tricks for monetising mobile game players with free-to-play
+Playlist index: 100
+URL: https://www.youtube.com/watch?v=xNjI03CGkb4
+Segments: 147
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction to monetization
+[0:16] Hello, I'm here to talk about monetization. It's let's go whailing. It
+[0:22] is about a a summary of a huge bunch of uh behavioral psychology. So the the tricks on on how to monetize a game.
+[0:32] Well, some of you will probably u be slightly shocked by what all the tricks
+[0:39] I have listed here, but I'll leave the morality of it out of the talk. We can discuss it uh if we have time later.
+[0:48] So let's dive right in. Uh first off, Wall Street trader and oil shake got into a fight. Who won? you guys did.
+[0:58] This is to remind you that a lot of the spend comes from from the high high paying guys, the whales. Um, and the
+[1:07] very best way to get these guys to spend is to get two rich competitive guys to fight each other and tell them, "I'll
+[1:16] give you a slight upside if you pay me." Next off to remind you that the best way
+[1:24] to make sure of both your retention and your monetization is to make sure you have enough of an in-game economy in
+[1:33] there. Uh the thousand up there is actually clearly lowballing it. Top grossing games have in-game economies
+[1:42] worth tens of thousands. That's how you can uh keep people in there. They have lots of things to do to to stuff to
+[1:49] upgrade to progress along and that's how you can can make them them spend a lot as well since you can for instance uh
+[1:56] give a huge uh discount on something you know uh this stuff is worth 150 uh euros
+[2:03] but now I'll give it to you for five. If your whole in-game economy is worth less than 150 you cannot do that of course.
+
+## Chapter 2: Player types and monetization
+[2:12] So now a few of these um like frameworks on how how to think of stuff. I've seen
+[2:19] suggestions to model what you sell according to bartle types. I assume you're all familiar with bartle types.
+[2:26] Uh the achievers want to progress in the game. The socializers want to speak to other people. The killers just want to
+[2:34] uh compete and kill each other. And the explorers are the guys who are after stories and and uh experiences.
+[2:43] So this is from Will Luton's uh suggestion to you sell convenience to the achievers which really means faster
+[2:51] progress customization to socializers uh hats and stuff uh competitive
+[2:58] advantage that is pay to win for the killers and content for explorers. Now the reason I highlighted convenience
+[3:06] over up there or or progress is that most of your sales will be here. uh customization hats and stuff, they're
+[3:13] nice, but you you'll have a singledigit percentage of your income coming from that if you do both that and progress.
+[3:21] Uh competitive advantage is good, but you can go overboard with it and have an unbalanced game. Uh which is if it's too
+[3:29] clearly pay to win, people will stop playing. And content, it takes a lot of resources and time to do that. Uh selling content is very expensive.
+[3:39] Hardly any team can keep up producing content in in the uh at the pace needed.
+
+## Chapter 3: Progression stages
+[3:46] This one I like a bit bit better. Um hook habit hobby. This is a a uh model
+[3:52] from Dimmitri Draano of flare games. Uh it's a model for how people progress in
+[4:01] a game. The hook is what gets you into the game to try out a free-to-play game.
+[4:05] Then you build it into a habit that you play multiple sessions every day and then at the end it's the hobby phase where where people uh see it as their
+[4:14] one of their main hobbies and they put put lots of time and resources into it.
+[4:19] Now if we look at this from a monetization perspective the hook is where you put up an icebreaker. You want to give a really really good deal
+[4:26] something that's a no-brainer. You would be crazy to turn it down as a player.
+[4:31] The reason to give a really good deal up front is by making people spend up front, they are also emotionally committing to your game. Their retention
+[4:40] will go up and the first spend is uh it breaks the ice. Then they think of themselves as spenders in the game. It's
+[4:47] okay for me to spend in the game. Uh lots of people are otherwise have this wall up. I will never pay for a mobile game. So you need to break the the wall
+[4:55] first. The habit is like the main meat of the game. This is where you sell the faster progress as we just discussed.
+[5:04] And the hobby is for the guys who have already maxed out. They're the guys who have uh all of the Clash of Clans
+[5:11] building at the max level. They they are already there. So you can no longer sell progress to them. You have to sell consumables. This is where you're
+[5:19] selling uh the faster healing times or or faster build times of armies. Uh this is also where you get basically
+[5:27] unlimited upper spend. There's no limit to how much you can spend in, for instance, Clash of Clans. So, let's go down into some of of these more tricks.
+
+## Chapter 4: Gacha and psychology
+[5:38] Uh, gachas. Who hasn't heard of gachas?
+[5:42] Excellent. Uh, most of you have. So, gachas, uh, they're named after gacha pon, these
+[5:50] Japanese machines, which are sort of slot machines that give you collectible stuff. on random you get collectible stuff but it's really the same mechanic
+[5:59] that we have had in in western markets for for collectible playing cards like uh Magic the Gathering for ages. You
+[6:07] cannot no matter how much you spend you cannot directly get the card you want.
+[6:11] you have to over and over again pay to get uh a bunch of random cards and hope that the thing you wanted is in there or
+[6:19] then you like trade them somehow uh if there's what wasn't what you hoped for.
+[6:25] Um these are great for for again both monetization and retention because people like uh the um the lottery part
+[6:34] of it. Uh if you want look it look up Skinner box to know why. Um, it's really
+[6:41] a lot more exciting and you give get more content because people cannot immediately progress to the stuff they want. They have to keep trying a few
+[6:49] times. So, it really takes like five times as long to get the collection that they need compared to just progressing and collecting soft currency and buying it straight off.
+[7:00] Okay. Then think about uh how you want to get get to um get to your millions.
+[7:06] Do you go the king route of having a huge volume of players and a fairly modest lifetime value for each spender?
+[7:15] Or do you go uh the machine ser route of having a very hardcore game that uh like 95% of the population is going to look
+[7:23] like what is that? But the 5% that actually do play it, they will spend a lot. Just know where you stand on this
+
+## Chapter 5: Instant gratification
+[7:33] hot state. There's an excellent uh book about um behavioral psychology called uh
+[7:39] thinking fast and slow. Uh this is the fast thinking. I'm telling you that the fast thinking mode is what you want. The
+[7:48] slow thinking is is your analytical brain. Uh what's 12* 47? I'm sure all of you can answer that. But you have to
+[7:55] start your actual thinking brain to do that. Uh now if I say complete the sentence bread and everyone's got butter.
+[8:05] So that's the fast thinking. Our brain works in these two modes and starting the analytical part of your brain is too much to ask for a spend. How it applies
+[8:14] to games is make stuff immediately useful, immediate gratification. If you
+[8:21] have u a level based game and you sell some boosters up front, for instance, a coin doubler or or uh some other stuff
+[8:30] that will help you, people will have to analyze and think it through these things are good for me. These will help me progress before they do it. And they
+[8:40] won't do that. If on the other hand you do like for instance in this uh temple run once your game is over save me I
+[8:48] have a few seconds to spend hard currency and and I get to continue or similar in Candy Crush Saga at the very
+[8:56] moment that I lost uh I can see I just played a bit more I can pass it make it immediately useful
+
+## Chapter 6: Loss aversion and scarcity
+[9:05] loss aversion this is uh people are much more attached to the stuff they have than an equal amount of things that they
+[9:14] can gain. Which means that um if I give you an an offer, um I'll flip a coin. If
+[9:21] it's tails, I'll take €100 from you. If it's uh heads, I'll give you €120. Who would take the take the bet? No one. No,
+[9:31] we want we need more gain to offset the loss is felt more strongly. uh we need
+[9:38] like 200 against 100 loss, 200 gain against 100 loss, then we'll take the deal. Uh in games, you can apply this by
+[9:47] giving people stuff that feels is in their pocket and then threaten to take it away unless uh they pay up. This is
+[9:55] lots of level based games do this. Uh there are collectibles in in things like Puzzle and Dragons. You collect along the way. If you didn't finish the the
+[10:03] level, they'll take it from you. Now pay to continue a bit.
+[10:09] Office and scarcity uh plays into the loss aversion. If there are um rare
+[10:16] cards up here and you see see the goblin going with these clocks tick tock. I'll take it away from you. I'll take it away
+[10:23] from you. Uh they they are scarce. They go away. This is a brilliant way to to
+[10:31] uh get more people to to spend more subscription. Does anyone recognize the
+
+## Chapter 7: Retention and the IKEA effect
+[10:37] guy? He's the builder from um uh Clash of Clans. The point of this is the
+[10:45] builder h has a very specific way of working. If you spend your hard currency on this guy, you will only get the
+[10:52] benefit from him if you then keep coming back to the game very often. So it drives both retention and uh
+[11:00] monetization. Build stuff that that uh makes people come back to your game a lot in order to get the value out of that.
+[11:09] The IKEA effect uh this is to say stuff that we put work
+[11:17] into we value more highly. Uh you know a really sells you cardboard stuff. It's but you value it still somehow
+[11:26] slightly higher because you actually built it yourselves.
+[11:30] Uh the model over here is from a uh psychology book called Hooked, how to build uh uh hooking products.
+[11:39] Uh this is how we build build habits. Uh there's a trigger to remind us to do something. Then we go do an action. We
+[11:48] get the variable reward just like the gachas. we we get uh the lottery ticket and then to really hook it down, we need
+[11:55] to ask people to do something for us, do a little bit of work because then they become emotionally attached to that and then we set up the the next trigger
+[12:04] either internal or external. External trigger means uh really a notification in our case internal to that people have
+[12:13] in their minds that you know I started building uh uh that tower or I planted pumpkins that means I need to come back
+[12:21] in 8 hours. So that's the trigger and then we go go round and round and and we have the habit.
+
+## Chapter 8: Anchoring pricing
+[12:28] Anchoring is fun. Anchoring means that when we don't know the price of stuff, the first price we hear suggested for it
+[12:37] becomes our anchor and then we compare everything to that. Uh for instance, an iconic example, black pearls. Black
+[12:45] pearls when they first came on the market, no one wanted them because they're dull and black and don't look very nice. Uh they were the guy who had
+[12:54] them told his his um summer traininee or whatnot to to just dump the price of them and get rid of them. Uh the summer
+[13:03] trainer understood it wrong and actually hiked the price by 50 50% or 100%.
+[13:09] And then suddenly they beca became uh these objects of desire. Uh even more um special I think is this.
+[13:19] If I ask all of you to write down the last two digits of your social security number and then I have an auction like uh imagine this is a fancy bottle of wine and you get to bid on auction here.
+[13:30] The people like me, my last two digits in my social security number are 99. I'd bid a higher price on this than the guys who who have uh like 10 or 05.
+[13:43] just because I wrote down a high number on a paper will anchor my my thinking on on what goes next. So, how to use this
+[13:50] in a game? Some games immediately uh when you're in in the tutorial, they suggest to you you should buy this good
+[13:59] for €50 or or something like that. I I go like, "Oh, that's expensive. I'll never do that." Of course, no. And I
+[14:06] expect them to say no. Then again I come back back like uh a few se sessions later and suggest they buy it for for 15
+[14:15] and I say that's a good value because my anchor was at 50 social proof. Uh so this is we are herd
+
+## Chapter 9: Social proof and availability
+[14:24] animals. We tend to do what all all the others do. U you all sit quiet listening to me because that's what all all of the other guys do do here. So
+[14:33] uh especially when people are similar to our to us this means that uh you should
+[14:40] have uh the socially accepted way of behaving in your game should be paying.
+[14:46] You want to tell people for instance their when a clan member of theirs spend money you want the whole clan to know
+[14:54] because then that becomes the socially acceptable way of behaving. uh you by absolutely do not want to tell them that
+[15:02] the majority of people in your game never spend money. That's poison. Never tell them that.
+[15:09] Availability means that the stuff we hear a lot about is the stuff we judge as uh likely to happen. This for
+[15:18] instance can tie into gotas. Uh if there are rare gachas, not every player will see them every session. That's like the
+[15:27] definition of rare. which means that they will think that it's not likely to happen that they get one of those. Which means that you should tell them about
+[15:35] it. Which means every time a clan member gets one of the rare things, you should broadcast it to to all of the others
+[15:42] like your friend got this rare or legendary thing. Then they will judge it more more um likely.
+
+## Chapter 10: Optimizing user experience
+[15:49] The right amount of choice. This is a famous jam experiment. Uh they put up a stall in a supermarket with 20 different
+[15:57] jams. Uh you know the ta have a taste here then then you you have a a discount go buy some. And then they had a control group who had only five jams to taste.
+[16:10] Now for the one with 20, a lot of people stopped by and tasted the jams. But for the one with six, a lot more people
+[16:18] bought because they they know that that's the best one. That's the one I want. If there are 20, there's too much
+[16:26] choice. We just get get anxious. We choose nothing.
+[16:30] There's a bunch of data on uh this that whales take longer time time to convert.
+[16:35] This is just another reminder for you to have content for a bloody long time.
+[16:41] the core loop go through through the store. Uh have an example, Hill Climb Racing because it's so fantastically
+[16:49] minimal and nice. You do your action, your your in-game uh your core game there and you go straight into the to the meta game where you you do the
+[16:57] upgrades and then back there. So the loop always go through the meta stage where where your store where where you're you're spending money. Labeling
+
+## Chapter 11: Advanced psychological tactics
+[17:06] technique. I haven't seen this actually done in a game, but it's uh interesting.
+[17:10] it should work. If we tell people they are a certain way, if we compliment them on on being nice, good citizens, they
+[17:17] are more likely to behave as nice good citizens. So, you should actually tell your players that they are uh generous
+[17:25] individuals who who have a a taste for good art and and uh want to support their um their game developers by paying you and buying APS.
+[17:35] related to that also to te telling people the reason to do something makes them much more uh likely to actually
+[17:43] follow follow through and and do that spend because reasons the reasons don't don't even have to be that good in order
+[17:50] for this to work and last here are uh remember there are four ways of progressing in in games in
+[17:59] general you can have a skill game based game you can have a luck based game you can have a game where you just progress by grinding or you can pay to uh to progress.
+[18:10] Make sure that your games aren't too skill-based. I made that mistake myself.
+[18:15] A two skill-based game, you don't get people to pay pay you because there's no reason to. So, make sure grinding and
+[18:23] paying are legitimate versions of progressing in the game. Thank you.
+
+## Chapter 12: Reciprocity and conclusion
+[18:29] That's it. A few questions.
+[18:33] Any questions tool?
+[18:41] Nope. Okay. Well, thank you very much.
+[18:44] Thanks. I'll give one more in case you didn't have questions. Um, reciprocity is a very very strong
+[18:52] mechanic. If I give something to you, uh, if you give something to me, I feel obliged to give something to you. To
+[18:59] trigger that. However, we need three different uh criteria. The gift needs to
+[19:07] be unexpected, personal, and significant. Not it can't feel like something I gave to to to
+[19:15] everyone, which makes this a real challenge to do as part of the game. But I think you can incentivize your players
+[19:24] to trigger reciprocity between each other. But that's a challenge for you guys. Thank you.

@@ -1,0 +1,72 @@
+Title: Why Making Multiplayer Games SUCKS
+Playlist index: 40
+URL: https://www.youtube.com/watch?v=eQt7TwCr6ao
+Segments: 52
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: The struggles of coding
+[0:00] programming is cool they said it'll be fun they said look i don't know who they is in this scenario but they forgot to mention that you can spend two days trying to figure
+[0:08] out why your code isn't working wondering if your brain is malfunctioning and just before you go completely insane you realize that you didn't read the documentation properly
+[0:16] and all it takes to fix it is changing one word ah yes the joys of programming
+
+## Chapter 2: The problem of latency
+[0:26] so yeah making multiplayer games kinda sucks over the last few weeks i've been working on re-implementing client prediction into my game and player
+[0:34] movement is once again nice and responsive but why was the movement unresponsive in the first place and what the heck is klein prediction well let me
+[0:41] introduce you to the arch enemy of all game developers that are working on multiplayer games latency you're able to watch this video right
+[0:49] now because youtube servers are sending the video's data to your web browser however this doesn't happen instantly as it takes time for that data to
+[0:57] physically travel from youtube to your computer that travel time doesn't really make a difference when you're watching a video or stealing someone's code but if you're
+[1:04] building a fast-paced multiplayer game where reaction speed is critical latency will literally make your job go from easy to pure pain and suffering
+
+## Chapter 3: Client-server disconnection
+[1:12] imagine light travel 299 million 792 458 times slower than it actually does or at one meter per second now imagine you're
+[1:21] standing a meter away from someone if that person took a step to the right you would only see them start to move an entire second after they actually
+[1:28] started moving this is essentially the same problem that games face because by the time your computer is told that another player moved that information is
+[1:36] already outdated you can probably figure out for yourself why that would cause major problems in games like first person shooters where even a fraction of
+[1:43] a second of delay in another player's position could cause you to be aiming at nothing seriously when they were creating the internet who decided that
+[1:50] latency was a good feature to add in this video though i just want to talk about movement a little delay wouldn't make movement unresponsive on your end
+[1:58] right you could just have every player's computer calculate and update their own position the same way single player games do it players would still see each
+[2:06] other in the past but at least they would see themselves move immediately after pressing a key unfortunately this is where the second
+
+## Chapter 4: Cheating and server authority
+[2:13] half of the problem comes in cheaters you can't trust your players because a certain amount of them will happily exploit anything they can and often this
+[2:20] will ruin the experience for other players to prevent things like speed or fly hacks you need your game server to be the one calculating the movement for all players as it's the only thing you
+[2:29] can trust unless of course you're an incompetent programmer in which case you can trust nothing so since the server has to handle your
+[2:36] movement for you that means when you press the w key to move forward you have to wait for your computer to send that instruction all the way to the server
+[2:44] then the server does the calculation updates your position and you have to keep waiting until that update finally makes it back to your computer all of
+[2:51] that might happen in less than a tenth of a second but when you're at the controls even that seemingly tiny amount of delay can make the movement feel sluggish this is where client prediction
+
+## Chapter 5: Implementing prediction
+[3:00] comes to save us the idea here is to have the client which is your computer and the server both calculate your movement while you're waiting for the
+[3:07] server to receive your input calculate the proper movement and send back the result your computer will also calculate the movement and update your position
+[3:15] accordingly which means that when you press a key you will move immediately then when the server eventually sends back what it determined to be your new
+[3:22] position we have your client compare that correct position to what it had predicted for the same point in time if they match which should be the case most
+[3:30] of the time for a non-cheating client then all is well with the world if they don't match the position needs to be corrected but because nothing is allowed
+[3:38] to be simple when developing a multiplayer game it's obviously not as easy as just overwriting your current position since your current position is predicted
+[3:46] and therefore essentially from the future and the position from the server is technically in the past the two can't just be compared because when you're
+[3:53] moving they actually should be different we're basically dealing with multiple time streams meaning that time travel doesn't just happen in books and movies
+[4:02] your computer is constantly doing it every time you play a fast-paced multiplayer game i won't go into any more detail though because this is the point where things get even more
+[4:10] complicated and confusing and i'd rather get back to the practical side of things remember how at the beginning of the video i said player movement is once
+
+## Chapter 6: Boat physics challenges
+[4:17] again nice and responsive well i lied sort of the movement is smooth and responsive on land but
+[4:25] this is what happens when you step on a boat why remember our good friend latency yeah me neither because latency is the enemy not our friend since the
+[4:34] server is the one calculating the movement for the ships by the time a position update reaches your computer it's already outdated that means that when you try to predict your movement
+[4:42] from onboard a boat you're doomed to fail because you're working with a different starting position than the server is it's kind of like taking two calculators and punching in different
+[4:50] numbers then adding one even though you added one to both the result will never be the same because the starting numbers were different
+[4:58] basically you end up constantly mispredicting your position which then triggers a correction and sometimes that correction will put you inside the ship's collider because the ship
+[5:06] position is outdated and then the physics system loses its mind because colliders aren't allowed to be inside one another but then that puts you in the wrong position again so another
+[5:14] correction is triggered immediately afterwards and it causes a vicious cycle of violent jittering so through the power of editing you've
+
+## Chapter 7: Solving moving platforms
+[5:21] been spared several more weeks of me questioning why i decided to build a multiplayer game or get into programming in the first place but i'm pleased to announce that i have successfully made
+[5:30] predictions smooth even on boats since my prediction works on dry non-moving land i just made the boat also not move i have this duplicate
+[5:39] of the ship way under the water where no one will ever run into it and when you step onto the actual real moving boat both the client and the server start
+[5:47] using this proxy to calculate your movement you can think of it like being teleported onto the duplicate boat except visually you still see yourself
+[5:54] moving on the real one since the proxy doesn't move there's no incorrect predictions to deal with except when getting on and off of boats because
+[6:02] that's when the system has to change where and how it's calculating movement the way it is now the jitter is pretty noticeable when you jump off a boat but
+[6:09] since it's only for a moment i think a bit of smoothing should be able to hide it quite well anyways i'm super relieved that i finally got this working but of course
+[6:17] i'm building a multiplayer game so i need to make sure to test this with more than one player connected at a time
+[6:24] [Music]
+[6:37] [Music]
+[6:45] you

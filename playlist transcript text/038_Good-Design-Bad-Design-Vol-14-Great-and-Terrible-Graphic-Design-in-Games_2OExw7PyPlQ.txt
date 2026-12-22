@@ -1,0 +1,142 @@
+Title: Good Design, Bad Design Vol. 14 - Great and Terrible Graphic Design in Games
+Playlist index: 38
+URL: https://www.youtube.com/watch?v=2OExw7PyPlQ
+Segments: 124
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction
+[0:10] HELLO PARTICIPANT, IT HAS BEEN SLIGHTLY UNDER ONE YEAR.
+[0:13] I’m contractually obligated to invite you to the 14th volume of Good Design, Bad Design, where we talk about the good and bad of graphic design and visual communication in games.
+[0:23] Things like menus, UI, UX, color choice, font choice, animation, character design - the kinds of things that touch on the Presentation of Information.
+[0:33] Today, we’ve got some tutorial stuff and some things that might get lost in translation. You can start here and view the other volumes later.
+[0:41] Also, remember that these segments aren’t reviews. Good games can have bad design components and vice versa. Got it?
+[0:48] OK, let’s start. By paying the bills. Today’s episode sponsor is War Thunder!
+
+## Chapter 2: Sponsor message
+[0:55] War Thunder is a free-to-play military vehicle combat game on PC, Xbox Series X and S, PS5, and the previous generation, and it’s fully cross-platform.
+[1:05] I lean towards the plane combat. I love the aerial dogfighting, flying next to a bunch of wingmates to take everyone out.
+[1:12] But if tank combat is more your style, War Thunder has you covered.
+[1:16] Or if you’re into battles on the high seas, hey look, they’ve got battles on the high seas.
+[1:21] Play with over 2000 historically accurate tanks, helicopters, planes, and ships from every era over the last century.
+[1:29] Click the link in the description to play War Thunder for free. Get a free bonus for registering, too.
+[1:33] Sign up now, and you get a premium aircraft, tank, and ship and a seven-day account boost to get you started right.
+[1:41] Thanks, War Thunder!
+
+## Chapter 3: Good tutorial design
+[1:44] Good Design Nothing says ‘Presentation of Information’ quite like a tutorial.
+[1:52] That’s like its whole job description right there.
+[1:54] When you think about a tutorial, you think about something at the start of the game that tells you how to play, right? That’s very important, but that’s not the only place where a tutorial can be useful.
+[2:04] A tutorial’s job is to teach a player how to do something, especially if that something is subtle, or not intuitive, or tricky to understand in some way.
+[2:12] For games with a lot of nuance to the combat, you can’t teach everything all at once. The finer points will go right over a new player’s head.
+[2:20] But at some point, the subtle lessons have to be taught.
+[2:24] What can you do to make some great tools for learning a game without sticking it all in a front-loaded tutorial? Splatoon 3 had to figure out a way to do just that.
+[2:32] Splatoon 3’s opening tutorial is quick and painless. It’ll take you through the basics of the game at your own pace.
+[2:39] If you’re familiar with how Splatoon works already, there’s even a shortcut where you can use the more advanced Squid Surge ability to climb up this wall and skip most of it.
+[2:48] But the beginning tutorial is just… the beginning. Splatoon 3 is full of complexity. The game isn’t just about splatting everyone you see.
+[2:57] You’ve got ink coverage, spray patterns, weapon range, damage output, and secondary weapon pairings.
+[3:04] There are just a ton of important things to teach a new player, and front loading it all is not going to work.
+[3:10] The weapons in Splatoon 3 are very inventive, and they’re not all things you can just understand inherently how they’re going to operate.
+[3:16] You need hands-on time to get a feel for things, and what better place to do it than in the match lobby?
+[3:23] Splatoon 3 overhauled its match lobby to double as a hands-on training ground. The previous games had training rooms but you had to go there yourself.
+[3:31] Now, while you’re waiting for a match, or for your friends to get online, the game gives you a space to test out every aspect of your current loadout.
+[3:39] You’ve got stationary dummies for damage output, a huge floor to see how your weapons’ spray charts work and how much ground they can cover quickly.
+[3:47] There are moving targets to practice your tracking.
+[3:49] The damage output numbers hovering over targets are a great graphical way to tell you exactly what you need to know about your new kit as you use it.
+[3:57] As you play the game and unlock something you’ve never tried before, it’s a quick thing to swap your loadout and get first-hand practice to see how a weapon works and how you can work it into the next match.
+[4:07] And since you’re already here waiting for the match to start, you might as well tinker around with it a little. The different game modes have their own unique spin on the idea.
+[4:16] The Salmon Run lobby is like the normal game lobby, but it also lets you practice the unique Salmon Run mechanics while you wait. There’s an egg and basket for the egg throw ability.
+[4:25] There are different-sized targets so you can practice against the salmonid enemies.
+[4:29] You can even go into an empty map and practice against the special ‘Boss Salmonids’ one at a time, without the chaos of the other enemies getting in your way.
+[4:37] Splatoon 3’s new lobby system makes it easier to practice, and helps give you the information you need at the time you’re ready to take it in.
+
+## Chapter 4: Bad tutorial design
+[4:46] Bad Design Getting the right info to players at the right time is the goal of any tutorial, but it’s a tough goal.
+[4:57] The most common ways to screw it up are to tell the player way too much or way too little. On one end is Sonic Unleashed.
+[5:05] The Wii version. The 360 version is a totally different game, and its tutorials are just fine.
+[5:11] The Wii version has short, isolated tutorials for every concept the game has.
+[5:16] That sounds fine until you find out that the list of concepts includes turning left and right.
+[5:22] Every tutorial forces the game to load a new sectioned-off area of the first stage, and your companion character goes into a speech about what to do, no matter how basic the idea is.
+[5:31] Even if you’re already doing it. Complete this microscopic stage to prove you know how to jump, then how to turn, then like 5 or 6 more of those.
+[5:40] There’s no out and no shortcut you can take to prove you know what’s what.
+[5:44] Oh, and you get to go through this whole process again when you get to the second gameplay style.
+[5:49] Now, being overly cautious with tutorials isn’t a terrible idea, especially for a game that will be played by a younger audience.
+[5:56] You never want to throw a player into a do-or-die situation without giving them the tools to get through it, and your tutorial has to work for players who have very different levels of skill with playing games.
+[6:06] Being thorough guarantees that everyone will prove they know even the most basic concepts before they can get stuck somewhere.
+[6:13] The problem in Sonic Unleashed is just about the degree of ceremony for the littlest things that bog down the process.
+[6:19] The loading and unloading, and the unskippable nature of it all make it a chore to get through. On the other end is the tutorial in Driver.
+[6:28] It’s bad. Or rather, it would be bad if it existed. It’s bad by default. The original Driver has a notoriously hard opening sequence.
+[6:37] The first mission puts you in a car inside a parking garage. You play as an undercover cop trying to get inside a crime ring by posing as their wheelman.
+[6:46] To pass their test, you have to check off a list of driving stunts one by one. Ok, no problem… wait. There’s also a timer.
+[6:54] That’s a pretty short timer, too. Uh oh. So… HOW do you do these stunts? Why isn’t this burnout working?
+[7:03] What do you mean by ‘Slalom’? Yeahhhh, good luck!
+[7:07] When you’re in the parking garage, there aren’t any instructions, or how-tos, or even a way to see if you’re doing the stunt in a way the game recognizes.
+[7:14] It’s pretty easy to look like you’ve done a reverse 180, but not the right kind.
+[7:20] Until you complete the tasks while darting around - without wrecking the car on the poles, mind you - you’re stuck here.
+[7:26] The parking garage stage won’t tell you this, but the manual says you’re supposed to have done the separate ‘Training’ mode already, where you get to watch the game do the stunts for you.
+[7:35] Even the fact that there IS a training mode is a little tough to find in this stylish main menu. You have to resist the temptation to go right into the game.
+[7:43] The parking garage segment is a test with no instruction, throwing whoever shows up directly into the deep end.
+[7:50] Without clearly steering a new player into where the game expects you to pick up the right info, Driver’s opening chapter can easily leave players stranded on the side of the road.
+
+## Chapter 5: Environmental storytelling
+[8:02] Good Design Games about mystery are fun.
+[8:09] Uncovering secrets to find the truth is incredibly satisfying, but that type of game is trickier to make than most.
+[8:16] When you're trying to build a game about the joy of exploration, discovery, and mystery, how you roll out information to players can make or break the whole thing.
+[8:23] On one side, you can't be handhold-y.
+[8:26] The more you have a game point out, the less of that core discovery is left for players to do.
+[8:31] But if you don't point out enough so a player could connect the dots themselves, that feels like a frustrating game where puzzle solutions come out of nowhere.
+[8:39] You need a light touch if you want the player to have a good time connecting the dots. Tunic finds that balance.
+[8:46] Tunic is a game all about discovery in a fashion similar to the original NES Zelda.
+[8:51] You wash up on a beach in a mysterious land and are expected to figure things out from there.
+[8:56] You have a large amount of freedom of where you can go at the start, including places you aren't prepared for yet, and everything you find on the island is part of a big mystery to solve.
+[9:06] Tunic's nods to the original Zelda go beyond the aesthetics and non-linear structure, though. The game gives little clues through collectible pages of an in-game instruction book.
+[9:15] The book's graphic design harkens back to physical instruction books.
+[9:19] There are even little marks drawn in pencil that make it look like someone else had been playing the game and making notes along the way, and you’re just picking up where they left off.
+[9:27] These manual pages all have tiny pieces of information about the world, the game's mechanics, and special features you have to connect yourself.
+[9:35] There's info on where key items are, how to upgrade your stats, maps of dungeons, combat mechanics, enemy behaviors, and tips.
+[9:44] The manual isn’t just written normally, though.
+[9:47] A lot of it is in a symbolic language that you have to decipher over the course of the game.
+[9:52] The whole thing is a nod to the bygone era of instruction manual tutorialization, where games sometimes relied heavily on the physical books that came with most games rather than putting necessary information to play within the game itself.
+[10:04] Yet, the game figured out how to update that concept to work in a modern context.
+[10:09] Tunic strings you along with a collectible that does that job and helps keep the game’s structure from becoming too frustrating to play.
+[10:16] All the information you need is right there in front of you, but not exactly when you need it, and not in a way you can just read without working a little for it.
+[10:24] If you took away that extra decoding step, the game would feel like it was spoon-feeding you answers. Take away the manual entirely, and the game would be unbelievably obtuse.
+[10:34] By making the instructions part of the mystery-uncovering process, Tunic put in a lot of work to present its information carefully, preserving the mystery and making it fun to solve.
+
+## Chapter 6: Cultural symbols in design
+[10:47] Bad Design Symbols are tricky things.
+[10:54] They’re all little games of misdirection.
+[10:57] Any time you use a symbol to communicate something, you’re relying on whoever sees it to infer your meaning without explicitly explaining what it is you mean.
+[11:05] Even in the best conditions, that’s gonna be super prone to miscommunication.
+[11:09] But when you’re working in a medium like video games, where the product is usually meant to be translated and localized across dozens of different cultures and languages, the risk of miscommunication goes up exponentially.
+[11:22] Not every symbol means the same thing across cultures.
+[11:25] Symbols are prone to getting lost in translation - the visual equivalent of a pop culture reference, if you don’t think them through all the way. Like this fun lil’ guy.
+[11:34] Most of my audience is in the English-speaking world, so you might not know what this means in Japan. To me as an American, this conveys the essence of Sprite.
+[11:43] Mmm, Sprite.
+[11:45] But this is called the Shoshinsha mark, and it’s the universal symbol for ‘This car is driven by a new driver’.
+[11:51] In Japan, that symbol has become so ubiquitous, it’s turned into a symbol that tries to communicate the idea of ‘Noviceness’.
+[11:59] In Japanese games, that inferred meaning pops up a lot. Like in Splatoon.
+[12:03] The background of the first name plate you get in Splatoon 3 has the Shoshinsha mark as part of its design. It’s evoking that the player is a beginner.
+[12:11] To the Japanese. To everyone else, it’s just a cool design flourish thing. It got swapped out from the ‘Are you a first-time player’ screen in Kirby Super Star.
+[12:21] It was used in some DDR games to indicate songs in the lowest difficulty mode that were especially easy to play.
+[12:27] It’s in Katamari Damacy as… oh, they’re just stickers here, that’s fine.
+[12:32] Now, this isn’t a bad design as in its ugly or anything, it’s just that this symbol is not able to communicate the idea it’s trying to communicate when it goes across cultures.
+[12:42] The Playstation controller layout ran into another example.
+[12:46] The cross and circle symbols are widely used stand-ins for ‘Yes’ and ‘No’ in Japan, which doesn’t perfectly match up with their meanings outside of there.
+[12:54] The circle is located on the right side of the 4-button layout, which is not where the usual ‘confirmation’ button was located on popular consoles of the time.
+[13:03] Often, that’s what you’d hit if you wanted to cancel.
+[13:06] Without that cultural connection of a circle meaning ‘Yes’ and without the implied layout hints of which location is for confirming, games that were localized all had to fend for themselves.
+[13:16] You got a mishmash of some games leaving the circle button as confirm and some switching it to cross.
+[13:22] Worse yet, since their functions are directly opposed, if a player were to auto-pilot, they could easily do exactly the opposite action from what they wanted to do.
+[13:32] A couple years ago, Sony made the non-Japanese behavior the standard for everybody, including Japan.
+[13:39] I’m sure that’s not confusing for anyone. Of course, translation can run into a similar problem sometimes.
+[13:46] Kanji are symbols too, in a way. When they’re partially used as decorative elements, they are sometimes just left untranslated.
+[13:53] Each monado symbol means something specific in Xenoblade, though trying to localize it in-game might not work too well.
+[13:59] If you saw ‘BUSTER’ written on the sword instead of this, that doesn’t really have the same visual pop.
+[14:06] Remember that localization isn’t just about translation.
+[14:10] These sorts of symbolic, cultural and contextual quirks are part of the job, and make each game a unique challenge to release in a new market.
+[14:20] Head down to the comments. We’re looking for new ideas for the next episode of Good Design, Bad Design.
+[14:25] If you’ve got a beautiful, artistic game, some clever UI system you haven’t seen before, some real disastrous menu layouts, or anything else you want us to talk about, let us know.
+[14:35] We’ve got other episodes in the playlist at the end of the video if you’re looking for inspiration, or just want to see us tear down Gungnir’s fonts again.
+[14:43] That’s always fun.
+[14:46] *chill vibes outro from Splatoon 3*

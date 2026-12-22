@@ -1,0 +1,18 @@
+Title: I Made a Game on RAMAYANA
+Playlist index: 120
+URL: https://www.youtube.com/watch?v=0b_Rr-AH-cs
+Segments: 12
+Source: YouTube 'Show transcript' panel
+
+[0:00] I was watching Ramayana No. Not this one The Anime One and I thought I could make a game out of it
+[0:07] something like uncharted or plague tale i picked up this scene for my game
+[0:19] and ram goes on a journey in search of the golden deer i open up unreal engine 5 and started off with the basic project - the third person template and started playing around with the controls
+[0:32] since ram is an archer i downloaded some bow and arrow animations from mixamo i opened up animation graph and merged all these animations
+[0:42] i implemented these animations in the unreal mannequin and created a simple bow and arrow system i also added a basic jumping system to make it more immersive
+[0:52] the arrow had to hit something so i made a simple ragdoll system i designed a map by assembling some cubes and created a path for our main character
+[1:06] i also placed some mob enemies in the scene i added some trees and bushes and other foliage to fill up the shot
+[1:21] this is how it looks like i designed ram using metahuman creater
+[1:39] ok he still looks a bit asian i created some clothes for him and weight painted them
+[1:51] i replaced the mannequin character with our metahuman for the mob characters i was going to use the goblin pack which was free this month
+[2:01] and for the random animals in the scene i was going to use the animal variety pack which was free a couple of months ago and this is how our AI looked like
+[2:18] and this is how it looks like

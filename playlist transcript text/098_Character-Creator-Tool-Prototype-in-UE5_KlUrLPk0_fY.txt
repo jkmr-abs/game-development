@@ -1,0 +1,82 @@
+Title: Character Creator Tool Prototype in UE5
+Playlist index: 98
+URL: https://www.youtube.com/watch?v=KlUrLPk0_fY
+Segments: 64
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction and aesthetics
+[0:01] hi my name is Danny Marty and this is my submission for the Character Creator tool here is the customization tool and
+[0:10] before we start I wanted to mention that uh I'm originally from Barcelona but uh I lived in California
+[0:18] and I'm currently living in Hawaii and I have been surfing since I was uh 14
+[0:26] years old so I'm very familiar with the surf and the skateboarding Aesthetics
+[0:32] and culture and I wanted to give some of that personality to the UI I didn't want
+[0:39] to spend a lot of time uh designing the UI but I wanted to give some of that personality so the UI has been inspired
+[0:49] by the skateboarding uh the graffiti and the tattoo Aesthetics here uh we have four slots to
+
+## Chapter 2: Basic character setup
+[0:57] create our characters I'm going to choose the first slot and then in the
+[1:03] next step we can choose uh a mail or a female and we can rotate the characters
+[1:11] so we we can have a a better look of how the characters look and um yeah I'm going to choose
+[1:19] let's choose the mail and then in the next step uh we can customize our
+[1:27] character so here I can rotate the character as well I can zoom in and zoom out and here I wanted to mention that I
+[1:36] know one of the requirements was to have uh four different characters to choose from but I wanted
+[1:43] to um do this uh from a different approach and um instead of having
+[1:50] pre-made uh characters we can create our own character so for example if we want
+[1:58] to make him more fat we can do that or maybe we want something more
+[2:06] muscular so we can have somebody who is yeah very muscly or perhaps having
+[2:14] somebody who is very tall or even we could do like a mix of all of
+[2:23] them because this is uh this is done by using um morph tar so that that allows
+[2:31] us for a very um extense uh customization but uh for this example
+[2:40] let's just have somebody who is a little bit just a little bit muscular then the next step uh it's hair
+
+## Chapter 3: Styling and customization
+[2:50] so maybe we want to zoom in a little bit and I created different hair styles so we can choose for
+[2:58] example this one and then we can have different facial hair as well so maybe a
+[3:05] mustache or a goatee or maybe a beard let's go with the
+[3:14] goatee then next step is the tattoos so we can have
+[3:23] uh this one or yeah I'm going to show all the tattoos I added so we have that
+[3:30] one or that one I wanted to mention as well that for
+[3:36] this UI um we could have uh icons instead of uh
+[3:43] sliders but because I wanted to work a little bit faster and the slider style it's easier to develop so because I
+[3:52] don't have to create each icon um that's why I created uh the tool
+[3:58] using uh sliders but for a Production Tool we could totally use icons that I
+[4:05] think it's visually more appealing and easier for the for the player uh finally uh we have the
+
+## Chapter 4: Apparel and final modeling
+[4:13] clothing let's let's change his do for a second uh for example this
+[4:20] one then for the clothing uh yeah in the same way we can have different uh like
+[4:27] uh shirt maybe let's do a white
+[4:36] T-shirt and we can add the
+[4:43] pants and here um and then finally the shoes so maybe the white shoes and here
+[4:51] I want to show once we have uh the hair and the clothes we could go back to the body and let's say we wanted we want him
+[5:00] to go back and be very tall so as you can see the morph targets
+[5:10] not only affect the body but they affect the the clothing as well so that's very powerful because allow us to create
+[5:20] very personal uh characters let's make him a little bit
+[5:26] not that tall and maybe a little more M since he's a skateboarder so he's
+[5:33] probably like thin but still mely from doing all of those streaks in the street
+[5:40] and probably running from the cops so um yeah let's say we are happy with this
+
+## Chapter 5: Saving and managing slots
+[5:48] version with this character I'm going to press the square on my controller and yeah here we save the the
+[5:58] character we can go back and restart the tool and as you could see uh it took
+[6:07] like a little second to load the character that's why that's because it has been the the tool has been
+[6:14] loading uh all the settings that we stored and once all of that information
+[6:22] has been loaded then spawn the character and uh applies the editing to the character
+[6:30] so uh we still have three slots and we could go back to our
+[6:37] character and let's say oh we want to change something make some edits so I'm going to select it and then let's say
+[6:45] well you know I think maybe the the other t-shirt looks better on him so I could have this one and say well uh yeah
+[6:54] let's save it so now we have our character there so
+
+## Chapter 6: Technical design overview
+[7:04] this concludes uh the presentation for the tool I wanted to mention that for this
+[7:11] customization tool I could use metahumans but I wanted to show a different approach instead I use
+[7:19] character creator humans they have the same features like the body and face
+[7:26] life caption and animations they have the realistic Anatomy uh textures and
+[7:34] shaders but the Character Creator um humans are more optimized they use less
+[7:42] bones and less um geometry which makes them more performant and easier to wre and animate on the other hand we have
+[7:51] more control and they are easier to customize uh regarding their bodies and
+[7:58] their faces and it's easier to create different hairstyles and custom
+[8:05] clothing I think you can find this approach uh more interesting and it offers many more possibilities than the
+[8:14] limitations that we have uh using metahumans I hope you like this customization tool and thanks so much
+[8:21] for this opportunity

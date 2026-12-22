@@ -1,0 +1,46 @@
+Title: How to Improve Yourself as a Game Programmer | Godot GDScript Tutorial | Pt -1
+Playlist index: 62
+URL: https://www.youtube.com/watch?v=QktmtVAy2ZE
+Segments: 34
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Intro
+[0:01] hello and welcome to the last episode in the GT script fundamental tutorial series the series is officially over I
+[0:09] will however be posting some videos here and there if I feel certain topics need to be covered for future videos however
+[0:18] now that the series is over what exactly do you do to improve yourself like many of us including me we started not
+[0:26] knowing much but our end goal is to have a complete foundation with the ultimate goal of getting into a higher level
+[0:35] understanding of game programming now no matter what you do no matter what language you learn in no matter what
+
+## Chapter 2: Problem Solving
+[0:42] industry in computer science you want to achieve programming at its core is basically problem-solving so since
+[0:50] programming is just problem-solving and because that is the case with game programming let's go ahead and take a look at what things you need to learn in
+[0:59] order to improve your ability to solve problems when it comes to game programming so once you've learned a
+
+## Chapter 3: Things to Learn
+[1:06] programming language and you've picked your framework basically once you've learned Gd script and once you've understood your framework in this case
+[1:13] Godot the next best thing to do is to refresh everything you know about with math and physics so with math you want
+[1:21] to get into geometry trigonometry and if you are able to and have time brush up on some calculus and on physics try to
+[1:29] learn the formulas for speed and acceleration now if you can only pick one thing in the section of math and physics it would be learning graphs just
+[1:38] learn Cartesian planes learn how to manipulate data points on an x and y axis because that's all game programming
+[1:46] is game programming is just manipulating objects in a Cartesian plane if you can understand that you can do about 80% of
+[1:54] game programming no problem with a strong programming language foundation and a framework foundation now once you've brushed up on your math skills
+[2:02] I recommend the next thing is algorithms now normally when you're doing programming in other areas such as web
+[2:10] development algorithms is not that important however you've chosen programming and game programming is math
+[2:17] heavy so trust me when I say this you will benefit a lot when it comes to algorithms so go ahead and Google
+[2:24] different types of algorithms learn it inside and out at least have a general foundation of the common algorithms you
+[2:32] may find yourself needing or using in game programming and then once you've gotten a grasp of algorithms the next
+[2:40] best thing to do is programming patterns now programming patterns are just different techniques programmers have developed over time to help solve
+[2:49] certain problems and there are quite a few programming patterns that do help you in game development a few patterns
+[2:57] that will help you in game development is the factory pattern and the command pattern those are just two however there
+[3:05] are many more programming patterns that will help you on your programming journey now if you have a basic foundation of programming languages your
+[3:13] Godot framework a basic understanding of algorithms at least a basic understanding of geometry and basic understanding of programming patterns
+[3:22] trust me when I say that you can build 90% of games out there the other 10% you'll have to learn about HTTP calls
+[3:30] that can be easily learned so this is just an overview of the things you should be trying to learn in your programming journey when you want to get
+[3:38] into game programming now the Godot tutorial YouTube channel will try to focus on all five of these areas however
+[3:47] this channel is new and we are not there yet unless you are from the future where we do have videos that cover these topics in which case please feel free to
+[3:56] watch those videos however until we do have those videos or rather until I have those videos uploaded make sure that you
+[4:03] actively learn so watch other YouTube channels read articles and most importantly practice what you learn when
+[4:11] it comes to algorithms basic math geometry and programming patterns that's all I have for you in the last episode
+[4:18] of the GD script fundamental tutorial series thank you for watching through the entire series thank you for subscribing and thank you for clicking the like
+[4:27] button I look for to seeing you in the next series have an amazing day

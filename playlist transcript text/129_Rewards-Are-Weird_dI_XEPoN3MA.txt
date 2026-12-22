@@ -1,0 +1,235 @@
+Title: Rewards Are Weird
+Playlist index: 129
+URL: https://www.youtube.com/watch?v=dI_XEPoN3MA
+Segments: 191
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: The Valkyrie quest dilemma
+[0:00] A little while back I replayed God of War  2018, and ever since I’ve been thinking a   lot about the Valkyrie sidequest. It involves a  challenging and engaging series of fights where
+[0:09] you’re pushed to learn the unique patterns  of each one and master new skills to overcome   them. And not only is it satisfying  to just get good enough to beat them,
+[0:16] but they also provide players with a lot of  materials and items that will make them far more   powerful. The quest culminates with the best and  hardest fight of the entire game against Sigrun,
+[0:25] the queen of the Valkyries, whose moveset is  comprised of all the moves of the previous   Valkyries and she unleashes them against you  at an overwhelming rate. What makes the fight
+[0:33] so cool is that you already know how to beat her  before going in, it’s just about getting used to   the pace of the fight and making as few mistakes  as possible.Even though this was the third time
+[0:42] I’ve finished this questline, beating her felt  incredible because the fight is that demanding,   and regardless of how many times I learn it,  everytime I go back it’s just as hard. After
+[0:51] the adrenaline of the fight wore off,  I looked over the spoils of the battle,   which included the retribution pommel, a  solid enchantment and some crafting material,
+[1:00] all of which would help me be even more powerful,  and thought huh, what’s the point of this shi—
+
+## Chapter 2: The purpose of rewards
+[1:12] The progression of the Valkyrie questline is  partially tied to progressing the main story,   so even though not every player will face Sigrun  at the exact same point, no matter what it will
+[1:21] happen pretty close to the end of the game,  meaning these pieces of gear will mostly be used   for just the final fight. The mileage of these  rewards will be better for those who play NG+,
+[1:31] but as I’m not one of those people , their  usefulness was super limited. And what makes   things worse is the final boss isn’t even that  hard. It is way easier than Sigrun and honestly
+[1:42] easier than a lot of the Valkyrie fights. It has  multiple checkpoints throughout and no section is   that long, so even if you do die, you’re not  going to lose much progress. Not to mention,
+[1:52] in order to be strong enough to take on Sigrun,  you’ll almost certainly have to find and level up   some of the best gear in the game so mix that with  the strong abilities earned from the beating her,
+[2:00] and it leaves you wildly overpowered for  the main quest, causing the final boss to   be a bit trivial. And, to be clear, that isn’t  necessarily a bad thing. Being able to decimate
+[2:09] anything in your path because you did a ton of  optional content can make you feel powerful and   like all the extra work you did paid off, and  that certainly is appealing to a lot of folks.
+[2:17] Personally though, I feel let down when what  should be a huge challenge isn’t. It ends up   feeling a bit anticlimactic—The final boss  of a game doesn’t need to be the hardest,
+[2:27] but when they are one of the easier  ones, it lessens their overall impact,   and here atleast, the fault lied with the  rewards I got for doing the Valkyrie quest.
+
+## Chapter 3: Types of game rewards
+[2:34] Rewarding players seems like such an easy thing  to do—you just give them something better than   what they had before, but if done incorrectly or  at the wrong time it can throw off the balance
+[2:43] of a game and lead to players feeling unsatisfied  with the stuff that should make them feel great.   It’s not just about giving players something  cool, it’s about making them feel like they got
+[2:52] something cool and that might sound the same, but  it is different. A lot more goes into the latter.
+[2:57] Now rewards come in all shapes and sizes.  Sometimes they are things you collect,   sometimes they are things you use,  sometimes they are stats you gain,
+[3:05] sometimes they are progress you make,  sometimes they are moments you experience,   and within each of those categories there are  many different levels of importance. Collecting
+[3:13] a coin in Mario will give you a brief moment  of feeling rewarded but that will sustain you   for about as long as it takes to grab it where  getting a star will make you feel better for
+[3:21] longer as well as have more of an impact on how  you move forward. Small rewards beget big rewards   and big rewards beget bigger rewards. Together all  kinds of rewards are used as breadcrumbs to help
+[3:32] usher players along in a way that ideally  leaves them feeling satisfied. And it’s   the question of how to make rewards actually  feel satisfying that is so tough to answer.
+[3:41] For the most part rewards can largely be split  into two categories: intended and optional,
+
+## Chapter 4: Intended vs optional rewards
+[3:46] although there is some overlap between the two.  Intended rewards are the things you are supposed   to get; they’re typically tied to the main line  of progression, and are composed of stuff the
+[3:55] developers don’t want you to miss. They come in  the form of moves that make up the core mechanics   of the game, items that have a significance  to both the story and gameplay, experience
+[4:04] points earned from taking out the enemies on the  primary path, and all sorts of other things. These   rewards aren’t necessarily mandatory as many  titles are a bit more open ended than that,
+[4:13] but more often than not they are, and the ones  that aren’t are still pretty hard to miss. As devs   can generally count on players receiving these  rewards, games are often balanced around them,
+[4:23] whether it be adding new challenges to account  for new abilities or introducing stronger enemies   to match higher leveled players. On the other  end, optional rewards are things gathered by the
+[4:32] player that aren’t necessary to completing the  game. These often contain similar things as the   intended ones, like weapons and experience points  and upgrades, but developers can’t guarantee
+[4:40] players will encounter them, so they tend to play  less important of a role. Optional rewards are   obviously tied to optional content, so it is much  harder to balance the core part of the game around
+[4:50] them as it’s impossible to predict how much of it  any given player will engage with. For instance,   if they balance a game for those who only do  the main objective and nothing else, the main
+[4:59] line of progression will become far too easy for  those who get a handful of optional upgrades. If   they balance it for those who spend all  their time treading off the beaten path,
+[5:07] it will make the game extremely difficult  for those who stick close to the main quest,   essentially turning all optional content into  mandatory content. So developers are faced with
+[5:16] the task of picking a spot on that continuum that  will feel satisfying to either the most amount of   players possible or to the demographic  they are primarily aiming to appeal to.
+
+## Chapter 5: Balancing difficulty
+[5:24] The most common approach seems to be where games  are balanced in a way that doesn’t require doing   specific optional content—otherwise it wouldn’t  be optional, but does call for doing some
+[5:32] optional content in order to not fall behind the  demands of the main part of the game. For example,   in any Zelda title, you don’t need to collect  any one heart piece, but if you don’t get any,
+[5:42] combat will be much harder because of it, and  unless you’re really good, you’ll probably die
+[5:46] a lot. With any optional reward like this, the  strategy is to scatter so many across the world
+[5:55] that even the least observant player will be  bound to stumble across a few of them. This can   be done for big rewards like heart pieces or small  ones like crafting materials, and the amount the
+[6:03] player will need to collect of either will depend  on their own skill as well the scope of the game,   but for the most part, things lean on side of  not needing to do a ton of optional stuff..
+[6:12] It’s meant to present the game in a way where  players will have somewhat unique experiences   by delving into different optional content but not  be pushed into spending a wild amount of time on
+[6:21] things that aren’t the main story. Given that the  majority of people who start a game are unlikely   to even finish it, this sort of approach that  has a more casual feel makes a fair bit of sense   as it lowers the risk of creating friction  that might make the player abandon the game.
+[6:33] So, while this isn’t universal, many games end  up containing a mixture of intended rewards,   optional rewards that the devs intend players to  collect a certain amount of, and purely optional
+[6:43] rewards. And if this all sounds like it must be  a nightmare to balance that’s because it is. No   two people will approach a game in the exact same  way, and while devs can attempt to fine tune it
+[6:53] for a certain type of player, most will still  fall outside of that. At a glance, it may seem   like optional rewards are the source of all this  trouble, and it certainly does add a complex layer   to it all, but to be honest, intended rewards  on their own are a hard thing to get right.
+
+## Chapter 6: Game progression rewards
+[7:07] Like, how often should players be rewarded with  something? Does it need to be an upgrade or can   it just be story progression? What sorts of  things will feel like a worthwhile reward?
+[7:16] How will it affect the game moving forward? There is a lot to answer and no one size fits   all solution as every game is trying  to accomplish something different,
+[7:24] and depending on its focus it might not need or  even be able to reward the player in certain ways,   but there certainly are patterns we see a lot  across games. So like for intended rewards,
+[7:34] they usually are either tied to game progression  or some form of character progression. Of the two,   game progression is definitely the simpler type  of reward as it is focused on just giving the
+[7:44] player more game to play. You finish a level  and you’re rewarded with a new one. You collect   the macguffin and you can now open that big locked  door to the next area. By making clear separations
+[7:53] between content, it gives players a moment to  celebrate the progression instead of taking it   for granted. That’s why we get flagpoles and nice  sound effects when a quest is completed—to make
+[8:03] clear that something notable happened. As long  as a game is enjoyable and players want to keep   seeing more of it, presenting progression as a  reward in these ways is a solid and easy approach,
+[8:13] even if it is a bit empty in terms of actual  substance. Character progression on the other   hand can be a far more powerful reward  but is also more complicated. It’s all
+
+## Chapter 7: Character progression
+[8:22] about providing fresh ways for the player  to interact with the established world,   whether that be through having higher stats or new  moves or special items. Getting more powerful is a
+[8:31] central theme in many many video games—and it  is something most players are motivated by so
+[8:37] any sort of reward that helps build to that can  go a long way, but this creates some challenges   as most games tend to get more difficult as  they go long, so how can a dev make a player   feel like they are getting more powerful while  also continuing to challenge them through out?
+[8:52] This can be accomplished in a few different  ways, and it really all comes down to execution.
+[8:56] For instance, in Sekiro: Shadows Die Twice there  are a handful of ways you can get stronger,   but the two that feel most impactful are by  collecting prayer beads and memories with the
+[9:05] former increasing your health and poise and the  latter increasing your strength. Prayer beads   are often a reward for taking out mini-bosses,  and memories are a reward for beating the main
+[9:14] bosses. For the most part though, these upgrades  are offset by the fact that enemies get stronger   in each new area. While they make it easier to go  back to past locations, there’s not much reason to
+[9:24] spend a meaningful amount of time retreading those  spots, so you won’t be benefitting in that way all   that often—not to mention some of those areas  shift and become harder as the game progresses.
+[9:33] By and large, these stat increases only serve to  keep the player on pace with the increased stats   of enemies. Essentially it’s inflation. It’s a way  to make you feel like you’ve been given something,
+[9:43] like you’ve gotten better, but it doesn’t really  change the balance of things—it just feels like   it does. Obviously if you do all the optional  fights, you will be a bit ahead of the curve,
+
+## Chapter 8: The illusion of power
+[9:52] but even then, defeating the bosses still requires  actual player skill, so it will still mostly feel   like a consistent challenge. Now, if these  upgrades were taken away and enemy health
+[10:03] and damage didn’t increase as you progressed,  functionally, things wouldn’t be that different,   but I do think it would feel different because as  dumb as it is, people like seeing number go up.
+[10:13] Once you get deep into a game, it feels better to  do 100 damage instead of 10 even if it is taking
+[10:19] out the same percentage of an enemy's health.  Something about it feels like progress. So,   for games that reward players with things like  stat upgrades, that mostly just boil down to
+[10:28] doing a little more damage or taking a little  less of it, it’s more about the illusion of a   character getting stronger than anything else. And  Sekiro sells that illusion well. Generally after
+[10:39] beating the boss of an area and heading to the  next location, the enemies there will be smaller   and weaker, and can often be dispatched in just  a few hits. Compared to the challenge of a boss,
+[10:48] this makes the player feel as if they’ve  gotten way stronger. As they continue along,   enemies start to get more deadly and hard to deal  with again, and it all climaxes with the boss who
+[10:57] takes a considerable amount of effort and skill  to best. After that, the process repeats allowing   for that newfound strength to feel effective  again. This approach rewards players both by
+[11:06] acting as a release of tension and as a way to  make their new, bigger numbers feel impactful   even if in the long run, they aren’t changing  all that much. I don’t think every game needs
+
+## Chapter 9: Meaningful gameplay shifts
+[11:15] to aspire to this exact difficulty curve—it  all depends on what it’s trying to accomplish   and who it is trying to appeal to, but I do think  this approach has become so popular for a reason.
+[11:26] It’s a constant push and pull between power  fantasy and intense challenge, that can give   rewards like stat upgrades a way to shine while  still always asking for more from the player.
+[11:35] And I think this is part of why enemy scaling  generally feels a bit off. Having most things   in world level at the exact rate you do,  smooths out these peaks and valleys that
+[11:44] offer much needed tension and release, in turn  leading stat upgrades to feel less meaningful.
+[11:49] Anyway, regardless of the fact that stat  upgrades can be a solid enough reward if   implemented cleverly, they are still an  artificial kind of reward. Effective,
+[11:57] yeah, but not all the interesting to actually  get as intended stat upgrades don’t really do   much to change the actual gameplay. So this  is why I find rewards that truly shift the
+
+## Chapter 10: Metroidvania reward structures
+[12:06] experience and not just my perception of the  experience to be the most satisfying. Things   that truly shift the experience instead of just  your perception of the experience. A title I   played recently that does this pretty  well is Convergence: A League of Legends
+[12:14] Story. Which, by the way, Rest in Peace Riot  Forge—you deserved so much better. As you   work through the game you unlock new abilities  and almost every single one changes how you’ll   approach both platforming and combat. Having most  of the abilities be useful in multiple ways made
+[12:24] them feel really valuable, and as I implemented  them into my playstyle more and more, I started   to feel super powerful especially in fights. And  it wasn’t because I just did more damage, it was
+[12:33] because I could utilize my new abilities in a way  that made me more effective and efficient. Each   upgrade made the game more fun to play, leading  to rewards always feeling great to get. Fights
+[12:43] largely continue to get more complex throughout,  which not only made me feel good for understanding   how things worked on a deeper level but also  helped combat never get stale. In general,   metroidvania’s like Convergence do a better job  of rewarding players in this way because they   kind of have to due to their core principles. If  a world is created with barriers that can only be
+[12:53] overcome through upgrades found on the journey, by  default players will have to be rewarded with said   upgrades. These games are designed to regularly  recontexualize how the player views the world,
+[13:03] creating a lot of fertile ground for rewards that  feel meaningful. And honestly I imagine this is   part of why metroidvanias, especially ones  that focus on adding upgrades that impact all
+[13:12] aspects of gameplay, have become so prevalent;  players actually get something worthwhile,   and the gameplay is constantly evolving. Another  genre that does this well and has become wildly
+[13:21] popular are Roguelites where every run you get new  rewards that completely change up how things work,   leading to tons of fresh feeling gameplay. This isn’t to say that every title should be
+
+## Chapter 11: Rewards that simplify play
+[13:31] based around abilities that constantly shift how  things work—not all games need to be optimized   in this way, and if they were it would lead  to things feeling stale, but it definitely   is the reward structure that I think has the  highest potential for player satisfaction.
+[13:44] Of course not all upgrades that recontextualize  how you play a game are created equal. Making   multiple abilities that meaningfully fit into  every phase of a game is a massive undertaking,
+[13:54] and depending on the core gameplay  loop it can be especially hard   to develop interesting and novel  abilities to reward players with,
+[14:00] and unfortunately this sometimes leads to games  rewarding them with things that make them engage   with the game less instead of more. Take the  famous not indie indie game, Dave the Diver.
+[14:10] In it, you collect fish to sell at your sushi  restaurant which earns you money that can be   spent on upgrades to help you get more fish and  to sell more sushi at your restaurant. At first
+[14:18] this is all in service of growing the restaurant,  and that’s when the game feels at its best. You   get more air in your tank to dive for longer and  bigger storage to carry more fish on each go,
+[14:28] and take on more responsibilities at the  restaurant in order to make more money and   make customers happier. But this is pretty  short lived and overtime the focus shifts to
+[14:36] a questline that doesn’t have all that much  to do with the restaurant. As this happens,   the upgrades you’ll start to unlock like the  fish nursery and better employees lead to you
+[14:45] doing the core part of the game less. Especially  with the restaurant sections, by the mid game,   the employees cover the vast majority of  responsibilities, and pretty much the only
+[14:53] thing I was left with to do was wash dishes.  Every new wrinkle to the gameplay gets quickly   phased out because the staff do the tasks faster  and more effectively than you can. As for the   diving part of it, once the nursery is  unlocked you don’t need to catch nearly as
+[15:00] many fish in order to be properly stocked at the  restaurant, and really after only a bit of setup,   it pretty much replaces the need to gather fish  at all. These approaches solve the problem of the
+[15:09] gameplay loop getting stale by just having you  do less of it, which I don’t think is the ideal   solution—it’d feel much better if these gameplay  aspects expanded in complexity instead of being
+[15:19] simplified. And to be clear that doesn’t  mean there can’t be any automated aspects.   A game like Factorio is all about setting up  automated systems that allow you to gather
+[15:27] more resources, and that’s what makes it feel so  great, but as those systems expand in scope, new   problems arise for the player to solve, meaning  there is always something new and interesting
+[15:34] to figure out. The upgrades in Dave the Diver  though feel more like the be all end all. So as   the focus shifts from supplying and managing  the restaurant to completing story missions
+[15:44] filled with really basic mini-games and puzzles,  it loses a lot of steam. Dave the Diver tries to   do a little bit of everything leading to it being  a shallow experience, and while early on my brain
+[15:54] was buzzing from constantly being rewarded for  doing one thing or another, by the end all those   rewards never grew into something that felt  important or made the game more interesting.
+[16:03] It’s also worth noting that intended character  progression isn’t always just based around devs   doling out specific stats and abilities at set  points in order to make the player feel a certain
+
+## Chapter 12: Player agency in rewards
+[16:12] way. For instance, skill trees give players  control over what their character can do. While   plenty of games end up having some skills on the  tree that are mandatory or close to mandatory, for
+[16:21] the most part the various choices on it represent  one viable approach to the game.While plenty of   games end up having some skills on the tree that  are mandatory or close to mandatory to progress,   for the most part the various choices on it  represent one viable way to progress through the   game. Players aren’t just rewarded with a new  ability, they are rewarded with the chance to
+[16:30] choose the ability that they are most interested  in, creating a sense of player agency and the   potential for more replayability for those who  want to go back and see other builds. A similar
+[16:39] thing can also be achieved with stats that the  player gets to allocate themselves that are tied   to weapon or ability requirements, but skill trees  have definitely become the more popular option
+[16:47] most likely because of their simplicity. There are  a few issues with them of course. One being that   not every ability on a path is something the  player will actually use or be interested in
+[16:56] using, but they may have to choose it in order  to get to the thing they are actually working   towards, causing the moment to moment progression  to feel less satisfying. Also, as the player isn’t
+[17:04] guaranteed to have specific abilities, this makes  it harder to design the world and encounters with   it in mind, potentially limiting the amount of  interesting interactions the ability can have.
+[17:14] And this is one of the same issues  that comes up with purely optional   rewards—their importance has to be understated  as it isn’t something all or in some cases even,
+
+## Chapter 13: Handling optional content
+[17:22] most players will come across. The more  interesting an item, mechanic or ability is,   the more it begs the question of if it  should just be a core part of the game,
+[17:31] the logic being if something is a certain level  of cool and fun, then players shouldn’t miss it.   This means optional rewards tend to fall into  this space of being good and valuable enough to   still want to go after, but not so interesting  that people may miss the best stuff in a game.
+[17:44] Although some devs don’t seem bothered at all  by this idea. A recent example that falls into   this camp is Animal Well. I won’t spoil or show  any specifics as the thing that makes the game so
+[17:54] neat is figuring stuff out for yourself, but it  is filled with so many secrets that almost feel   like they weren’t meant to be discovered—and in  fact I don’t think a few of them really were,
+[18:04] and there are some major rewards that change  up how you engage with the world dramatically   that I imagine a lot of people who roll  credits will never even see. Doing this
+[18:13] is a huge risk though as if things are easy  to miss a lot of players will probably miss   them and potentially be left feeling like the  game was lacking in content. It takes the devs
+
+## Chapter 14: Overwhelming reward systems
+[18:23] having a strong understanding of and a lot of  trust in their target audience to pull off,   and I imagine most studios come to the  conclusion that it is not a worthwhile risk.
+[18:32] So instead we get a lot of stat upgrades whether  that be for the character themselves or their   gear, weapons that oftentimes just do slightly  more or different kinds of damage, and, of course,
+[18:42] cosmetics which don’t have gameplay implications  but do let you change up the visuals a bit. These   rewards aren’t bad—I mean personally getting  cosmetics doesn’t motivate me all that much,   but I know it works for a lot of people;  regardless all of them can shake things up
+[18:50] just enough to keep you looking for more  and the ones that improve stats will add   to that feeling of progressing  a character that players crave,   but but they don’t feel as important, and  they also have a number of other costs.
+[19:00] One being that if the player is rewarded with  too many different things, they might not have   much use for a lot if. Consider, Elden Ring. It  has an overwhelming amount of places to explore
+[19:10] and rewards to get. Everywhere you go will net  you runes for leveling up and oftentimes a few   materials that you’ll certainly make use of, so  you’re never gonna walk out of a place having
+[19:19] gathered nothing of value, but when clearing  a cave or crypt the major reward for killing   a boss generally will be a new weapon or spell,  and most of the time you won’t even be able to
+[19:29] use it. It’s great that they are a unique reward  and as fromsoft is fromsoft the weapons rarely   just offer stat upgrades, they’ll also provide  unique movesets that will have some impact on
+[19:39] how you approach combat, but as everything in the  game has stat requirements you can’t experiment   with a new weapon or spell the moment you get  it—to get a real feel, you need to respec your
+[19:48] character which uses a limited resource. And  for weapons, in order to see how it compares   to your previous one, you’ll need to upgrade it,  and while most smithing stones are not finite,
+[19:57] you’re not exactly drowning in them either. It  would take a lot of grinding to get enough to   upgrade multiple weapons meaningfully. While  there is excitement to not knowing what you   might come across, the reality is most of  the time, the actual reward is not for you.
+
+## Chapter 15: Predictable reward mechanics
+[20:11] The solution to this issue is to just have a  few set rewards that the player will pretty   much always want to get, and this is how Tears  of the Kingdom does it. Like its predecessor,
+[20:20] Tears of the Kingdom has a small pool of rewards  that are all tied to doing specific things,   so players will generally know exactly what  they’re going to get based on the thing they’re
+[20:28] engaging with. Doing a shrine will net them a  light of blessing, exploring the depths will bring   them zonaite and Crystallised Charges, clearing  out caves will get them a bubbul gem, and so on
+[20:37] and so on. All of these things have pretty obvious  value, and as players will almost always know what   they’re going to get, they can prioritize doing  the stuff that is most useful to them. Now, the
+[20:48] problem with this is it becomes super repetitive.  For a game that props itself up as one where you
+[20:53] uncover secrets, what you actually uncover rarely  is one. It’s probably just a korok seed. Also,
+[20:59] if one type of reward isn’t of all that much use  to how you approach the game, then you’ll be more   likely to stop interacting with whatever place  gets you that reward, making large swathes of
+[21:08] the gameplay no longer relevant to you. There are  a few bigger quests where the reward is unclear,
+[21:14] but there’s really only one instance where you  get a permanent reward that feels unique and   it’s awesome, but for a game of this size, they  don’t do it nearly enough. Most of the time it is
+[21:23] just a bigger version of the stuff you normally  get, and I don’t know, there is nothing quite   as deflating as doing a long mysterious quest to  find that there is just a heart piece at the end
+[21:32] of it. So naturally, the solution for this issue  is to have unique rewards within every place you   explore and yeah, the point is both approaches  can lead to a fair bit of disappointment.
+
+## Chapter 16: Optional content consequences
+[21:42] And look, these are two of my favorite games, so  it’s not as if these reward structures ruin them,   it’s just that they don’t always provide the  satisfaction they’re meant to. I think one of
+[21:50] the biggest ways that takes shape in both games  touches back on the problem that I talked about   at the start of this video: that collecting too  many optional rewards can make things too easy.
+[22:01] Optional content acts as a way to essentially  augment the difficulty—the more things you do,   the easier things will get. While this is  great for those struggling, it acts as a   consequence for those who like to explore but  also want things to always feel challenging.
+[22:17] And to bring it back fully, this is why  the Valkyrie quest in God of War 2018   left me feeling so conflicted; I lose out on  a certain experience by engaging with optional
+[22:26] content. While part of what makes optional  content special is the fact that it can be missed,   this isn’t a great reason to miss it. Now  of course, there are ways developers try to   address this. For instance, with God of War 2018,  even though doing the Valkyrie quest line makes
+[22:33] you overpowered for the main part of the game,  you do still have to take on the Valkyrie’s who   are extremely challenging. So those looking to be  pushed to their limits might not get that from the
+[22:41] main game, but will from the side content, which  is something. To Sony Santa Monica’s credit, the
+[22:49] sequel, Ragnarok improves things a bit by placing  the hardest optional fights in the post-game, so   the rewards you get from it won’t impact anything  in the main part of the game, but it does also
+[22:59] make the gear you get feel even more pointless  as it’ll probably be the last thing you do. To   be honest both feel like half measures. Both feel  like a bit of a half measure though—I much prefer
+
+## Chapter 17: Satisfying endgame challenges
+[23:07] when games take the next step of rewarding the  completion of side content with unlocking a new
+[23:13] challenge that is tied to the main content, the  prime example of this being Hollow Knight. Doing
+[23:22] the optional stuff will get you more abilities  and charms and health and soul, generally making   the main bosses easier, but also doing pretty much  everything unlocks the true final boss, who is a
+[23:32] considerable challenge. In some ways it ends up  being the best of both worlds because to access   the true final boss you still have to fight the  original final boss, and for those who have taken
+[23:41] the time to collect everything to get to this  point, he will be kind of a pushover, allowing   you to live the power fantasy while also still  being challenged by what comes next. The last
+[23:50] thing you do will also be the hardest thing you  do, and the reward of relief from being done with   it feels better than anything else could, but you  do also get a more satisfying ending to the story,
+[24:01] and that’s great as well. I do get why God of War  2018 didn’t follow this exact approach—having the
+[24:07] Valkyrie questline change the main questline in  a meaningful way would most likely require the   game to have a significantly different ending  for the new path, and as the title is very
+[24:15] intentional with the story it is trying to tell,  a split like this would work against creating   the impact it’s aiming to make. I do still think  it would have been a more interesting approach,
+[24:24] but they clearly didn’t want their best  emotional beats to be missable as that would make   the climax not hit as hard and the sequel be  more confusing for those who didn’t do it.
+[24:33] This is understandable, but I do find myself  wishing more developers were unafraid of whether   or not people encountered the best parts of their  game. That is the beauty of optional content and
+[24:43] rewards—not everyone will experience them. They  are something the player has to work to uncover
+[24:49] and as they are not just readily handed over, it  feels exclusive and special, it feels like forming
+[24:54] your own narrative. It has to be earned, and when  the reward is something that feels substantial,   that isn’t what you’d normally expect to be  rewarded with, there is something about being
+[25:03] a player who earned it that feels spectacular.  And I don’t even think it is about other people   missing it, instead it's knowing that you so  easily could have that makes it hit so hard.
+[25:13] I think with a lot of games, the type  of player who would most enjoy pursuing   optional rewards—that being those who love a  challenge, who revel in uncovering mysteries,
+[25:22] who want to get the most from a game—aren’t  who they are designed for. And even though I   think that is a bit of shame, I do struggle to  say that they should be designed for that kind
+[25:31] of player because at the end of the day it  makes sense why devs would focus more on the   experience of the average player rather than of  this relatively small subsection. Developing a
+[25:41] game involves spinning many plates, and while  it is easy to say that every title should have   meaningful optional content that elevates the  experience and gives players a new challenge
+[25:49] to engage with, that can’t and won’t be a  priority for every developer. To get made,   games need to be able to sell, so design and  balance decisions will always be impacted by that.
+
+## Chapter 18: Conclusion on reward design
+[26:00] Rewards are a necessary but flawed part of games.  They can help signify the importance of a task,
+[26:06] offer ways to evolve what a title is about, and  motivate players to play more. However, they also   can trivialize the core gameplay of a title,  provide something you’ll never actually use,
+[26:16] and become predictable and stale to collect.  Making rewards feel good is a delicate balance   that goes beyond the pure function of a thing  and into the player’s perception of a thing,
+[26:25] which is immensely difficult to manage. Not  every person is as extrinsically motivated as the   next, but the immediate positive feedback  that comes from doing something and getting
+[26:33] something for it, is an amazing feeling to  experience, especially as it isn’t something   we get in our daily lives. You generally don’t  get paid the moment you’re done doing a task,
+[26:42] you don’t find cool and useful stuff that’s also  free by just looking around for it, and you can’t
+[26:47] just put a point into a skill to master it, you  need time and practice. Rewards in games let you
+[26:55] know that you are doing the right thing, and that  is immensely appealing. I don’t expect my issues
+[27:04] with how many games do rewards to go away—Like  most aspects of game design, it is impossible   to balance perfectly for each and every player.  But I do hope to keep seeing titles that push the
+[27:15] boundaries of what rewards can be, so that I can  feel surprised and delighted when I earn them.
+
+## Chapter 19: Sponsor message
+[27:24] Sometimes though the best reward you can get  is one you give yourself, like I don’t know a   backpack with more hidden pockets than you could  imagine or a sling that lets you have a fanny pack
+[27:33] without having to admit that you have a fanny  pack or a tech kit that can cleanly carry your   Switch or another small bits of equipment, and  of course you can get all these things from this
+[27:41] videos sponsor Bellroy. Bellroy makes a ton of  awesome products that are all focused on keeping   you organized and looking stylish. They provide  functional yet sleek ways to carry your stuff,
+[27:51] and they do a lot to minimize the environmental  impacts of making things by using sustainable   materials like eco-tanned leather and recycled  nylon. I genuinely use bellroy products everyday,
+[28:00] I’ve bought from them in the past and I will buy  from them again, which is the best recommendation   I can give. So, yeah, if you’re like me and  love quality bags and cool little accessories,
+[28:09] click the link in the description to get  10% of anything at bellroy.com. Whatever   it is I’d bet it will help out in one way  or another. Also, they make for great gifts   to give to other people. Anyway, thanks  to Bellroy for sponsoring this video.
+[28:21] For all of you still here. Thanks. I’d  like to thank my patrons for making this
+[28:26] channel possible. I hope you all have a great day  and/or night, and I will see you in the next one.

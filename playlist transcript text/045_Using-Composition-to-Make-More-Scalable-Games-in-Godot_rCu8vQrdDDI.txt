@@ -1,0 +1,98 @@
+Title: Using Composition to Make More Scalable Games in Godot
+Playlist index: 45
+URL: https://www.youtube.com/watch?v=rCu8vQrdDDI
+Segments: 78
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction to composition
+[0:00] think of every component you build as your own Godot node ask yourself this what is the minimum set of reusable
+[0:07] functionality that you can put in node form that is guaranteed to be useful across a number of unique scenes
+[0:14] you may have heard the phrase prefer composition over inheritance when you are making games in the Godot engine but
+[0:22] what exactly does this mean what is composition how is it more preferable sometimes than inheritance so
+
+## Chapter 2: Building entity nodes
+[0:29] composition is essentially the composing of functionality out of smaller parts of functionality this is actually how Godot
+[0:36] works as one of the main pillars of the engine so I'm going to create a new entity for my game and I'm going to show you exactly how composition can be used
+[0:45] to make a more maintainable and a more scalable game I'm going to create a new 2D scene and I'm creating an entity which has a base of a character body so
+[0:53] I'm just going to go ahead and create my character body 2D so there's my node that gives me movement functionality now this character is kind of bland so we
+[1:00] probably want a Sprite so let's add a Sprite and let's bring over this asset so I've actually already used composition here I've used the character
+[1:08] body 2D so that I can use movement and collision functionality but I didn't have a way to provide visual to this node so I had to use a different node
+[1:16] for that which is the Sprite 2D this doesn't have any movement capabilities associated with it whatsoever it only displays my Sprite and the character
+[1:25] body 2D is actually not complete either because I need to add a collision shape 2D which is responsible for holding a certain shape so you can see I'm already
+[1:33] composing my entity just using the built-in Godot functionality I've provided a visual with the Sprite I've provided a collision box with the
+[1:42] Collision shape 2D and I'm using the character body 2D for movement of course I can do a lot of other things too if I need a timer I can add a timer to this
+[1:49] node if I need audio I can put an audio stream player each of these has a very specific set of modular functionality
+[1:57] this audio stream player 2D is not unique to this scene I can use the audio stream player 2D node anywhere that I want my game because it's minimal and
+[2:05] it's modular and it's designed to be used in many different contexts in a generic way so we can actually extend this sort of design pillar by creating
+
+## Chapter 3: Inheritance vs composition
+[2:14] our own components that have game specific logic that allow us to build the game in a scalable manner so for
+[2:21] instance this entity needs to be able to be shot and killed by the player well one thing I could do is I could use inheritance and I could define a
+[2:30] entity-based class that has all of the methods that I need to handle collisions and take damage from player attacks the
+[2:37] problem is that I paint myself into a corner by basically saying all of my entities have to use this behavior and as soon as I have an entity that's going
+[2:46] to have different behavior that is going to need to engage with the game in a slightly different way I may actually be limited by the functionality that I've
+[2:54] written into my entity based class and I may need to further fragment the classes in order to get more granular with the behavior if you have a lot of entities
+[3:01] in your game or in my case I have a lot of different gun types so here I've got a worm gun and I've got a shotgun do you see how they have wildly different
+[3:09] Behavior the worm gun shoots worms that crawl along the floor and move in a random pattern and the shotgun is more predictable and shoots three bullets at
+[3:16] a time with the amount of guns with different behaviors that I have in the game extending them all from the same Base Class would become very unwieldy
+[3:24] very fast and it would limit my ability to make new wild gun designs so that's the problem with inheritance so what can
+[3:31] we do to use the composition pattern in our own way alongside the Godot way of doing composition I'm going to show you how we can do that by building out this
+[3:39] entity for my game right now so what does this entity need to do well it needs to accept hits from the player so I'm going to go ahead and instantiate a
+
+## Chapter 4: Creating custom components
+[3:48] child scene and I have this health component and health component has a configurable amount of Max Health as well as this suppressed damage float
+[3:55] which is UI related that's it and this health component if we go into it it's written in C sharp but it's pretty easy to understand this health component it has a max health value and it has a
+[4:04] current health value the only thing that this health component does is it has methods for dealing damage and healing and also setting up the initial health
+[4:11] and other health scaling related methods here that that's it it also emits signals when the health changes or when the health hits zero there is no other
+[4:20] logic in this health component all it is doing is keeping track of the current health number and emitting signals related to health changing or health
+[4:29] depleting to zero so this alone doesn't do anything I could apply a million damage to this entity and nothing would happen why because again this is only
+[4:37] keeping track of Health okay so how do we actually get the entity to die well the entity needs to be able to receive hits again this health component only
+[4:45] keeps track of the health number it does not handle collisions so what I need to do is I need to add my hurt box component and my hurt box component has
+[4:52] a base of area 2D and down here it has a way to connect a health component so this health component can actually be filled in with our health component and
+[5:00] now if I go to my hurt box component what does this do well this is the same sort of thing as the health component this has methods related to Bullet
+[5:08] collisions so there's a method here can't accept bullet Collision that determines the validity of accepting a collision and then there there's this main method here which is handle bullet
+[5:16] Collision which takes a bullet as an argument and then it does everything it needs to do to handle that Collision including emitting a signal that can be listened to by other nodes the other
+[5:25] thing it does is it takes that health component and if the health component is supplied it will call damage on that health component with the damage that it
+[5:33] is receiving from that bullet and that's it so this is using composition in the same way that the character body 2D is using composition the character body 2D
+[5:40] works by itself but it doesn't work entirely until you define a collision shape well in the same way I have the hurt box component which is fully
+[5:49] capable of accepting all collisions but the collisions will have no consequence until you've connected the health component to it so that it can actually
+[5:57] change the health of the entity but this hurtbox component by the nature of it being an area 2D actually has another component that it needs which is another
+[6:06] Collision shape 2D which defines the hurt box area of this entity so I think you're probably understanding the pattern by now so I have another
+
+## Chapter 5: Movement and pathfinding
+[6:14] component for this called a velocity component let's take a look at the velocity component you might have guessed this by now this velocity component only contains methods related
+[6:22] to manipulating a velocity variable all it does is provide acceleration functions or deceleration functions or
+[6:29] functions for manipulating the velocity or getting details about the velocity that's it so it keeps track of a calculated velocity that I can then use
+[6:38] in any context that I want it doesn't even need to be related to a character body 2D and the nice thing about doing this component design too is that you
+[6:45] can just export your variables so you can change for instance my max speed or my acceleration coefficient so this velocity component won't move the skull
+[6:52] until I explicitly call the move method on it but it also doesn't do any pathfinding so we're going to introduce the pathfind component and this pathfind
+[7:00] component accepts velocity as an exported node so I'm going to drag the velocity into there and why does the pathfind component need velocity well the reason is because I have a method in
+[7:09] here called follow path which will take the current path and accelerate the velocity in the direction of the current path so that's why a velocity component
+[7:17] is needed but again this class only has methods related to navigating in a 2d environment and that's basically my
+[7:24] entity setup now with this pattern you are still going to need to write scripts in the same way that you have to write scripts if you're just building out your
+
+## Chapter 6: Wiring components together
+[7:33] scene with the built-in Godot nodes right but the way that you should think about it is that your root script so the script that I'm going to add to this skull root here is only designed to be
+[7:42] the glue that connects everything together it should be a lightweight script that just handles the specific logic that your entity needs and the
+[7:49] specific interactions between each component so let's go ahead and write that right now again this is C Sharp but it should be pretty easy to follow so look at how lightweight this script is
+[7:58] going to end up being so with just this Bare Bones script my entity is now going to move toward the player so let's go ahead and test that there we go I have
+[8:06] an entity following my player and again I don't need to do any code to change things like the movement speed or like the health so let me show you so my
+[8:15] velocity component here let's turn up the acceleration coefficient and turn up the max speed to be very high and then I'm going to take my health component
+[8:23] and I'm going to turn up the max Health to 100. so now if I run it look at how much faster the enemy is moving and also how much more damage I can do to it
+[8:30] before it does so that is basically how you can design your game to be maintainable and scalable think of every
+
+## Chapter 7: Scalable design principles
+[8:37] component you build as your own Godot node ask yourself this what is the minimum set of reusable functionality that you can put in node form that is
+[8:46] guaranteed to be useful across a number of unique scenes health is an obvious one hurt boxes are an obvious one so think about that where this can go wrong
+[8:54] though and you have to be careful about is you don't want to get so granular that you end up needing to build like a hundred components in your tree you
+[9:01] hould still use a script for the very specific functionality for instance I don't do my state machines in a generic way I don't do them in a node-based
+[9:10] fashion I just write the state machine Logic for each entity because because they end up being so specific to that entity's behavior that it's hard to
+[9:18] modularize into a reusable system so what I did was I made my basic state machine class reusable but then I just
+[9:25] have to write the code and yes there's a lot of repeated code a lot of times the target acquisition is very similar a lot of times the attacking is very similar
+[9:32] but they're different enough to the point where it's not worth trying to come up with a generic solution it just ends up becoming more complex so that's it that's how you can make your games a
+[9:41] little bit more maintainable and scalable using composition in Godot I hope that you learned something and I hope that this was useful subscribe to
+[9:49] stay up to date with gun game and I will see you in the next video thanks for watching this video please consider liking and subscribing check out the
+[9:58] links in the description to sign up for my email list at firebelly.com to learn how to build a 2d platformer in the Godot engine and to support my work by
+[10:06] purchasing one of my games on steamor itch.io all those links are in the description
+[10:11] [Music]

@@ -1,0 +1,50 @@
+Title: Super Mario 3D World's 4 Step Level Design
+Playlist index: 16
+URL: https://www.youtube.com/watch?v=dBmIkEvEBtA
+Segments: 34
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: The innovation of 3D World
+[0:00] Hi, this is Mark Brown with Game Maker's Toolkit, a series on video game design, and I want to talk about Super Mario 3D World: a game that is bursting at the seams with ideas.
+[0:11] This is a game with Conkdors and flipswitch panels, double cherries and cannon boxes, switchboards,
+[0:17] Ant Troopers, beat blocks, trapezes, Grumblumps, footlights, and piranha creepers. This game has innovation in abundance.
+[0:26] So how does Nintendo manage to cram so many mechanics into the game without making it bloated, or incomprehensible, or stuffed with tutorials?
+[0:34] You best ask this guy: Koichi Hayashida, who is co-director of 3D World and has, over the course of a few games, developed a level design philosophy that allows for rapid-fire invention.
+
+## Chapter 2: Level design philosophy
+[0:45] Essentially, stages are four-part self-contained showcases for new ideas where a mechanic can be successfully taught, developed, twisted, and then thrown away in about five minutes flat.
+[0:56] Each level starts by introducing its concept in a safe environment. Cakewalk Flip has panels that switch from red to blue when you jump, and you'll see that as soon as you hop up
+[1:05] to this platform. The first batch of panels are hovering over a lower level so if you fall you don't lose a life.
+[1:11] The concept is then established further. In this section there is no safety net... ...and here, you'll have to deal with the flipping panels as you climb up the cliff face.
+[1:22] Then comes the twist. Towards the end of each stage, the concept is turned on its head in some way, to either challenge your mastery, or to make you think about it from a fresh
+[1:31] perspective. In this case, we have to deal with flip panels while also dodging the blast radius of this bumper enemy, which we fought a little earlier in the stage.
+[1:38] And finally, we get the conclusion. Each level gives you one last chance to show off your skills with a suitable flagpole sequence.
+
+## Chapter 3: Kishutenketsu in Mario
+[1:49] Hayashida has explained, in an interview with Gamasutra, that he's inspired by a narrative structure called "kishōtenketsu" which is used in four-line Chinese poems and four-panel Japanese comics.
+[2:00] Each of these stories introduces a concept, develops it, hits you with a twist that changes things, then offers a conclusion. So, similarly, each Mario level has a satisfying arc of introduction, development, twist, and conclusion.
+[2:14] Optional collectibles like green stars and stamps offer even more twists, and even tougher challenges. And Nintendo can swap out the flag pole conclusion for a boss fight, like
+[2:23] in Bowser's Highway Showdown which introduces and develops explosive footballs in preparation for a battle against Bowser.
+[2:30] And it can also reintroduce mechanics from earlier in the game at a moment's notice, confident in the knowledge that if you've got all the way to The Bowser Express, for example
+[2:38] you'll know about swinging spikes, Conkdors, Bullies, and Ant Troopers, from your run-ins in previous stages.
+
+## Chapter 4: Evolution of level design
+[2:45] It's interesting to see how this design changed over time. You start to see it form in Super Mario Galaxy, where Hayashida was level design director, but the game's galaxies are more
+[2:54] often a hodge-podge concoction of gimmicks rather than a single concept which is seen through from introduction to conclusion.
+[3:01] Take Gusty Garden Galaxy's Bunnies in the Wind, which is initially about these Floaty Fluffs, but then it's about beanstalks, and it concludes with a foot race with a rabbit.
+[3:09] Don't get me wrong - this game is brilliant in its unpredictability - and it offers a very different feeling to 3D World. But it also means that mechanics aren't always given the time to
+[3:17] mature. And you're not always given the chance to learn properly: the game can throw too many concepts at you at once, like in Flipswitch Galaxy. And it relies on standard teaching mechanics like in Bubble Breeze Galaxy.
+[3:30] In Mario Galaxy 2, on which Hayashida was director, levels are more often about single concepts and that familiar narrative structure can start to be seen. Beat Block Galaxy introduces
+[3:39] the level's concept in a safe way, develops it over the course of the stage, and offers a twist with a madcap silver star dash.
+[3:47] And in Super Mario 3D Land, Hayashida seems to enforce his philosophy much more rigorously.
+
+## Chapter 5: Legacy and teaching mechanics
+[3:53] World 2-2 is all about Snake Panels, 2-4 is on Reversible Platforms, 3-4's about falling blocks, and so on.
+[4:00] By 3D World, the philosophy is in full force. And the ideas are also used, at times, in
+[4:05] the spin-off Captain Toad: Treasure Tracker. Concepts can be introduced, developed, and twisted, though it's often a little less focused because the stages can be more open-ended.
+[4:16] This is not the first time that Mario games have taught you in an organic way. In the first Super Mario Bros., Shigeru Miyamoto needed to find a way to let you know that mushrooms are good, whereas the mushroom-shaped Goombas are bad.
+[4:27] So when you unleash the first mushroom and watch it bounce off the pipe and start to close in on you, even if try to hop over it you'll hit your head, get bounced into the mushroom, and see that it's not an enemy after all.
+[4:38] And it's definitely not the first time that Mario has had throwaway ideas and one-time snippets of fun. Way back in Super Mario Bros 3., the Goomba's shoe power-up only appeared in a single level. After 5-3, it was never seen again.
+[4:51] But what it means is that Nintendo has developed a handy, reusable structure that allows for inventions to be taught, developed, twisted, and thrown away.
+[5:00] And it's something that you can use too. You've just got to come up with some clever ideas and interesting twists. So, uh, good luck!

@@ -1,0 +1,446 @@
+Title: Daniel Cook: Game Design Theory I Wish I had Known When I Started
+Playlist index: 34
+URL: https://www.youtube.com/watch?v=qwPe3OHR04c
+Segments: 420
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction to design tools
+[0:00] more fun here I have four ass Daniel cook of spry Fox this is the genius
+[0:06] designer behind triple town and all the cool stuff and realm of the mad God you got to tell them how cool you are Church do I have to do this you don't have to
+[0:13] all right you all you all know you know is me talking about all right cool all right without any further ado did you
+[0:21] guys show you how to work this how do I do this on all right this is on hit it right there you go
+[0:29] sweet right this is my this is my Harry Potter wand I'm going to trace
+[0:37] pentagrams anyway so this is I'm a game
+[0:45] designer this is to talk about game design I've been doing this for for a while now and the important part of this
+[0:54] this is actually a tragic slide we were talking about at a dinner it's like do you consider yourself a success or a failure and everyone's going around
+[1:02] success success success and and I was like failure so 17 years which isn't
+[1:09] that long really when you think about it hopefully but hundreds of prototypes and then we've got a whole bunch of games that have come out of that but I look at
+[1:18] that and I'm like hundreds of prototypes and maybe like nine IPs out of that and
+[1:25] so that's like 90% of my life is pretty much failing I made something I get this idea have you ever had that idea where
+[1:33] you're like you're so excited about an idea you're like this is going to be the best thing ever otherwise why would you even work on it right and you start working on it and
+[1:41] then it kind of sucks I'm gonna start sucking more and then you see this brief glimmer of fun and you would spend another six months on it and then it
+[1:50] ends up and you're like oh yeah that kind of was a bad idea and that's sort of where those 17 years
+[1:57] ago so one of the things I've sort of devoted my life to is figuring out well game
+[2:05] design is hard and there's a lot of failure and a lot of wasted years in life is there any tools out there that
+[2:11] can that can help us and it's not like there's been talks about prototyping and
+[2:18] iteration and small team sizes and there's lots of stuff that you can do to keep the cost down and be more efficient
+[2:25] and prototype well there's this kind of this crazy area of game design where these eggheads they're their heads
+[2:32] are actually shaped like eggs it's a comfort problem coming out of the birth canal as a child and and they like to
+[2:40] think about game design in these very abstract theoretical terms and then they go and they write big books on them and everybody goes and ignores the books
+[2:49] because if you actually take some of these theoretical tools and try them out they don't work very well they're they're too abstract there too bizarre
+[2:58] and then it's not very functional but I was like oh I'll invest the time and energy into this to see if there's any of these that actually help me and
+[3:07] increase the chance of these prototypes being a success now these tools are
+[3:14] interesting they're not really like mathematical equations where you put in the numbers you calculate and you get an answer almost all these tools are their
+[3:24] tools of inspection they let you look at a game they let you look at a prototype and figure out what's wrong and out of
+[3:33] the millions of possibilities identify a handful that might be really interesting to pursue so they kind of help you like
+[3:41] see where the errors are it's kind of like imagine doing surgery on somebody who has a disease you don't know what the disease is and someone's blinded you
+[3:50] that's what game design is like normally it's like well I think I'll cut here and then there's a guy who's yelling out no cut over there I have the money
+[4:00] and it's just not very effective wouldn't be cool if you could actually like you know not be blind and see where the problem is and then fix the problem
+[4:08] so these are tools of inspection for the most part they're also instruments in social games there was these books of
+[4:16] patterns that people would do so here are the patterns to success you must make a viral loop like this and how these three steps and if you don't your
+[4:24] game will fail and they failed anyway what's interesting about these tools is they tend to be things that you use with
+[4:32] crafts and practice and intuition and a certain sense of insight and genius when
+[4:40] you perform them they're not necessarily something that you're just going to pick up and use immediately and say all my games are better years of years of
+[4:49] learning for each one of these so let's get into them this is the way this is structured is I'm going to give you the
+[4:58] brief of view of each one of these because each one is probably multiple stalks long I just want to say like here
+[5:05] it is be aware that I expect you to go off and then inspect that they spend the next five years if you're interested in it digging into it and educating
+[5:13] yourself and if you get just one of these out of this entire talk that's awesome I've done my job then I can go off and I
+[5:21] have a pony outside I'll ride him home all right so loops loops are this and
+
+## Chapter 2: Understanding design loops
+[5:32] this is what check out this this is my this is that cool oops so all games are made of these
+[5:41] things called loops and the first person I know of to talk about them was a fellow named Chris Crawford and he talked about how games are sort of this
+[5:48] interactive conversation between the computer and the player and as game designers are our job is to design that
+[5:57] conversation and I find these things these little structures these abstract structures in every single game ever
+[6:04] made like it's impossible for you to come up with a game that does not have these in them so we start out with this
+[6:12] concept there's there's a player has a mental model the player says I think I know how the world works I think this is
+[6:19] this is a schema of how things work I see this object this chair thing and I know I can probably sit in it that's my mental model of the chair I can sit in
+[6:28] it make you know keep my bum all nice and comfy you know by sitting it too long it's wet mental model of a chair
+[6:36] right now there's things that I look at in the game and I say okay there's
+[6:43] actions I can do with this game this affordances it tells me that I can do something with this game I look at my mental model I look at the actions and I
+[6:51] say I think I'm gonna do this so when you see a let's say a NES for the first time and you're playing Super
+[6:58] Mario Brothers you might say oh it's a controller and it's got some buttons on it so the thing I'm gonna do is I know it serves this controller game thing and
+[7:06] this buttons and we're gonna press the button I'm gonna press the button on the controller and see what happens now this is the black box inside that
+[7:15] magical game console is the rules so it's got a physics engine for example in this particular case and it says well he
+[7:23] pressed the button I'm gonna run this code and execute some physics whoo-hoo isn't that awesome player has no idea what's going on at this point just
+[7:31] magical stuff happening in the black box then at that point it says now we're going to render some feedback on the
+[7:39] screen in this case it can be auditory feedback or visual feedback and I'm going to see Mario jump so Mario's
+[7:47] jumped and then the player sees that and he updates his mental model so really
+[7:54] basic thing have an idea of what's going on do an action black box executes a bunch of junk who knows what get some feedback about
+[8:02] what actually happened update your mental model try again so if you look at this this is very very simple simple
+[8:10] idea but this this this actually has some some fun ramifications so when you
+[8:18] go through this loop that tend to be learning a skill when you're updating your mental model that's a thing called
+[8:26] learning and we're changing our brain so games change your brain at a fundamental either to private level so we go and we
+[8:35] process what's happened and we update our mental model and we say aha now I know how to jump I've acquired a skill
+[8:43] and when you acquire that skill when you go through this enough that learning learning learning learning something interesting anticipation oh I figured it
+[8:50] out this is how you jump and you're like ah and you laugh and you smile and you have this moment of the light so
+[8:58] if you've ever read an theory of fun Raph Koster he basically talks about
+[9:05] this in here and how like through that learning process through that process of mastery you end up gaining this moment of delight and that's one of the big
+[9:14] emotions that we recognize in games now okay so the big thing I want you to
+[9:23] take away from here is learn to identify these things these these little these little loops in your game you know what are the players mental models if they
+[9:30] have the wrong mental model then they're not going to understand what you're trying to teach them for example if they don't know what a console is or that you're supposed to press a button
+[9:39] whoever handed akin game controller to someone who doesn't know that it's a game controller it's like they're like what do I do with this thing you know do
+[9:48] I move it around like this and they like no that's next generation do identify
+[9:57] actions so what are the things what are the burbs of your game this the first step I go through when I'm designing a
+[10:05] game I say what can you actually do what does the player do then the next thing is like alright there's these rules and
+[10:13] we'll get into some systems for how you build those those rules but the next step that usually happens is the player
+[10:20] doesn't understand what the heck happened but the the loop is broken because like I did this thing that the
+[10:28] like you were talking earlier about there was a tutorial and they did something and then I put the error message at the bottom of the screen and
+[10:35] nobody saw it and then they were confused and so that's what happens when you're going through a mastery learning
+[10:42] loop and you stop learning you're like I was doing this thing and I was learning something but now I'm not getting the
+[10:49] feedback I want what the heck I'm super confused and then they may stop playing your game at that point so anytime you
+[10:59] see a player going through one of these loops in your game they can fall out they get the loop cannot complete and they can either be bored there god I'm
+[11:07] not learning anything this is dumb and they move on or they can say I didn't see the feedback I don't understand what's happening that black box is too
+[11:14] mysterious and then they leave your game because they're like I'm confused and irritated this is a stupid game so by
+[11:21] identifying the these this this wonderful little loop throughout your game and then figuring out where it's breaking it's a
+[11:29] great analytic tool for all sorts of different types of games I feel it fun you just wouldn't go and grab it and buy
+[11:37] it and there's only a handful of design books out there that are worth having this is one of them so skills are
+
+## Chapter 3: Skill mapping and hierarchies
+[11:47] complicated and some skills take a really long time for players to learn if you went and gave Metroid to your
+[11:57] typical user and you said here's the end boss beat that boss and you said we're not gonna train you we're not gonna
+[12:04] teach you anything we're just gonna give you a bunch of tools we're just gonna say go most people would fail you know they wouldn't do a very good job you can
+[12:12] of course hack it so it's really easy for them that's one good way to make them feel powerful but for the most part if you try to teach Pete if you try to
+[12:21] put people in a scenario where they have to use everything all at once and then you haven't trained them up on these skills then they'll generally just and
+[12:30] keel over and die which is really unfortunate if you're doing play tests
+[12:37] of dead user testers you're like I would have bought you coffee but now I don't have to
+[12:45] so the concept of skill changes is really simple so there's there's mu so you've got these atomic skills these
+[12:54] low-level skills like jump in Mario and move and then you can combine those together to do kill Goomba right and if
+[13:04] you see in a play test you say I know he's supposed to kill the Goomba but he's not you can ask the question well why isn't he is it because he doesn't
+[13:11] know how to kill the Goomba or is it because he doesn't know how to move which is usually pretty obvious or is it because he doesn't know how to jump and
+[13:19] you end up with this hierarchical chain tree of skills that you end up mapping onto your game and this is useful in all
+[13:27] those sorts of contexts you can use this to design your levels you can say hey here's the fundamental skills that we need to teach that lead to these higher-level skills that we teach in
+[13:35] later levels and you scaffold the player up through the various concepts and again these are all loops teach the
+[13:42] loops then teach the loops and how the loops feed into other loops and it goes all the way up you know and if you look
+[13:49] at some games like like chess or League of Legends or some of these you know more multiplayer games like the
+[13:58] higher-level skills that you have to master are amazing and they're composed of dozens if not hundreds of these lower
+[14:05] level skills and you can actually get people through your game into those expert levels of mastery a lot easier if
+[14:13] you understand what the heck the links are between those things so ask questions like what skills exist
+[14:22] in the game what are the subcomponents of those skills what skills require other skills
+[14:30] what skills do player burn out on like this this concept of burn out when you're going through that loop you can almost think of it as light bulbs on you
+[14:37] have this entire chart of skills and it's like ooh they accomplished this one they accomplished this one they're not
+[14:44] getting this one oh that's because they failed down here and it's like a light bulb that's burned out in the players head you know so by identifying this you
+[14:53] can you can debug your your game design now there's another part of games we
+
+## Chapter 4: Gameplay arcs and stimuli
+[15:01] always talk about like gameplay versus story right and we make this huge like distinction between the two I like to
+[15:09] think of it in terms of loops which are these these interactive mastery scenarios and arcs which are content
+[15:18] delivery systems payloads of content so an arc is really just a broken loop the
+[15:27] same same exact thing is a loop except instead of trying to you're not doing iterative passes on a skill to learn it you're doing basically one maybe two
+[15:35] passes of interaction in order to deliver something that is this thing called the evocative stimuli so if you
+[15:42] think of it in terms of a right who here's played Dragon's Lair
+[15:49] it's not a debt example yet so dragon's
+[15:57] lair is you you know you go in there's an arcade you do an act there's a joystick I'm supposed to fiddle with the joystick the rules are really really
+[16:05] simple if you do the right right left or right yeah if you if you do the if you
+[16:13] did their exact sequence then you get to go and get feedback now the interesting thing about feedback and dragon's lair
+[16:19] as the game is dumb right the game is the equivalent of turning pages in a
+[16:25] book but they invested a massive amount in this evocative feedback evocative
+[16:33] feedback is it's the way it's the way the brain works right so when we store a
+[16:40] memory of something we store not just like a simple memory it's not like oh here's the memory it's a unitary thing
+[16:47] what we do is we store it like that plus a network of connections and then along with that network of connections in your
+[16:54] brain is also a bunch of emotions that's sort of your your fast response system because like if something important is
+[17:01] happening to me I need to be recently able to respond quickly and the the conscious brain can't respond quickly enough so we rely on sort of more
+[17:09] primitive is probably the wrong term but Rapid Response systems for like dealing with that scenario immediately we think
+[17:17] of those that rapid response system as emotions right so you see a stimuli if is assume stimuli is strong it's going
+[17:25] to create a huge wash of activation in this network associated with that stimulator is then connected to other
+[17:34] pieces in that network in your brain and then you're going to pull up the emotions associated with that and it's going to be like whoa this stimuli means
+[17:42] this I should run away or I should be happy or I should whatever it may be right so these feedback systems these
+[17:50] evocative stimuli tend to be like over-the-top this is dragon's lair right
+[17:57] this is over the top we've got the we've got the you've got the big beefy man you
+[18:04] know who looks a little is he French I never quite understood but then you've got Leonel above the crown which is a
+[18:13] symbol of you know she's a princess and you know she's obviously she's she's like a woman and and it's like it's it's
+[18:19] it's they're taking and this is what they did they took these stimuli and they turn them up to eleven because they want to activate that network in your
+[18:28] brain as much as possible now what's interesting about this is once you've seen it it starts to lose its power we're like there's no actual loop that's
+[18:37] completed from this this is a it's it's this is the sugar of of interactive games you're not learning long-term
+[18:46] skill you're getting a blast of evocative stimuli that may or may not work it made like you may have negative associations with that you may have
+[18:54] positive associations with this but once it's gone it's gone and that's why it's an arc because it ends and so what you
+[19:04] do is you do what books do you take a sequence of arcs and you deliver bursts
+[19:12] of emotional stimuli one after another and after a certain period of time there's a reason why movies are only as long as they are people start to get a
+[19:20] little tired of it and burnt you burn out on it unit stops so this is a building block we use this
+
+## Chapter 5: Assembling game architectures
+[19:28] in games all the time it's not nearly as blatant as dragon's lair but we use them constantly so we figured out
+[19:37] architectures for putting these things together so we say oh let's do it Ark so we get you it excited and interested
+[19:45] with an initial burst of content delivery and then we do a loop where you're mastering something and then we do a sandwich
+[19:53] we sandwich that with another conclusion and if you look at like you know Deus Ex back in the day was like we think we've solved the solution we'll go and we'll
+[20:01] do a cutscene and then we'll have the same box that you play in and then we'll do another cutscene and then everyone copied that and it's kind
+[20:07] come wrote now but that is an architecture for assembling arcs and moves now once you understand that these
+[20:16] are building blocks you can do the Lego thing you know how they tell you like Lego is you can put them together anyway and you can make this exact thing on the
+[20:24] box and that's what you do you don't need to do that once you know that you have these awesome Legos then you can
+[20:32] say hey what if we go and let's like we're making a roguelike road not taken' and we're saying look we actually have
+[20:41] lots of loops in that game there's lots of skills that you can learn and how they nested and how they connect together and we're going and we're identifying the individual skills and
+[20:50] the individual moments in the game and we're adding like lots and lots of little micro arcs inside inside the loop
+[20:59] and we're randomizing them and jet and generating them in particular ways so like who knows what you're going to get there's an element of surprise you'll still only see them once because
+[21:08] we know that you burn out but they end up being these little moments of evocative delight inside a very gameplay
+[21:16] centric thing so they think of think of architectures identify what are the arcs in your game design what are the loops
+[21:24] and then play with the architecture a little bit how can you combine those together in interesting ways
+
+## Chapter 6: Focusing on core frequencies
+[21:34] now oops and arcs are awesome totally
+[21:42] amazing stuff as soon as you start seeing them you'll start seeing them everywhere and you know it will be kind
+[21:49] of like Legos Legos can be overwhelming it's like what can I make with this I can make anything with this you know how
+[21:57] do I analyze this game design well there's I I got these 20 different questions I could ask and I could change
+[22:03] this portion or this loop or this arc or I could make this stronger or change this feedback and it just becomes overwhelming so how do you prioritize
+[22:12] what you should focus on in your game
+[22:17] and this is thing called frequency so I don't know if anyone can see that down
+[22:24] there it's a little hidden it says at the bottom it says fast frequent loops and at the top it says slow infrequent
+[22:32] loops and when you're looking at a game usually this things that you're doing all the time over and over and over
+[22:40] again and they tend to be these basic skills that you use again and again as the components of these higher level
+[22:47] loops and then there's things that you do occasionally like like let's say
+[22:54] jumping in Super Mario that's something that's a hot that's a high frequency loop right you're jumping all the time
+[23:03] and then there's things like ending the level I don't think they spent a lot of time on ending level personally it's not that exciting but it happens
+[23:12] occasionally every few minutes right you end the level and then there's actually like finishing the game which is really more of an art than a loop and finishing
+[23:21] the game I don't think they spent any time at all on that right there was some had some guys like hey yeah we need make
+[23:29] sure it's not an error code there and so by looking at these you know you
+[23:37] asked why do games not have good endings because the good ending is the least important thing in the in the game
+[23:44] because the process is going through these fast high high frequency tiny loops and mastering things and using
+[23:52] those to the intermediate levels and so on and so forth the actual end of the game means the game's over and you're you're not getting those little moments of delight
+[23:59] any longer so 95% plus depends on the game is going to be spent in that core
+[24:06] loop maybe you should spend your time there there's a reason why the early
+[24:14] Nintendo games they were a lot of them were created as little sandbox levels they would have a little sandbox where
+[24:21] all Mario does is jump around right because if that if that foundation wasn't good the rest became was what
+[24:30] wouldn't work so this ties into the skill trees we talked about earlier how you know these little things are built
+[24:38] on build or building blocks for the bigger things so whatever you're having the problem ask the question what's the
+[24:46] highest frequency loop in your game are you giving it Belov it deserves is it delightful is a strong foundation for
+[24:55] the rest of your game because if it's not you might as well just throw away the whole thing because if that core
+[25:03] loop isn't there then you've got nothing to build on it's like building on sand
+
+## Chapter 7: Tuning control curves
+[25:13] so as you get into these super high-frequency loops I need tools to
+[25:21] understand why they work and how they work and break up and analyze that experience this is attacked sustain
+[25:30] decay curves and this is from Steve Swank's game feel book if anyone's read
+[25:37] that it's awesome that's the other book you should get if you haven't gotten that one go for it it's if you do any
+[25:45] sort of real-time controls and games you probably should get that book so the basics are really simple hey I've got
+[25:54] some velocity on the axis here and I've got time going along the horizontal axis I press the button down there's some
+[26:02] sort of attack I'm gonna change my velocity notice these are just simple linear equations there's nothing there's
+[26:09] nothing crazy about this just a line really easy math you've got to sustain say this is a max velocity and then
+[26:17] you've got a decay I release the button and my character comes to a stop now
+[26:23] with this very simple model you can do most control systems on the planet so it
+[26:31] starts to get a little wacky when you're talking about pattern recognition on you know connect and things like that but
+[26:38] for the most part this is a simple model that scales really well to a whole bunch of different scenarios like we were
+[26:45] dealing with one game it's a kind of an odd platformer type game that we're making and we found that it was really
+[26:54] fun to like get up to speed at first and then it kind of became boring because there was this long period of time where you just were at max velocity and it
+[27:02] wasn't enjoyable any longer and so we said well there's kind of two pieces to that experience there's the I want to
+[27:10] get up to speed really quickly and then I want to feel like I'm building up momentum and velocity throughout so we kind of said here's the experience I
+[27:18] want and I'm going to describe that experience and I'm going to split it up into two I'm gonna identify Billy what those two
+[27:25] sections of the experience are and then I'm going to draw the picture I draw the
+[27:32] math that represents that experience and this is where the fact that you're dealing with incredibly simple lines
+[27:40] actually helps because instead of having to say well what's the curve that does this particular thing you don't have to worry about that you just say oh yeah
+[27:49] this is an issue of experience where I get to speed really quickly and then I go and I build my velocity slowly over a period of time all right done right and
+[27:57] this is sort of I like to think of this as like what is the moments in your game the moment-by-moment here's what it feels like when each
+[28:05] jumping off the mall and then take that and break that down into draw like here's the variables involved and here's
+[28:14] the timing on that particular moment that I want and here's the rates that that things change it and then draw the picture and then you can almost always
+[28:23] change turn that into code and it's really straightforward so yeah this pretty much what I said
+[28:31] there these discreet moments it's a hugely important skill to like look at a game like we tend to look at games as
+[28:39] players as this holistic what we're it's like we're we're bathes in the ocean you know it's like oh the waves the game are
+[28:47] coming over me and it's so nice and oh my god is that a shark oh you know and it's just this holistic kind of
+[28:54] experience right but as a game designer what you're doing is you're saying no there's a point at which the person is
+[29:02] in the trowel of the wave and this is how we're going to model it and then there's a point where the wave hits them and this is the strength of the wave
+[29:09] that we want to model being able to take that experience and split it up into individual moments and then tune those
+[29:17] and critique those and say look it feels slow here well I know exactly what that moment is I'm just going to change the timing on that it feels better now and
+[29:25] that turns that holistic fuzzy game feel stuff into something that's like very
+[29:32] concrete Kingfield that's book I'm just going to
+
+## Chapter 8: Internal economy models
+[29:40] go for this one quickly because it's awesome and I want to leave you waiting
+[29:45] wanting so this is Joris Dorman's is a
+[29:52] fellow over in europe and he came out with this this is some of the game grammar stuff that's been percolating for ages this is the first useful
+[30:00] description of it as anyone here played a german board game this stuff describes
+[30:11] every single German board game on the planet it's crazy it's like you look at this stuff you're like oh my god it's
+[30:19] Settlers of Catan you know it's it's it's it's wild so it's a really simple sort of concept you know you see this in
+[30:27] MMO economies as well you've got sources there are things in the game that build resources yes
+[30:33] there's pools I can hold a bunch of resources of a particular type for example maybe there's something that
+[30:40] makes sheep we all like sheep and then finally there's a sink there's something
+[30:47] that gets rid of the Sheep the authorities come and take away your sheep it happens I have no experimental experience but just so yes so sources
+[30:57] it's always good to have a strong visual metaphor think of these sheep you own lots of sheep they or authorities come
+[31:05] and take the Sheep right but now we can do things with those
+[31:12] sheep right I'm just gonna run with this metaphor this is not planned but it's in
+[31:19] my head right now so we have a pool we have a pool of resources and there's an
+[31:26] action that you can do maybe it costs some of those resources but in turn it increases the rate at which those those
+[31:34] sheep are being produced maybe I sell the sheep to the butcher and then he goes and does something that makes more sheep I don't know the
+[31:42] metaphor starts to break down right there but German boardgames do this all the time right you have a powerup if you spend on the invent in this particular
+[31:49] business building then the building will suddenly go and cut allow you to make more units at a faster rate and you start to see these internal economy
+[31:57] start put it going together now this is an example of something this is a
+[32:04] positive feedback loop so we've all we don't know if you've studied game design you usually heard Oh positive feedback loops they accelerate things and and
+[32:12] then there's negative feedback loops and they they decelerate things are dampened things down and and it's kind of this vague fuzzy concept in your head looks
+[32:20] nice about the system is now you've got a way of talking about it in very concrete terms it's like oh I just
+[32:28] changed that modifier so I get half as many sheep now being produced from this source just by changing that one number
+[32:34] so it's the same network one number difference now I've got a negative feedback loop instead of a positive feedback loop and there's there's a
+[32:43] bunch of other like little atomic units that you can do to describe how resources flow you can convert resources
+[32:51] into other things you can say I spend these three resources and get these this one resource out you can do really
+[32:58] interesting things like you say Oh time is a resource so I can be abstract I don't have to talk about concrete sheep
+[33:05] I can talk about Tyne instead so the player has a certain amount of time that they can spend what are they going to spend it on as soon as you start getting
+[33:14] like like here this is one action you can do as soon as you start having multiple actions you can do now there's choices
+[33:22] you can hook up graphs to this stuff like I can hook up a little meter some metrics to here and I can see like over
+[33:31] a hundred plays how does the pool of resources change over time and you can actually look at the graphs based off
+[33:39] this very simple model trade you can do trading systems with this you know you
+[33:48] have different players you know player one produces good a he collects good a he has an excess if he trades then he
+[33:55] goes and he gives it to group two to be and now B has you know a and B and maybe there's a recipe that makes that more
+[34:03] valuable there's all sorts of like any sort of it to internal economy stuff you cannot do that now this is what it looks
+[34:11] like in practice but the theory is one of the things that helps you understand
+[34:17] this madness alright so what are the resources what are the feedback loops
+[34:25] what are the transformations of those feedbacks what is the architecture of again architecture that word comes up a
+[34:32] lot of how resources are used and consumed in your game it's really funny like so many prototypes if you don't do
+[34:40] this thinking you just have this like one resource that just starts accumulating someplace and you're like wow that Diablo auction house is a bad
+[34:47] idea but you can fix that by you know understanding hey maybe we need stronger sinks here and you can start to analyze
+[34:55] some of that this is the book this is another book you should get out of the dozens of game
+[35:04] design books I've only given you free culling tuning for flow you you've heard
+
+## Chapter 9: Tuning for flow and clarity
+[35:13] of flow syria flow and everybody say the
+[35:17] name of the guy sick send me hi yes so
+[35:24] McHale send me hi which doesn't look like how it's pronounced at all I came
+[35:32] up with this concept of optimal experiences like hey we go through life and you know there's things that there
+[35:41] are experiences that are too frustrating it's kind of like the Goldilocks and the little bears here it's all this too hot
+[35:48] it's too frustrating oh it's too cold it's too boring and then you in the middle it's just right so you see this
+[35:57] with game designs a lot even after you've got your loops and everything all set up even after you've got all your your people are making these wonderful
+[36:04] decisions about the economy and controls feel right and so on and so forth you still have to tune for all these I think of it as cognitive load is how I tend to
+[36:13] think of it as like is the time pressure in this optimal flow channel is the execution pressure in this optimal flow channel you know narrative momentum is
+[36:22] it too fast is it too slow and so you can end up like looking again break it up into pieces understand what each
+[36:29] piece is doing they are you in the flow channel adjust all your standard questions Moyes is a
+[36:38] really interesting one that's one we tend to ignore so we're playing a game and there's lots of things you can do
+[36:47] and there's only a few things that are meaningful but the some someone has gone and made the graphics super realistic
+[36:55] and you can't tell where the ledges to jump on right because what they've done is they've added too much stuff to the
+[37:02] game and it's become noisy and because it's noisy people become frustrated when they didn't need to become frustrated the game mechanics are actually dead
+[37:11] solid I'll pimp my lost garden that's my website that's where these slides will
+[37:20] be there's a essay up there that talks about how you tune your game and what
+[37:28] are ways of making it tighter or looser in terms of in terms of flow that's it
+
+## Chapter 10: Q&A and design philosophy
+[37:43] you just gained like at least ten years
+[37:48] over me I expect great things is that
+[37:55] how are you doing on time is there play
+[38:15] the damn thing because but again a lot of these things are inspection tools so
+[38:22] you've played a prototype you've said it doesn't feel right there's something wrong about it right and then you're
+[38:29] like this lets the section and then you break it up and say this section is off and then you're like okay this section is off I need to change the
+[38:38] tot like time to change them often what ends up happening is you don't need to change the timing because you don't have the model yet you say I eat the model
+[38:45] why this is broken then you draw your curves this is the model that I think it will work then you implement that and then you see if it works yeah it's more
+[38:53] of a a way of coming up with a an editable mental model for the system as
+[39:01] opposed to an uneditable like I've got all these crazy forces and they have no intuitive sense of what they actually do
+[39:10] the designer programmer it could be it
+[39:18] could be one of the things I've noticed is if you do this long enough we do it you have your own you've built up your
+[39:26] own deep wellspring of experience to draw upon and you have an intuitive sense of what works and what doesn't
+[39:35] however I have that as well write a critique that I give myself quite often
+[39:41] is you may know something feels right or doesn't feel right and you may have patterns that you rely on
+[39:50] but we're unable because it's purely instinctual intuitive knowledge you're
+[39:57] unable to take a step back and say what are the actual pieces and what if I did
+[40:04] this instead because you don't you don't you don't have symbols to manipulate you have gut which is not a manipulative of
+[40:12] ifs in what symbol
+[40:19] I have not of the slighty bars that let
+[40:30] you kind of treat your game and so this seems to be like a methodology of visually displaying you know and
+[40:39] allowing you to tweak different elements down to however granular or anywhere you want to get right the next or yeah you
+[40:50] can get this all the way to implementation for the most part these are these are theoretical tools so you're using them like most part mostly
+[40:58] I just use them on on paper right they're not they're not they're not they don't have to go all the way into the
+[41:03] tech no no and again that goes back to this this is not the magic equation that you plug numbers in and you get a game
+[41:12] out these are all like thinking tools yeah just like math is a thinking tool
+[41:19] for the most part any other questions yes you're with all
+[41:26] of the various failures that you've had processes today the better the design
+[41:35] feel more comfortable regard with business have you noticed how your how you treat this discovery and finally
+[41:44] determining that something is kind of a failure time to move on have you noticed how that eat all my god
+[41:51] I am so horrible about telling when something's a failure it's it's it's
+[41:58] brutal so this is the lie I tell myself the lie I tell myself is that by
+[42:06] understanding these tools when I actually have to kill a prototype it will somehow make that easier but that's
+[42:14] not what happens like killing prototypes and coming to the brutal realization
+[42:22] that the prototype is bad is still an immensely emotional moment like I'll lose weekends where I'm like I'm so
+[42:30] depressed I have to kill the prototype tomorrow and I don't want to do it you know it's it's yeah so and because
+[42:39] there's this emotional element to it and because we are emotional creatures I find myself like going and saying I thought all these tools I can use these
+[42:47] tools to fix it I can make it better and sometimes that works and sometimes it doesn't you ever had you kill something twice
+[42:56] good comeback what I can revive but I know how to do it what usually happens
+[43:04] is in the middle of the project I say we can reboot it and it's like we take this design and it's not working out it's not
+[43:13] fun but we're just going to keep the same concept and I fall in love with concepts which is something you should never do dream lighting a concept I
+[43:20] think is the worst thing you can possibly do into a game because you fall in love with a concept and then it's not working at a mechanical level and then
+[43:28] you say we'll keep the same concept but we'll change the mechanics and make it better and then that sucks and then you
+[43:36] do it again and so it's kind of like you know we're going to keep the same head but we're gonna chop it off of the neck
+[43:45] and weld on a new body and it doesn't yeah I've done that many times
+[43:58] that's a simple system you're jumping
+[44:22] it's actually um it actually helps a lot because what it does is it allows you to say like alright the Goomba is moving in
+[44:29] a particular way and then the players moving in a particular way and we'll treat those as separate for now and then we can say okay and then there's this
+[44:36] moment of interaction and you actually do this with platformers all the time like the physics for like when you're
+[44:44] hitting a wall is often completely entirely different than the physics when you're in the air which is completely entirely different than the physics when
+[44:51] you're on the ground right so often what you'll have is just say alright I'm now interacting with this object and now I'm
+[44:59] going to define that experience right there and you can kind of piecemeal to find that now maybe a very short thing like a lot of these a lot of especially when
+[45:07] you're dealing with real time stuff there's this wonderful perceptual window the way you do something and you meant
+[45:16] to do it but you're not conscious that you meant to do that you decided to do it and it's about 200 milliseconds so you'll find you at you're like you're
+[45:26] moving along and you do something and you have basically about 200 milliseconds for your conscious brain to
+[45:34] catch up with the fact that you decided to do that so you get into these really weird situations I don't know if anyone does mouse overs on on different things
+[45:44] we're find this window above about 200 milliseconds where if you don't have that delay in there someone will mouse
+[45:52] over and they'll just be doing it they don't intend to stop there so there's a mouse over it and if you don't have the
+[46:00] delay the the thing will flicker up and it will be really annoying because it flickers up and then they move off the button then goes away and you're like oh that was so annoying that stupid mouse
+[46:08] over keeps coming up but then if you put a slight delay on it so let's say you put a one-second delay on it so they have to hover over
+[46:16] the object for one second before you pop this thing up they're like do they hover over it and then their brain says wait I
+[46:24] intentionally like my brain catches up I intentionally meant to hover over this and now I'm waiting and it feels so long
+[46:32] and painful and then the thing pops up and there and you're like this is the dumbest system ever everything's so slow and clunky so the trick is is to make
+[46:41] the the delay like a little less than 200 milliseconds and what ends up happening is you move over the button
+[46:47] you stop you don't realize you've moved over the button we're hanging out there for you know multiple milliseconds and
+[46:55] then the thing pops up which feels really crisp and good and then your brain catches up of course I meant to be here
+[47:03] and everything works perfectly so often when you're dealing with these like real-time interactions you've it you're you're you're manipulating segments of
+[47:11] experience that are within like hundreds of a millisecond you know tenths of a millisecond thing so it's actually I think I find it very useful for those
+[47:20] moments yes
+[47:33] was it game feel or swing you modify things depending on the
+[47:42] demographics of your target players audience or like shorter loose
+[47:51] I don't not really there are different
+[47:59] there are distinctly different playstyles it tends to be I don't tend to think of it in terms of demographics I think think of it more in terms of
+[48:06] play style there's certain people who like more relaxing games there's certain people who like you know more intense over-the-top games like you look at
+[48:16] something like Bioshock and like I find it difficult to play Bioshock because it's essentially these really intense
+[48:26] tuned to 11 evocative stimuli right you walk down the hall and this horrible thing happens and then you walk a few
+[48:34] more feet and another horrible thing happens and like that's not what I'm into as a gamer like that's not my thing
+[48:41] you know I want like I make triple town I make little peaceful bears you know that you turn in that you do genocide on
+[48:48] do colonialist incarnations but it's it's a different it's a different thing so there's definitely different play
+[48:56] styles and different preferences and we're ultimately building an aesthetic art here right so not everything you're going to do is going to appeal to
+[49:04] everyone and you kind of have to have an understanding of what you're going for yeah
+[49:14] you have you felt you had to add intensity to it so how would you break down the approach to please um a little
+[49:24] too then hmm what would be an example of
+[49:30] that yeah I'm trying to think of one of one of my designs that's been that that way I mean
+[49:39] it happens with so example it would be something like that the basic version of
+[49:47] steam birds was it's it's a pretty like we built it to be a certain steamers it's a turn-based strategy game but the
+[49:55] idea we took some of the aesthetics from overhead shooters so you basically you have a plane you have an air a
+[50:02] directional arrow you can move that and then you press space and you go in that direction so it's turn base that's very very fast-paced or turn-based game and
+[50:11] in the survival mode originally they were just initial just waves and it was like you could go forever just killing
+[50:19] things wave after wave after wave and were like okay well we want to increase the type of pressure on the player now
+[50:26] pressure is an interesting term because there's lots of different types of pressure you know you can have time pressure you where you're like okay I
+[50:34] can add like you have to finish your turn faster and if you don't then there's some penalty like you have made a bad move or you can add like complex
+[50:44] the pressure like I could add lots more planes coming in where it's like I can't deal with all the planes coming towards
+[50:50] me I could add like a certain time in that game I can add a tactical pressure
+[50:57] to it like I can say all right there is a correct way of taking down this dirigibles I have to get right behind it and I have to like shoot it from behind
+[51:06] and there's like a 5 degree arc there where I can fire at this thing and if I make one bad mistake I'm dead so you can
+[51:14] make these brutal difficult like penalties you know and so these are all ways of like tuning that pressure and
+[51:23] that those type of things come up in every single game yes
+[51:33] there is no success for a game designer so for me for me I like seeing players
+[51:44] play the games and I like seeing them play them for years there's a few games that actually most of the games that I mentioned that I've worked on but people
+[51:52] are still playing which to me is a form of success but ones that have a a rich community years after their release that
+[52:01] that's a success for me like Tyrion which was it's a vertically throwing shoot-'em-up which is the first game I worked on at a certain point we released
+[52:10] it open source and it's now on like every every every platform underneath the Sun it's another way of making a
+[52:19] retro game make a retro game open source it and then let it live forever and that's still being played and people still seem to enjoy it in this
+[52:27] communities that still actively talk about it so that's a form of success
+[52:34] I don't hate Oh actually played or fortress I don't have the time
+[52:40] there is no big condition yes don't have
+[52:49] they testing to carry them and talk about they can instead
+[52:56] if you have like a more of play mechanics di didn't work for this concept but I'm going to use that what
+[53:04] your business review totally renewable for the most part I throw them away so I
+[53:12] do a style of design which isn't for everyone but I think of it as designing from the root so I tend to focus I go
+[53:21] all the way down to what is the base high frequency interesting mathematical puzzle there's that there's another
+[53:29] baskets apologies I didn't get it to this one but there's another business difficult the master math topologies so
+[53:37] you know and hit np-complete np-hard problems you know traveling salesman type stuff and I didn't include it
+[53:45] because this you just need to go here and and look at this presentation this is one of rafts and he goes through like
+[53:56] vertex matching and tile matching and all these different types of fundamental mathematical problems that end up being
+[54:04] at the base of a lot of what we're doing as game designers so I try to go and get in find these little nuggets of almost
+[54:11] mathematical fun and then I build the game up from there so often happens is
+[54:18] my prototypes are things that the little nugget isn't fun so it's not as easy to reuse that
+[54:27] Cass said it's a bad idea to be married to a concept and try to speed a bunch of concept squeeze a bunch of mechanics and
+[54:35] to make it work I find that to be bad some people have more success the opposite might be a little better and where you think there's a mechanic that
+[54:44] might not work with concept but you really want that mechanic to work somehow is that more that tends to I
+[54:53] tend to I tend to work on the mechanics and then I see find a theme that seems
+[54:59] to fit the Fiat themes I think it seems as stories write themes are like these
+[55:07] lessons that have been passed down that are worth remembering that have a certain like arc to them and emotional quality and they like that they're an
+[55:17] entrance into because we know them and because we know the story we there's that they're an entrance into into the game so what I what I found is this is
+[55:25] all many of these stories out there there's a vast vast number of them that you can usually go and say here's the
+[55:32] game here are the emotional moments in the game and then here is a existing
+[55:40] narrative that maps onto that pretty reasonably we did that with triple town I don't know if it was 100% successful
+[55:46] but there's this idea of building okay let's pick a theme that involves building you know there's this there's these the own peaceful creatures that
+[55:55] you go and Massacre let's a picket pick a theme about these peaceful creatures that you Massacre that you feel a little
+[56:03] guilty about but then you also are just frustrated with them and they deserve to die you know and it's it's kind of it was a
+[56:12] little awkward and I like that little awkwardness yeah
+[56:19] yes there are no sheep in the next game
+[56:26] however however this is very important there is a goat
+[56:36] [Applause]

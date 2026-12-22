@@ -1,0 +1,275 @@
+Title: What Can Teachers Learn from Video Games?
+Playlist index: 68
+URL: https://www.youtube.com/watch?v=HMCpT671c9k
+Segments: 245
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction
+[0:01] foreign video games are an ultimate form of expression encompassing audio video
+[0:08] animation UI design gameplay systems mechanics and much more yet great game design is not solely focused on how the
+[0:15] game looks and feels but on how they keep players motivated to learn and engage with the game in other words all video games must be learned to be played
+[0:24] in this way Educators can learn a lot from game designers to create meaningful classroom experiences in this video we'll talk through three things
+[0:32] connecting game design to classroom design why we're talking about video games to begin with defining the key elements of game design and designing
+[0:40] games as it relates to classroom experience in the description you'll find multiple free resources that pair with this presentation to help you plan and think
+[0:48] about student learning including notes to think about your own classroom environment before we continue it's worth noting that we're not talking
+[0:56] about gamification or teaching using games that's a separate discussion in this case we're examining how game design helps us fundamentally understand
+[1:05] learning design
+
+## Chapter 2: Why Video Games?
+[1:07] [Music]
+[1:11] games are an extension of human nature they're a form of play when we play We rapidly learn about the world around us even if it's simulated by playing games
+[1:20] that help us make choices and take actions we form meaning about the world game desires create the context for that meaning the theory surrounding great
+[1:29] game design are the same as the theories of human learning in general the reason why this matters to teachers could be understood through this idea of
+[1:36] semiotic domains defined by a linguist and video game Aficionado James Paul gee semiotic domains are a set of practices
+[1:44] using multiple modalities to communicate meaning in other words a semiotic domain contains words practices experiences and
+[1:52] other signs to construct meaning within that space for example teachers are likely familiar with project-based learning multimodal literacy Maslow
+[2:00] blooms and LMS Blended learning and more yet these terms are probably unknown to people who aren't teachers or May mean
+[2:07] something entirely different in another field what's interesting about semiotic domains is that by immersing yourself in
+[2:15] a new related domain you not only understand the new domain but you understand your existing domain more by
+[2:23] learning about video game design your problem solving inside the domain of teaching in this way we're thinking in systems
+[2:30] we're recognizing that there's linkages between how players will continually play excruciatingly hard complex and nuanced games they'll stay engaged even
+[2:39] when they're frustrated and how that could also work on similar challenging classroom assignments however in most
+[2:47] cases students aren't going to engage in their classwork in the same way that they're playing games we can learn from that when we learn within the system
+[2:53] we're framing our understanding at three levels all systems start with rules the formal in a game of chess certain pieces can
+[3:02] only move to certain locations it's incredibly rare for those rules to change and almost everyone sticks to the same rules of chess
+[3:10] these rules are then related to culture and Society although the rules are simply just moving pieces around you cannot understand the rules and see the
+[3:19] impact of Chess on society such as the defeat and latter victory of the AI chess Powerhouse deep blue or the popularity of the show Queen's Gambit
+[3:27] we've adapted sayings all together from chess such as saying Checkmate or keeping something in check the final part of the system is that we
+[3:36] connect with others based on those formal and cultural levels when we're playing a game within a cultural context we experience feelings we act a certain
+[3:45] way and we build relationships with the other people playing the game at the end of the day though chess pieces are just pieces with rules when we add people
+[3:54] moving those pieces around we begin to create meaning and make sense of that meaning as Tina and Sylvester creator of
+[4:01] rimworld writes game design is an encode art or sound it's not in sculpting game pieces or painting game boards game
+[4:09] design means crafting the rules that make those pieces come alive games are learning spaces and therefore great educational practice will mirror
+[4:18] much of what they do
+
+## Chapter 3: Defining Games
+[4:20] [Music]
+[4:25] games are crafted with mechanics these are the rules and things you can do within a game then events are what occur when a player interacts with those
+[4:34] mechanics in breath of the wild mechanics consist of moving jumping swinging a sword riding a horse and the bad guys and in this event the player is
+[4:43] combining those mechanics together to find a horse ride it around decide to swing at these goblins and then Gallop will speed away
+[4:50] in the classroom mechanics are the rules the protocols and the Frameworks it's what students can and can't do like grading policies how students engage in
+[4:59] conversation or discipline events are then how students interact with those mechanics such as being proud of a high grade or being upset at a low one
+[5:08] after creating mechanics that lead to these events that should lead to emotion the goal of great game design is to
+[5:15] create subtle small emotional moments that keep players engaged otherwise they'll become overwhelmed and Jarred out of that experience there are six key
+[5:23] ways that games bring about emotion which are very similar to what we see in classrooms the first is through learning human beings want to learn we want to have
+[5:32] those aha moments that drive or Relentless Curiosities it's satisfying to get it where we piece together small intricate non-obvious lessons toward a
+[5:41] massive realization and we develop Insight when we take all of this information and give it meaning the second is through the environment
+[5:50] human beings are naturally connected to the nature and Nostalgia we want to experience the world around us relating to where we've grown up in historical
+[5:57] eras and art styles that we identify with when we're removed from those spaces we become more stressed and anxious
+[6:04] the third is through challenge humans are naturally curious and want to overcome the impossible we like to set goals that we often can't complete these
+[6:13] goals are either set by the game or they're open-ended for example many players will set goals in Minecraft which are incredibly complex and
+[6:20] multifaceted yet even young children will set those goals and accomplish them with hard work and determination the fourth way we connect through
+[6:27] emotion is through socializing think about a game of catch is it about the game or about the players not many
+[6:34] people play catch because passing a ball is really that much fun instead it's about connecting with the other person it's innately more satisfying for most
+[6:43] players to cooperate or compete with real people as opposed to a computer and many of our strongest emotions are through celebrations heartbreaks
+[6:51] deception and love things that are easiest to experience at least with people the fifth is through acquisition the
+[6:59] rush of earning something we like to earn things we like to have things however that can be misused and we'll talk about that more later and finally the sixth is through
+[7:08] spectacle it's that overwhelming sense of beauty Artistry music sound design storytelling that brings everything
+[7:15] together it's important to note that only works when it reinforces what was already an amazing experience otherwise
+[7:23] all we have is all Style no substance these emotions connect with our values when we experience events related to our
+[7:31] values we'll have that emotional response these are Central to the themes of all art learning and Human Experience in general exploring the themes of love
+[7:39] and hate safety and danger friend and enemy Victory and defeat notice that we're not talking about the idea of fun in the same way that games
+[7:48] aren't just fun classrooms aren't simply fun either they're deep nuanced complicated and emotional tying this all
+[7:58] together mechanics lead to events which evoke emotion all of these events and emotion over time are an experience
+[8:06] meaningful classroom experiences will feature well-designed mechanics students moving through those mechanics in different ways through events
+[8:14] experiencing a variety of emotions and developing authentic learning foreign
+
+## Chapter 4: Designing for Emotion
+[8:20] [Music]
+[8:24] at a deeper level helps us craft these experiences and games and in classrooms in this chart we're mapping intensity
+[8:32] very intense and not intense and Valence negative emotions and positive emotions as a designer we want players to move
+[8:41] between the central part of this chart to keep the game interesting and fresh sometimes we may opt for players to reach the edges but not often because we
+[8:50] don't want to overwhelm them if we were to stay at the center of this chart it would be very boring neutral games and neutral classrooms are just
+[8:57] rote memorization there's no underlying purpose their worksheets and packets and things that you're just doing for the sake of doing it if we stay in one quadrant we're gonna
+[9:06] fall flat in many ways we're just operating now a neutral space where nothing ever changes we've just pivoted where that point is a
+[9:13] game or classroom and a constant state of relaxation is going to be incredibly boring over time instead we want to
+[9:20] experience a wide variety of subtle emotions happiness relaxation sadness and annoyance we're moving quickly
+[9:28] around the chart and different people have different reactions at different times likewise we can experience strong emotions for brief moments for powerful
+[9:36] experiences in video games most players will experience a swamp a few hours into the game Elden ring these are vast areas
+[9:45] that must be trodden through strategically to avoid the buildup of rot and poison they're slow and painful
+[9:52] and frustrating and they certainly evoke a sense of misery and those swamps are going to appear multiple times
+[9:59] throughout the game as explained by the game creator and itaka Miyazaki I feel like our approach to these games not
+[10:06] just Elder ring is to design them to encourage a player to overcome adversity however we obviously wouldn't want to
+[10:15] keep players in the same place for too long if you kept players inside these swamps the entire game people would be frustrated and they give up yet many
+[10:23] people look at those sections with Nostalgia they think about overcoming those goals and how tense that experience really was in a classroom
+[10:32] setting anger and grief is likely felt during the most intense yet important lessons such as covering the Holocaust
+[10:39] sadly some curriculums have toned down these stories to make them less Vivid and less emotional yet the purpose of
+[10:46] these lessons is to recognize just how horrible they were after all the goal is not to repeat it brief profound moments
+[10:53] of extreme motion call attention to important Concepts we wouldn't spend weeks covering the Holocaust but
+[11:00] certainly after a day or two those lessons are powerful and we tend to remember those things the most from our courses
+
+## Chapter 5: Elegant Mechanics
+[11:07] [Music]
+[11:13] the way that we design our mechanics to begin with has a large impact on what emotions might be felt down the road by creating simple reusable and
+[11:22] unrestrictive mechanics our mechanics can interact in complex ways for example in the game Super Mario Odyssey the relatively simple concept of
+[11:31] moving jumping and tossing your hat on things to gain abilities leads to interactions of flying around the map with seamless aerial acrobatics
+[11:39] well-crafted classroom protocols and mechanics such as portfolio check-ins certification processes design thinking
+[11:46] conversation norming all of these can be simple and elegant however it can be difficult to think about elegant mechanics in school because so many
+[11:54] school policies are just not that simple instead we have to think about getting rid of a lot of things to simplify the learning process for example lessening
+[12:03] the amount of different tasks that students complete each day lessening or removing grades that cause students to feel judgment feel stress and overthink
+[12:10] learning lessening or removing homework to focus on just time at school An Elegant mechanic would just be not having homework maybe changing up the lesson every
+[12:19] single day with new tech tools and activities is not necessarily the best route to go down perhaps just doing a few Concepts really well with
+[12:26] increasingly complex ideas will lead to more fruitful results when done well these mechanics should
+[12:33] lead to a flow State this is where we're totally absorbed into the idea it's a stream of tiny successes and emotional
+[12:41] events where we're totally engrossed time flies by and the day is over before we know it yet for players and students
+[12:48] who find tasks to challenging or too easy relative to their skill level they'll be anxious or bored we have to find a happy middle ground for all
+[12:56] students at all possible levels so to summarize we're creating elegant mechanics in games and in classrooms these mechanics lead to emergent
+[13:04] phenomenon these events that people are creating within those mechanics they're experiencing emotions as a result and all of this as a collection are
+[13:13] experiences we're building the systems in which everything else happens this helps us fundamentally understand learning design rather than Tinker
+[13:21] around the edges day to day if our mechanics or our core rules are broken we can't build effective learning environments
+
+## Chapter 6: Designing Games
+[13:30] foreign all that said players and students have a wide range of skill and therefore a
+[13:39] wide range of what's considered challenging mostly everything interesting has to have some kind of Challenge and challenges are created through depth
+[13:46] something with little depth like a game like tic-tac-toe quickly becomes boring because it can be figured out once you know how to play it's
+[13:54] impossible to win or lose you always tie games like chess are difficult and challenging some players might be intimidated by the complexity of the
+[14:01] game but it still has new strategies being developed after thousands of years even though it has relatively limited elegant mechanics we can make things
+[14:10] more challenging and add depth by introducing new Mechanics for example the game Achi from Ghana is essentially
+[14:18] tic-tac-toe however after placing all of your pieces you can slide any piece to an open slot this leads to a lot more
+[14:26] complexity to play in your next move however if we have too many mechanics it will become completely overwhelming for
+[14:33] the vast majority of people for example the board game kanban has a dedicated yet extremely small player base it
+[14:40] features this massive board with a ton of rules so therefore we want to find a sweet spot of elegant mechanics where we don't want to add too many but we also
+[14:49] don't want to have too little we want a situation where most can engage at the relative difficulty level sometimes we'll introduce mechanics that
+[14:57] seem elegant at first but they lead to a lot of complexity down the road it's messy in many games a player can't swim
+[15:05] the reason is that when you introduce swimming to a game you introduce a lot of complexity what happens when the player swims out too far what happens if
+[15:13] other things interact with them in the water what if they go underwater can they go underwater in order to solve this designers then have to put in other mechanics usually
+[15:21] an invisible wall that's messy because we're gonna have to keep introducing more and more mechanics to solve what could have been a more elegant solution just don't let the
+[15:30] players swim in this way we can think about using semiotic domains to think about the invisible walls of our classroom although a bathroom pass may
+[15:39] look elegant on paper you know or just simply telling a student that you can only use a restroom so many times what other stipulations might occur what
+[15:48] about a student who has to frequently use the restroom how is learning impacted by having to use the restroom what about students who have periods what if you're sick there's so many
+[15:57] stipulations then surrounding the bathroom pass that at the end of the day it may be much more elegant to Simply remove that mechanic altogether just let
+[16:06] kids go and talk to them if they abuse the situation foreign
+
+## Chapter 7: Difficulty and Challenge
+[16:14] [Music]
+[16:16] s can also increase the difficulty level and sometimes we want to ensure that there's enough mechanics and interactions between mechanics that
+[16:24] players and students can always improve otherwise we'll hit what's called a skill ceiling once a player has figured out everything that they need to know they simply can't get any better the
+[16:33] game then just has one emotion of being neutral or relaxed and it quickly becomes boring we want to raise the skill ceiling as high as possible while
+[16:41] making this skill floor the level that you need to understand the play relatively low therefore the game is easy to learn and difficult to master
+[16:50] to accomplish this we can consider the concept of elastic challenges that means that no matter what skill level you're
+[16:57] at there is something that you can engage with to challenge yourself you may attempt something way above or way below your skill level but there's
+[17:05] always something to do in the game Minecraft players at the skill floor can learn how to manipulate the world around them they can stay in
+[17:13] their starting biome and craft build a house they can explore there's no urgent need to progress as they become more familiar with the
+[17:20] mechanics they can tackle more intensive builds using additional crafting recipes they can explore more of the game world for rare stuff and recipes
+[17:28] Advanced players then can take on challenging encounters and become more skilled in combat and for those who want more of an ample challenge they can play
+[17:36] against other players with the skills healing only being as high as the best possible combatants this Maps into the game's skill range
+[17:44] when players first start playing they start at a manual level they're learning what the buttons do and how to use them in combination with each other they then
+[17:52] use these controls situationally they're figuring out when to use the buttons at certain times in regards to the game finally they're transcending the base
+[18:01] understanding of the game itself toward the mental they're understanding The Meta game reading other players predicting what may happen and deciding
+[18:08] what's worth and not worth doing as one engages with their semiotic domain for example a fighting game player they'll automatically be able to
+[18:17] take these skills to other fighting games and to an extent other video games as well same way the more you understand these concepts of game design as an educator
+[18:25] the more you'll be able to refine your skill and teaching these elastic challenges and skill ranges then pair with the classroom in a
+[18:34] typical classroom the lowest skill challenges are tutorials guided notes research and prompts with more student-driven learning as the challenge
+[18:42] increases like projects and Publishing
+
+## Chapter 8: Training
+[18:45] [Music]
+[18:47] students who struggle with moving up in skill stay at that manual Road level therefore we have to recognize effective
+[18:55] training strategies as well as consider ways to keep students motivated throughout the process in the film indie game the movie the
+[19:03] designer of Super Meat Boy Edna McMillan explains why the game is so effective at teaching players how to play training occurs by giving the player a
+[19:12] challenge in this case crossing a gap the player has to apply their manual knowledge across the gap or they'll quickly fail and start over
+[19:19] likewise the player is then presented with obstacles where the player has to learn how to use their existing mechanics such as running up a wall
+[19:26] climbing a wall or a running jump this is in contrast to the way mini games simply tell a player exactly what to do through text sometimes the game
+[19:35] will just show all the buttons and say exactly what all of them do that seems elegant and straightforward at first just tell the player what to do and
+[19:42] they'll do it yet most players aren't learning that manual stat through text alone but learning has to be applied it's just not an immersive learning
+[19:50] experience to stop play and read all that text and put it into action in the classroom we can think about this perhaps through language curriculum
+[19:58] where Learners are presented with vocabulary lists and expected to learn a language there's a space for vocabulary lists but research will highly suggest
+[20:07] that people learn better through emergent means by being taught in the language and using it and using translation tools at their disposal
+[20:14] especially true when we look at how quickly people learn languages when moving to another country they're pairing what they're learning with action as opposed to reciting room memorization
+[20:23] to keep players interested in training while simultaneously increasing their difficulty level we use What's called the achievement principle this rewards
+[20:32] players based on their skill level with better rewards as they progress upwards and fewer rewards for simply doing that easy task over and over again although a
+[20:41] player could choose to keep doing the easier task they are highly suggested to increase their Challenge and when this is done correctly a player doesn't feel
+[20:48] forced or frustrated into making something more challenging they desire it what we want to avoid are players then
+[20:56] becoming stuck when they're training if a player gets to a point where they can't progress they're trapped in what's called a failure trap and the old
+[21:03] Resident Evil games a player would have to find ink ribbons to save their game if they didn't find these ink ribbons or they use too many they simply couldn't
+[21:11] save anymore and although this added a lot of tension because you could just run out of saves it also meant that players who ran out of ink ribbons were hitting a failure
+[21:19] trap they had to start the game entirely over to make progress and most players would just never do that they quit the game in newer remakes of the Resident Evil
+[21:28] series The Ink ribbon mechanic has been slowly phased out the reserved for higher difficulty levels or they've just been eliminated altogether the failure trap mechanic just wasn't worth the
+[21:36] heightened emotional state in the classroom failure traps include failing a test then not being able to make up one's work or missing content that can't
+[21:44] easily be caught up chronic absenteeism not being able to engage in content because of inaccessibility resource is not designed for learning needs or even
+[21:53] everyone just being forced to move at the same Pace at this point students will be alienated from their skill level and stuck in a failure trap and in some
+[22:01] cases that failure trap has already occurred prior to the school you're even starting they may have encountered a failure trap in years previous and never
+[22:08] progressed since that point in games failure traps are overcome by introducing mechanics based on the achievement principle and difficulty
+[22:16] curves for example in the game Hades failure is normalized the game gets easier and has more options the more often you fail and encourages risk
+[22:25] taking and trial and error it expects you to fail multiple times earn rewards if you make any progress at all failure is an act of iteration that
+[22:34] incrementally allows you to progress further and further into the game
+[22:37] [Music]
+[22:38] in the classroom this means allowing students to make up work without penalty allowing for multiple means of assessment removing barriers to learning like disciplinary tools that push
+[22:47] students out and letting work be redone and refined students can direct their own learning and set their own challenges
+[22:54] likewise we should also examine how games Define difficulty many games use explicit difficult this is where difficulty levels are predefined it's
+[23:02] linear the game places you on a path for example you're just choosing easy mode intermediate or hard other games use Adaptive Difficulty the
+[23:10] game gets more or less challenging depending on how good you're doing the game we just mentioned Hades gets easier the longer you play it if you keep
+[23:16] bailing finally some games use implicit difficulty this is where the player is involved in creating the difficulty level they choose which levels they want
+[23:25] to play the difficulty of their levels or perhaps they're designing the levels themselves usually the most popular games that are
+[23:32] played for extremely long periods of time like fortnite League of Legends Minecraft World of Warcraft rocket League these all feature implicit
+[23:40] difficulty because players have multiple modes or types to play to choose from
+
+## Chapter 9: Accessibility
+[23:45] [Music]
+[23:49] implicit difficulty is part of creating a more accessible game in addition to letting the player choose how difficult their experience will be accessible
+[23:57] games recognize the importance of visual physical auditory and cognitive settings they ensure that all players are able to enjoy the experience in accessible games
+[24:06] allow players to express themselves by letting them approach tasks from multiple ways perhaps through classes gear loadouts or maybe just an entirely
+[24:13] different play setup this pairs with an Educator's understanding of a Universal Design for Learning which requires multiple means of Engagement and public difficulty
+[24:21] representation and action accessibility options and expression in other words to create accessible classrooms we need
+[24:29] spaces where players can choose the level of difficulty they want to engage with in course materials while being motivated to engage in more challenging tasks over time
+[24:37] we need to encourage that all classroom resources are accessible to Learners including through multiple means of access for things like discussion writing and group work and we need
+[24:46] students to express themselves in the ways they want to day to day some students might choose to work through audiobooks another day they might work in a visual novel maybe another day
+[24:54] they'd read a research article foreign ERS have different skills and with them
+
+## Chapter 10: Motivation
+[25:02] different challenges and they're progressing through this training they have to keep being motivated and that's the hard part of teaching as well how do you keep people motivated engaged
+[25:11] through all of this challenge one way that this could be done is through extrinsic motivation offering some kind of external validator for engagement in
+[25:18] video games extrinsic rewards are typically used best early on when the content is extremely challenging through spectacle players don't mind if they're
+[25:27] not doing well because everything just looks and sounds super cool over time though those extrinsic rewards aren't as needed because players can just craft
+[25:34] their own awesome experiences in the classroom this looks like pairing extrinsic opportunities like field trips or Community experts school events games
+[25:42] and other hooks that rope students in importantly all of these extrinsic rewards had to be lessened over time because of a game or classroom
+[25:51] experience is entirely dependent on extrinsic motivation they'll lose all of their own motivation over time the goal is to have players and students
+[25:58] eventually become intrinsically motivated they want to see their own identity reflected in the game or classroom they want to see themselves making a difference in being immersed
+[26:07] they're solving challenges in their own ways and succeeding simply because they want to it's enjoyable they're experiencing small subtle emotional
+[26:15] events throughout each session that keep them hooked this involves creating safe spaces where students see themselves in the space ensuring that their identity
+[26:22] is reflected in the content we have to ask how many of our students are giving up their identity when to enter the classroom in the same way that a game
+[26:29] would alienate players who force them to engage in ways they don't enjoy a classroom cannot be a space where students have no connection to what they're learning
+[26:37] earlier we mentioned that acquisition is one way to create emotion to do this well we create what's called reward alignment this is how closely our
+[26:46] activities align to what a player or student would already be doing our mechanics have to consistently reward players for their work without working against them but let's pause for
+[26:55] a second here and address how this could be used for more Sinister purpose extrinsic motivators that don't work which comes up in both Fields much of what we understand about extrinsic
+[27:04] motivation can be traced back to the behaviorist research of BF Skinner who studied the impact of consistent incremental rewards to curb and train
+[27:11] Behavior using pigeons in what was called the Skinner box or more formally an operant conditioning chamber animals will be trained to perform a task
+[27:19] usually by pulling a lever to receive a food reward over time animals will learn to pull that lever quickly and efficiently so it perhaps could be said
+[27:27] that if you just put a bunch of students in our room train them through memorization do the exact same thing over and over again they'll become more quick and efficient
+[27:35] but the problem with the behaviorist model is that it takes an incredibly complex notion of Engagement motivation
+[27:42] and learning and simplifies it to animals on a lab although there are short-term gains with enacting behaviorist principles such as having
+[27:50] every student do the same thing at the same time for candy or for grades and doing it over and over again it has prolonged negative effects because we
+[27:58] know that if you keep giving children candy and candy over and over again for a task they're going to expect that candy in the future look no further than a free pizza program from reading books
+[28:07] in the library although this may serve as a form of emotional acquisition to get students to start reading after a while of receiving those prizes over and
+[28:15] over most young people are just going to skim and speed read and get as many pizzas as possible the point is no longer an intrinsic love of learning but
+[28:23] the reward at the end many mobile games exemplify the trend of building what would be called a virtual Skinner box they're focusing entirely on
+[28:32] acquisition where they abuse these dopamine Loops to wildly addict players into a reward-based system although classrooms like these games could be
+[28:40] designed as a very well rigged Skinner box it isn't a classroom that we would want to attend when we build spaces like
+[28:47] this we're dehumanizing people into manipulable objects that no longer have emotion goals purposes or desires they
+[28:54] become Huss to be programmers sent off into the world they're unable to critically think about shaping a better Society
+
+## Chapter 11: Progression
+[29:02] foreign the last concept we'll explore is progression or the way that games move
+[29:09] the player from one stage to the next in linear games the player simply moves from event to event the game is programmed through stages or cinematics
+[29:18] to chart a course forward and choose your own adventure games you're moving through an ever expanding selected experience although they can
+[29:25] feel very personalized most players don't get to experience a lot of the game it takes a lot of programming to account for every single one of these experiences
+[29:33] and finally there's the Hub and spoke model players are introduced to a concept moved into a space where they can choose from any options they complete a certain amount and then they
+[29:41] continue onward in most modern Games The Hub and spoke model is used to let players Express themselves while still being able to easily plan the storyline
+[29:49] arguably classrooms best fit the Hub and spoke model where players are introduced to a concept they're given options on how to learn and express their
+[29:57] understanding of that concept and they come back together to share and learn new ideas there's also other types of learning progression that could be hypothesized like an open-end maker
+[30:05] space and by visualizing progression in these ways we can effectively design meaningful Mechanics for learning in summary we're recognizing how
+
+## Chapter 12: Conclusion
+[30:13] well-designed mechanics or systems-based thinking lets us create the structures for events evoking emotion for authentic learning experiences by making elegant
+[30:21] simple mechanics we allow for ample opportunities by creating spaces with accessible difficulty levels that train students well and keep them motivated in
+[30:29] extrinsic and intrinsic ways we create multiple opportunities for creativity and success in closing when we look at all of these
+[30:38] great examples of games it makes us rethink many of the practices that we do in school think about this how many great games and situations where
+[30:46] challenges where you fail once you can't start over Solutions with only one right answer walls of text defining key ideas that you may or may not use later
+[30:54] tutorials that are given but never actually used mechanics that work against each other rather than in tandem games that increase difficulty to the
+[31:03] point where many players quit a final challenge that if done wrong and validates the entirety of the game's progress games that make you feel judged
+[31:11] for not knowing what to do or games that will just assume you'll continue playing even if you're confused or frustrated thank you for listening if you're
+[31:19] interested in learning more about human restoration project including finding a ton of free resources for educators podcasts writings and more visit our website
+[31:26] humanrestorationproduct.org and check out these awesome books that inform this video again you can download a bunch of free resources regarding this presentation in the description below
+[31:35] foreign
+[31:36] [Music]

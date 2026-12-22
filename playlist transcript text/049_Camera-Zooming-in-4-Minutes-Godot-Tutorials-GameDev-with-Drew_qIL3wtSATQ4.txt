@@ -1,0 +1,38 @@
+Title: Camera Zooming in 4 Minutes | Godot Tutorials | GameDev with Drew
+Playlist index: 49
+URL: https://www.youtube.com/watch?v=qIL3wtSATQ4
+Segments: 32
+Source: YouTube 'Show transcript' panel
+
+[0:00] hey everyone it's game day with Drew and this video was requested by rigoso right here possibly uh an easy one to have a
+[0:08] zoomable camera for 2D so we're gonna do that today first let's go into our characters uh
+[0:18] uh characters uh player now let's go into player and make a script
+[0:26] and this seems like when we have a big script right now but we're actually not going to do anything under physics process we're going to make a new function as I did last episode with funk
+[0:35] underscore input uh event and remember as I said last episode this stuff isn't uh the stuff doesn't matter
+[0:43] go check out last uh episode if you want to go see how to do a pause menu so and now within here we're gonna do if event
+[0:51] which is right here uh is input event Mouse button and then we can put in another if
+[1:00] tatement event dot is uh underscore pressed
+[1:06] and then another if statement if event dot uh button index
+[1:14] equals equals button uh let's do wheel up first how is how does a wheel go left and
+[1:22] right I don't know um and then we're going to uh make two new variables we're gonna go at the top and
+[1:31] uh make two new variables uh VAR Zoom underscore minimum
+[1:41] uh and then it's gonna be a vector two and let's do like point one point one
+[1:50] uh and let's also make it a float like that
+[1:56] and then we'll do a VAR Zoom underscore maximum uh it will make this a float as well
+[2:05] equal vector two and we'll do uh 2.5 2.5
+[2:13] that seems good enough and then we'll do a VAR Zoom uh underscore speed and we'll make the zoom speed
+[2:21] 0.1 Maybe so float equals uh another Vector two
+[2:29] because we want to move it on both axises let's do 0.3.3 we can edit that later though we
+[2:37] also need to make an another on ready VAR for our camera on ready bar camera equals
+[2:46] camera 2D or dollar sign dollar sign camera 2D and now we can do if camera dot Zoom
+[2:56] is less than or is greater than Zoom underscore minimum
+[3:04] we can do camera dot Zoom minus equals Zoom underscore speed then
+[3:12] we'll pass this and then if so it doesn't work because you can't make Vector choose an actual float so instead
+[3:19] we should probably make these a f uh have these more of degrees of uh stuff
+[3:26] so let's just do zero zero zero one and at the end of all these because we want to have it to be as precise as possible
+[3:34] we'll put in cameras dot Zoom plus equals Zoom speed and then we can now let's run it and let's go and just
+[3:43] press start and zoom in and zoom out see we can zoom out and we can zoom all the way in but it doesn't look that good so
+[3:51] and if you wanted to make it look smoother then we can change the speed to even lower uh let's put the speed at
+[3:58] like one zero zero one so it'll take more zooming but it'll
+[4:05] look smoother so that's all I have to show you guys today thank you all so much for watching and I'll see you in the next video bye everyone
+[4:14] also make sure to subscribe and go to my Discord

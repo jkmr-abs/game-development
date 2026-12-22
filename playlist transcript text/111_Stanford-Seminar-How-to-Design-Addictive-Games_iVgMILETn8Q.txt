@@ -1,0 +1,708 @@
+Title: Stanford Seminar - How to Design Addictive Games
+Playlist index: 111
+URL: https://www.youtube.com/watch?v=iVgMILETn8Q
+Segments: 666
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: The engaging nature of games
+[0:11] Okay.
+[0:14] So, um I was asked by Dennis Allison to uh talk about what makes games addictive
+[0:22] and um and I and you noticed my title was different. It was principles of engagement.
+[0:30] Uh, and I haven't used the word addiction in the title and I'm not going to say a lot about it. Um, I think this is a really interestingly controversial
+[0:39] topic. As some of you may know, in the 50s there was the comic book scare where comic books were going to destroy our
+[0:45] youth. And uh, there was a huge uh, up uproar about it both political and and
+[0:52] moral and religious. And um I kind of feel like there may be something like that going on uh today. Comic books were
+[1:01] elling 80 to 100 million units a week of popular series and um
+[1:07] and they went they crashed um as a result of this outrage. Um
+[1:15] I think they have kind of recovered to a certain extent in the graphic novels of today but uh um uh but we've moved on of
+[1:24] course um there are questions about addiction and
+[1:31] violence with games for sure and I think those are legitimate questions and there's a uh there's research on the
+[1:38] topic. Uh if you don't, I do know people who have lost a year of their life to World of Warcraft. Um and I have friends
+[1:46] who have lost a year of their life to World of Warcraft. So those things certainly happen. And um uh I'm not
+[1:54] saying that they don't. I'm not an apologist either for games. Um there certainly are anecdotal accounts of
+[2:02] kids and others who have been uh seriously um harmed in some way. Although causality is really the question here.
+[2:13] Um I know of a kid who um had a similar problem with uh 8 millimeter filmm. He
+[2:20] spent all of his youth making eight millimeter films and did rat lousy in school. And when he finally applied to go to film school, he didn't get in
+[2:28] because his grades were too bad. Uh he did okay. His name's Steven Spielberg and he's done okay. Uh uh I have friends
+[2:38] who are surfer dudes and they devote their life to surfing and uh surfing is a very similar phenomena to uh what
+[2:47] we're talking about here. um meaning it's an incredibly engaging experience that people who uh some people get
+[2:54] completely uh enwrapped in it and that becomes their lives. So what I want to not do is get into that part of it.
+[3:02] [snorts]
+[3:02] Um, I could talk about that. That would be a that would be a science talk on the current research. But since the current
+[3:10] research is inconclusive, um, I don't think that would be an interesting use of time. And besides, what Dennis actually asked me to talk
+[3:18] about was what we do to make games addictive. So, I'm going to I'm going to pivot on the word addictive and turn it to irresistibly engaging.
+[3:27] And yeah, and uh I I left Addiction in for exactly that reason. I I as you may know, u National Geographic had a video
+[3:36] series on animals that was having a really hard time getting off the ground because they they kind of the advertising and marketing was all very
+[3:43] kind of scienceoriented and natureoriented. So then they took a uh uh took a cue from their from a
+[3:53] marketeteer and they turned it into life and death and sex and all this other stuff and their sales went through the roof.
+[4:01] Yeah, exactly. Um so uh so I kept addiction in the title because I figured it would gather attention. Uh but um that's not what I'm going to talk about.
+[4:10] But I am going to try if I can I'm going to try to talk about uh some things that
+[4:18] we actually do not just principles but things that we actually do uh in designing games. Um
+
+## Chapter 2: Game design realities
+[4:28] so uh there's lots of places for you to and part of the reason for that is there's lots of places for you to find
+[4:34] material on uh on design of games and principles of design of games. Uh my
+[4:43] observation right now is that uh none of the well with one exception none of the great game designers have
+[4:51] written a book. The one exception is Chris Crawford who was a great game designer. He was the guy who did Atari games in its heyday. He was the leader
+[4:59] of that. Uh and he did write a book. But by and large the people if you if you find a book on the topic that's somebody who's not a great game designer. And if
+[5:08] you find a great game, it's designed by somebody who hasn't written a book. So and I haven't written a book and I don't plan to. And I don't actually
+[5:15] necessarily consider myself a great game designer, although I've had considerable success in the area, but I was working with a lot of really great game
+[5:23] designers when I did it and a lot of great other people, which I'll talk about.
+[5:28] So, what I didn't want to do is rehash just rehash the material of these books.
+[5:32] I'm going to talk a little of books like this. I am going to talk a little bit about it in order to create a frame and then I want to talk about what and use
+[5:40] that as kind of the jumping off point to talk about things that we actually do.
+[5:45] Um uh by the way art of computer game design which I think is the upper
+[5:52] leftand corner is actually a very good book on the topic. It was written in 1980 blah blah blah blah. Uh, I have a
+[6:00] first 87 I think actually I have a first edition copy. Um, and it's well thumbmed.
+[6:09] Um, I remember in 1985, I know the year for a particular reason.
+[6:17] I I have a big Thanksgiving party at my house and so I was inviting a lot of people over the next day because this was the day before and I decided to set
+[6:24] up a a Mac, one of the old Macs. Um, and I was going to put a new game on it that, uh, I'd been told was really good
+[6:32] called Balance of Power. And I was setting it up for the kids because I figure, you know, the kids are going to be really bored with the adults hanging
+[6:40] out at the barbecue. So, they would want to do something fun so they'd play this game. So, I set it up. I'd never played it. I opened the box. I got put it in
+[6:47] the computer, booted the thing up, and thought, "Well, I should at least see if it works." Yeah, he knows the punchline.
+[6:58] The next thing I know, it's dawn.
+[7:00] Literally, I came I the sun was shining in my eyes. That's what happened was when the sun came up, it it happened to
+[7:08] shine through the window and into my eyes and that made me What time is it?
+[7:12] Gee, and it was dawn. Well, I could just finish this level. And so I played for another two hours.
+[7:19] So, um, so I would I would propose to you that Chris Crawford, the designer of that game, is in fact a a great game
+[7:26] designer historically and, um, and that he knows something about it and he has written a book. So, if you want to read that book, I highly recommend it.
+[7:33] Actually, I recommend other books. It's not that they're bad books. In general, the issue I think is that there is um
+[7:43] if you're not a cook and you can describe what cooks do, that's great, but that doesn't mean you can actually do it. And uh there's an awful lot to
+[7:52] game making a great game that isn't anything that I can easily talk about, but I'm going to try. I'm going to try.
+[8:01] Um Oh, and here's some more evidence to that. Uh, prior to the onset of mobile
+[8:09] gaming, I don't know how it's disturbed these numbers, there were about 8,000 console games released a year. Of those,
+[8:16] 80 broke even. Of those, 10 made a substantial profit.
+[8:22] So, almost everybody who designs games designs games that lose money.
+[8:28] And even good designers design games that lose money, for sure. Uh, there's a lot of reasons for a game to make it or not make it. We're going to talk about
+[8:34] some of those, of course, but but um but the implication there is that uh is that there actually aren't that many great
+[8:43] game designers. It's not a huge number.
+[8:49] And also maybe that game design, you can't pick up a book and learn how to do it. Otherwise, the people doing those other 8,000 games probably would have
+[8:57] picked up a book and read it and figured out how to do it and then made some money. Except that's not exactly how it works.
+
+## Chapter 3: From UX to game design
+[9:04] So um why I'm up here? Um I was uh interested in uh human computer
+[9:12] interface design from uh a very long time ago. I went to the very I I I went to school here uh when uh this was
+[9:21] called cognitive engineering and most of the classes were in the mechanical engineering department because it hadn't yet gotten to be a discipline in its own
+[9:29] right and it was by analogy to the design of a chair. Right? the ergonomics of chair denying. Oh, well, we have to do cognitive ergonomics, too. What would
+[9:37] make something easier to use or more fitting for a human? Um, I went to Gatorsburg, which was the very first
+[9:44] conference. It wasn't yet a Kai conference because Kai didn't exist yet, but it was the very first of the human computer interface conferences, and the
+[9:52] uh ACM's Kai conference was born out of that meeting. They expected to get a few hundred people. There were 800 people there. They couldn't get us all through
+[10:00] the lunch line before the before the next session started. Uh it was at the National Bureau of Standards.
+[10:08] Yeah. Well, this was just the design community in general. And from there I went into
+[10:14] uh uh consumer design and then and business later business kind of following the wave of moving out of
+[10:23] people wanting to do good UX design. um started with consumer and consumer products got better then business
+[10:30] products got better and so on. So I did all sorts of things like that and this is the uh inflection point that Andy was
+[10:37] talking about. Um I noticed that my friends and I played a lot of games and and um you know there's there's uh uh
+[10:47] there's something about that. It's like I'm paying somebody to frustrate me and and I'm paying them for this and it has
+[10:56] no point. I mean, it's one thing to pay for an Office automation suite, which okay, it's irritating that I have to pay for it, but I have to use it and it has
+[11:04] high value. So, I do that. So, there's something about engagement versus value going on here. Like, like the violin,
+[11:11] you know, the violin must be very valuable because it takes like 13 years to learn, right? So, you're going to spend a huge chunk of your life figuring
+[11:19] out how to do this thing. So, you must it must be worth a lot. Uh whereas games, well, they're not actually worth anything. I mean, other than the time
+[11:28] you spend in and the enjoyment maybe you get, but there's a very high engagement.
+[11:32] That's the enjoyment part. So, something about games is almost the reverse of everything I was designing. And and I
+[11:40] thought I would like to know more about this. So, um, so I got lucky. Um,
+[11:49] um, I started I talked my way into a job as a design lead at a startup called Any River Entertainment. That's the upper
+
+## Chapter 4: Industry experiences
+[11:57] left up there, which I suspect none of you have played. Uh, and that's out of four games that we worked on. That's the only one that got out. Uh, well, that's not quite true, but anyway, long story.
+[12:09] Um Stuart Bond was uh one of the founders and he's one of the founders of EA and he's an incredibly smart and successful producer, not designer
+[12:17] producer and we had a bunch of really good designers uh working for us. Um and
+[12:24] uh one by one they sort of dropped like it's a battlefield or something and I ended up in a field promotion to being a
+[12:31] designer from being a lead designer. His idea when he hired me wasn't that I was going to design games. I had no re I had
+[12:37] only one design anyway long story but um I did wasn't a proven designer and he wanted to hire proven designers but I
+[12:45] knew what design process was and he wanted to instill more modern design process into game design business and so
+[12:53] he hired me for that and over the course of two years uh as people were dropping like flies he finally ended up having me
+[12:59] design do some design work and um and he liked the work that I did um and um and
+[13:09] then uh when uh any river entertainment didn't make it as many startups don't um
+[13:15] I ended up going to uh electronic arts in the UK in England it was called the
+[13:23] churchy studio at the time which has been in a James Bond movie now that was a beautiful building it was a beautiful it's a hor
+[13:30] John would like it John likes to analyze buildings in terms of things this was an incredibly beautiful building which
+[13:36] absolutely didn't work. Um anyway um so uh I was hired at that studio to come
+[13:46] in and so what had happened is EA had just bought Bullfrog. Bullfrog you're pro well some of you are old enough to remember Bullfrog if you were game
+[13:54] players then. Uh, Bullfrog was a very very um famous game company that did
+[14:02] really big games in in Europe and in Japan, but not so big here. And they wanted so they figured they'd hire an
+[14:10] American uh and uh and the American would help them figure out what to do to make the game more salailable in um in uh in the
+[14:19] US. And I did my first job there was to do a big study of the difference between uh European gaming, successful European
+[14:28] games and successful US games. And it turned out there were two things. Humor.
+[14:32] The Brits are think lots of things are funny that Americans do not like. Uh fart and bathroom jokes for example are
+[14:40] fine and polite British society but not so fine in here. Um uh and um and then
+[14:48] the difficulty level of the games. The Europeans played way more difficult games than we did. So our games were
+[14:55] simpler. So one of the things that we called it then and this this name is still out there although I don't think it's quite right but we called it mass
+[15:03] market gaming as opposed to um gamer gaming. So the idea was we were going to widely expand the audience. But of course as soon as you get all these
+[15:12] other people playing games that's not they're gamers now. So it's kind of a dumb name. Um that the observation that
+[15:20] we made at the time was that the average um that um gaming was like a wave. That
+[15:28] is uh people who started playing games as children kept playing it for the rest of their lives. Not as much but they kept playing games to some degree. And
+[15:37] so the the audience got bigger every year by the size of a cohort. So that
+[15:43] was kind of a at the time a a very uh uh um optimistic view of what the gaming market was doing. That is if you could
+[15:51] hang in there and make games that people would play, your market would get be bigger and bigger every year.
+[15:57] So I play tested every game that went through UK studio and it was a big studio. Bullfrog was one piece of it and they had a sports gaming piece and another another sports management.
+[16:08] Nobody should play. Sports management is not something Americans will ever play. It's playing a game with a spreadsheet.
+[16:15] Literally, you're managing sports teams in a spreadsheet and then they tell you what happened at the end of the season and you do and you take your money and
+[16:22] you do it again. It's like it's like it's like a resource game without any of the fun parts. It's really crazy. But
+[16:30] anyway, the Europeans like that. I didn't I didn't The Brits like that.
+[16:35] The Brits like that. Yes, the Brits like it, but so do the Germans. Those games do pretty well in Germany. Uh not so well in France. Uh they do pretty well
+[16:44] in Italy because most of them are soccer games.
+[16:47] All right. Anyway, there's football, too, but that's only for America and and they don't do well. Um
+[16:54] All right. So what happened was I ended up uh being a a designer lead designer
+[17:02] on four games. Uh uh they I wasn't always in a lead design role because
+[17:09] they didn't really have that kind of a role, but I was the designer and I worked with a bunch of other designers on um Populace the Beginning was the
+[17:18] first one which when I came in was in trouble. It was a game that had they had built and then they tested it and it didn't do well so they didn't release
+[17:26] it. Uh Populace the Beginning uh Sim Theme Park u Dungeon Keeper 2 and then
+[17:33] Harry Potter which was the big game of the studio and I did the first Harry Potter before I had to leave. Um, and
+[17:40] the issue with Dungeon Keeper 2, which did it got to number 14 on the charts in the US, but it didn't have any
+[17:48] advertising at all because its theme was it's good to be bad. And it came out right after Coline,
+[17:55] so it couldn't be. So, they killed the marketing campaign for it. They released it, killed the marketing campaign, and it still got to number 14. So, that was probably a pretty damn good game.
+[18:06] Um, and I also worked with a lot of really cool game designers, including Peter, who I will quote in here, uh,
+[18:12] Peter Malinux, uh, of B, who was the founder of Bullfrog, and then went on to, um, several other gaming companies.
+[18:20] Now, um, so I taught a couple of classes here, uh, when was that? uh 93 to 2003
+[18:31] I guess uh on game design and filmcraft in user interface design. So it was intended for user interface designers
+[18:38] not game designers but extracting principles from all this that would be useful to people doing serious games.
+[18:45] Okay. So, um, some definitions.
+[18:49] Um, I think of a game of the kind that I'm talk mostly going to talk about here as, uh, a game, a fictional reality with
+
+## Chapter 5: Foundations of game design
+[18:57] physics, goals, uh, obstacles, uh, means to overcome obstacles, success conditions, things like that. In other
+[19:04] words, a fictional world. Game mechanics are how you play the game, how do you interact with the physics of the world,
+[19:12] what you can do, um how things work, how you can use things to accomplish things, what information gets provided to you,
+[19:21] what your feedback looks like, all of those kind of things. Um how you know your successes and how you know your progress, that's all game mechanics.
+[19:29] Game play is the purpose, the goals, the obstacles.
+[19:34] um and how uh and the the necessary strategy and tactics that you need to work out. Um in a classic uh multi-level
+[19:44] game of the sorts that I just mentioned uh a moment ago that I was involved with, the game designer is responsible for the overall arc and the mechanics.
+[19:56] Level designers, of which there are lots. Uh Harry Potter, we had 20. I think we had about 15 on Dungeon Keeper
+[20:03] 2. Design the individual experiences that fit into the overall. I mean, everybody works as a team, but uh one
+[20:11] person might design design five or six or seven levels in the course of a year.
+[20:18] All right. So, that's kind of what uh we're talking about. And from this is this is what I call the 10,000 foot view.
+[20:27] Um, when you're starting a game project, um, you want to have a parachute. Yeah, you might not have a parachute.
+[20:33] Well, if you're at EA, you do. EA can afford to have a game or two fail. Uh, one, you need an exciting goal. Two,
+[20:42] consequent consequential choices that you make to accomplish that goal. You need obstacles to overcome.
+[20:50] You need um fun abilities to do things.
+[20:53] The things you do need to be fun. Um, and this is all built into tight action loops of doing something, seeing a
+[21:01] result, doing something else, seeing a result, etc.
+[21:05] Um, you need to be able to see the outcomes of your actions clearly. So, you need to know where you are.
+
+## Chapter 6: Case study of Peter Molyneux
+[21:14] There's Peter with uh some of the games he designed. Um, and um, he's one of the great game designers.
+[21:24] Um, he invented the god game. Populace was the first god game, which is where you're looking down on the world and you
+[21:33] can manipulate things. You're sort of god. Um, and uh he did populace, the
+[21:41] first populace uh dun the first dungeon keeper syndicate black and white and park. Now,
+[21:49] reason I bring him up at this moment is that one of the things about Peter that makes him so phenomenal as a game designer is that his ideas are terrific.
+[22:01] Look at these game propositions. You're a god. You can throw lightning bolts, cast spells, that you can cause mountains to flatten and volcanoes to rise out of the earth.
+[22:13] You can release plagues of locustes. That's pretty cool. That's populace.
+[22:22] Um, this game actually was invented because of a of a programming error. One of the artist programmers was trying to
+[22:29] build a landscape and and it kept shifting on him and he figured out that he could make the landscape shift and then he showed it to Peter and Peter said, "Oh, that's really cool. We can
+[22:37] make a game out of that." And that's how populace got started.
+[22:41] Um, so recognition of of uh weird events that lead to great ideas, that's part of what a great game designer has.
+[22:53] You are a bad guy, a dungeon keeper. You live deep under the earth. Uh, you have
+[23:00] damsels who are obviously in distress because they're in the dungeon underneath the earth. And there are heroes who are going to go down in the
+[23:08] tunnels and try to find and fight you and you kill them off because you are the you you're playing the dungeon keeper. You're playing the bad guy. So
+[23:16] that's a pretty cool premise and kids really like that premise. Dungeon Keeper did really well. Um and uh like I said,
+[23:25] Dungeon Keeper 2 did really well in even without advertising in the US. Um uh so
+[23:32] it's a fun game. Um, you have a creature that you get to
+[23:39] guide and help develop and he either goes in a direction of good or a direction of evil. You choose and the
+[23:46] whole world slowly changes to match what what you're doing. If you if the if you guide the creature into, you know,
+[23:54] stomping out villages and killing people and all that kind of stuff, the whole world darkens and gets all and if you do the other way, then it goes the other
+[24:01] way. One of the cool ideas he had, which they didn't do, this is called Black and White, and it was uh less than his best
+[24:09] game because the difficulties of the AI were enormous, but it was nonetheless a game that did quite well. And he
+[24:16] originally had wanted to sell it in white boxes and black boxes, and the white box would cause cost a dollar more, and the dollar would go to
+[24:24] charity. So, you got to choose when you were buying the game which way you wanted to go. They didn't actually do that because of logistics of box
+[24:32] creation. U but anyway, um you're running a hospital where people
+
+## Chapter 7: The importance of high concept
+[24:39] can dissolve into green slime if they get a disease and don't get treated in time. Uh and uh there are lots of fart
+[24:46] jokes in the bathrooms and uh various messes that can happen there as you might imagine and I'm not going to talk
+[24:53] about. Um, it got uh panned in the US for gross humor. Badly panned actually. It obviously offended the critics here.
+[25:02] It did very well in Europe. That was one of the things I observed in looking through the through humor in games. Um,
+[25:11] now all of these games have been copied in one way or another and have formed genres, but there but he often did the one that was the original.
+[25:22] not original in the sense of out of nowhere. Every game has a history, but uh but nonetheless, um I think this
+[25:30] these uh these are um they're particularly special games.
+[25:39] So what I just told you was getting a good game concept is really important.
+[25:46] And then the next thing is what is uh and mission is therefore foundational.
+[25:51] What are you doing? Are you saving the earth? You saving the universe? You saving the galaxy? You saving the damsel? Uh you uh you're building an
+[26:01] empire? What are you doing? Um so um that is core to making an irresistible
+[26:08] game. If people don't aren't attracted to the concept, then the whole thing will not work. So um
+[26:18] uh and in fact populace the beginning which was a platinum game what didn't really meet uh uh EA's standards for
+[26:28] platinum games meaning it sold only a million copies at the time that was most game companies would have died to sell a
+[26:34] million copies of a game but uh but I ended up getting to do a study of why it didn't do well and part of it turned out
+[26:41] to be the overall concept is that it was kind natives of some kind, who knows what kind, uh, and you were helping them
+[26:49] or you were guiding them to, um, fight off enemies and do the plagues and all that kind of stuff. Uh, but the concept
+[26:56] didn't grab people. Just the the high concept there didn't grab people.
+[27:02] Um, so that's a good place to start. Uh, a hit is usually unique in some way. And
+[27:10] this are these are pictures from Resident Evil which invented the genre of survival horror and it had uh it had a gimmick which was a cinematic camera.
+[27:23] Um I was the way many game companies work is usually you work a a workday like most places you work till 5 or 6 or
+[27:32] 7 at night and then you play games. And so you you don't you can't play games during work time except for the game
+[27:40] you're working on, but you get but you can play games afterwards. So when this came out at uh 6:30 at night, I went
+[27:47] into the uh into the um uh in the conference room and started playing um Resident Evil, which I knew nothing about other than it got good reviews.
+[27:58] And um I played it for way too long. Uh four or five hours probably. Um, and um,
+[28:07] like this is actually a shot from the very first scene. You walk through a door, you see a body on the ground, and it's got blood around it, so you think
+[28:15] it's dead, and then suddenly it starts getting up. So, it's a zombie game before this this particular zombie
+[28:22] craze. It's a zombie game. And, uh, it was scary because you notice that's a closeup. The camera cut to closeup.
+[28:32] Normally in games before that, the the little body's head would kind of move and you kind of see the 16 pixel image of your enemy, but no, it cut the
+[28:41] closeup. This game does all sorts of standard horror cinematic tricks. You
+[28:47] walk down a hallway and some rabid dogs crash through the windows on both sides between you and the camera.
+[28:56] That's a very threatening move in in a cinematic shot from a movie. So, this game had a cinematic camera that as you
+[29:03] move through the game that it could you would trigger cutaways to horror shots.
+[29:09] And so, here I am. It's 10:30, 11:00 at night. Nobody's left in the office. I've
+[29:16] just had uh a four or five hour uh horror show and I notice that my car I
+[29:25] can see out the window and my car is on the other side of the parking lot and there's nothing else in the parking lot and there's like one or two lights and
+[29:32] that's about it and I'm thinking I really don't want to walk across that parking lot to my car. That feels really
+[29:39] scary right now. A very effective game with a good high concept.
+[29:46] They include the parking lot in the game.
+[29:48] They didn't have it in the game, but they sure had it. They sure got me.
+[29:52] Okay, so a game also in addition to a high concept needs to satisfy some
+
+## Chapter 8: Meeting user needs
+[29:59] basic human need. And you know you think about it beating, winning things, achievements, exploring, socializing,
+[30:07] building stuff, thinking, solving pu puzzles and combinations of all these things. These are basic human needs and
+[30:14] games need to need to deal with these kinds of things. Um when I look at any particular game, I this is one of the things I think about. What needs does it
+[30:23] solve? And many of you may be familiar with Maslov's hierarchy of human needs.
+[30:28] Um this is actually late in life. He added three to the one you normally see.
+[30:33] And this is the full one. And the reason the full one is interesting is because the more of these you look at, the more you can think about what my game does for each of these things.
+[30:44] Uh this is work in the 40s. And there's more recent work on on on um hierarchy of needs and values uh than Mazoff for
+[30:53] sure. Um, this isn't a talk on that subject, so I won't go into all of that.
+[30:58] But, um, a game that starts as an entrancing
+[31:04] original idea is going to solve some set of is going to let you deal with some set of these things.
+[31:14] And most games are generous, a word that has entered the UX vocabulary uh, in the last few years. generous in the sense
+[31:21] that they solve more than one. [snorts] You do, you know, somebody asks you for A and you give them A and B and C because you're generous. And generous
+[31:30] design means you expand upon the things that are there. And in fact, most games do that and have been doing that since
+[31:38] way back because if you only had one thing you do, then very likely you're going to be a puzzle game or a, you know, you're going to be a simple game.
+[31:47] Um, and that's fine. Nothing wrong with that, but and and those kinds of games are very popular, but um most of the
+[31:55] video console games are richer than that. More things are going on at one time.
+[32:02] Um so in a real-time strategy game, you'd be exploring the map, you'd be combating, you'd be gathering resources, building stuff, you'd be doing building
+[32:10] uh protecting things, advancing uh solving problems along the way and puzzles. a rich section of this in that game. A rich section of this.
+[32:23] This also allows the player to pick to a certain extent what they want to play at. This is an important thing. You need
+[32:30] uh players at any given moment may be more interested in combat or more interested in building up their forces.
+[32:38] Uh gauge a game like Age of Empires, one of the early successful resource games.
+[32:43] Uh, you could I've seen people who spend almost their entire time building a beautiful laidout village. It's like a construction game, but it's also a
+[32:52] combat game. It's a resource gathering game. It's got lots of things going on there, so you can do more than one.
+[33:00] Uh, because there are lots of kinds of people and people have lots of needs, there are lots of kinds of games. These
+[33:08] are just an example. I have a list here which I will not read of about uh 30 or 40 different game types. Um and the
+[33:17] point here is also when you're building a game, you will not be irresistible to everybody.
+[33:26] You'll be irresistible to the people who like your kind of game. There are kinds of games I do not play. I do not play Doom, first-person shooters, Quake, um,
+[33:36] all those kinds of games, uh, because I get sick and I don't like being sick.
+[33:41] So, I don't play those kinds of games. I play lots of other kinds of games, but, uh, you know, people's choice in games is very specific and you play the kind of games you like.
+[33:54] So, for example, uh, oh, here's another one I don't play. Um, this is uh
+[34:01] Wings. Tiny Wings. Tiny Wings. It's a great game. It's essentially a single button game. When you wanted to work at
+[34:08] Bullfrog as a programmer, you had to build a single button game. Uh, that was part of the interview was build a single
+[34:16] button game. Meaning the only control is down or up on a button.
+[34:22] Now, this is a great game. The X isn't through it because it's not a great game. So is Doom, of course, or that
+[34:29] might be Quake. I don't remember. Uh but um they're great games, but they're not my
+[34:37] game. I don't actually like that kind of time pressure.
+[34:41] Uh Candy Crush, I uh I just hate it when I get chocolates in the in the game board. I don't like it. It forces
+[34:49] timing. I would rather sol I like solving problems, but I don't like to be forced in time in time when I'm doing it. Um, on the other hand, uh, so, um,
+[35:00] Angry Birds, great, that's fine. Mist, of course, the earliest one I can think of that I really like that way. And in the middle is a stealth game. Stealth
+[35:08] games generally don't. Uh, I think that's one of the Metal Gear Solid games. Um, stealth games generally the
+[35:16] timing is to slow down, to wait for the guard to pass, to wait for the right opportunity to make your move. I find
+[35:23] that both tense and satisfying. I don't like being pressed, but I don't mind waiting for exactly the right moment to do do whatever it is that I need to do.
+[35:32] So, I do like stealth games. Everybody is like that. Everybody has their taste, the things that appeal to them and the things that do not.
+
+## Chapter 9: Engineering player skill
+[35:41] Well, here's my example of the violin.
+[35:42] But the point I wanted to make here is um you know I probably will never in my
+[35:52] life run a two-hour marathon. I'm not built for it. I couldn't have done it when I was 20. I'm not going to do it
+[35:59] now. Um I am not going to ever be a terrific
+[36:07] tennis player. I play tennis sometimes, but you know, I have a limit on how much time and energy I'm going to put into
+[36:13] it. So, do you think that in the course of a 50, 100, 150 hour game, I'm going
+[36:19] to learn how to uh be a commander for an intergalactic force of thousands of spaceships that are combating thousands of enemies?
+[36:30] Probably not. So there's a trick in games.
+[36:37] Games do require skill and you have to develop certain skills to do things. But the primary thing that is your skill
+[36:46] is seniority in game. That is we do lots of things to give you more power, more
+[36:54] capability, more scope with time in game. Yes, you have to learn how to do
+[37:01] basic set of skills, but actually you haven't become a masterful sharpshooter.
+[37:08] You become a slightly better sharpshooter and you've put enough time in the game that we give you more power,
+[37:15] a better gun. Uh or maybe it uh or maybe we just completely cheat and and the
+[37:22] size of the area that your uh that your ammo hits changes, that your bullets hit changes. There's lots of ways to cheat
+[37:30] this. Now, some of it is quite explicit, like I just said, and some of it is more implicit. Uh certain kinds of games are
+[37:38] uh more easily done, but like here, this is actually the inventory for populace, the beginning, and those are all spells.
+[37:47] And as you go through the game, you get more and more powerful spells. So, you can play against more and more powerful enemies. That's really cool. But you
+[37:56] didn't get there by being more skillful at it. You got there by playing the game for longer and being about equally skillful.
+[38:06] You don't notice that. And when you get into a game, generally you'll see player into a multi-user game like a massively multiplay user game, you'll see players
+[38:15] at all different levels. And there are skill differences for sure. And there are absolutely real tournaments where
+[38:21] people fight each other and and and you know the more skillful one wins. But if we had to depend on that, we could never be mass market.
+[38:31] Mass market requires that every one of you think you're great. If you stay in my game long enough, you're going to think you're great. And I'm going to
+[38:39] give you rewards all along the way. So you keep thinking you're getting better and better and better. what you're actually getting is older
+[38:48] and possibly worse. But in the course of the game, there will be minor skill enhancements that you need to make. But your skill level may be going this, but
+[38:56] your apparent skill level in the game is going like this. Your rank and that we do that because we want to keep everyone
+[39:04] in the game. And if we didn't do that, only the best people, only the best players would stay in the game. And by the way, that's a tiny audience. those
+[39:13] two-hour marathoners. Well, we haven't gotten our first one yet, but we're going to have them soon. And it's going to be a very small cord of people,
+[39:20] right? Even a three-hour marathon is a small core of people compared to what we want to get as people in our games. So, this is one of the big cheats that we do, and it's built into the games.
+[39:32] Um, and there's we also have cheat systems and things like that uh to help you e even
+[39:40] out things or to accomplish something instead of getting so frustrated you quit. But that also creates interesting social dynamics. I uh I was at a party,
+[39:49] a really boring adult party, and I heard some fun sounds coming from the back and I walked back there and there were a bunch of 12-year-olds playing a game. So
+[39:57] I decided to join them because it was way more fun. And one of them became a friend and we ended up playing Age of Empires together. This is quite a while
+[40:04] ago. He's now a graduate of Harvard Law and and practicing in China. So it was quite a long time ago. But but um but
+[40:13] the thing that was cool was he of course he's a 12-year-old. He knows every cheat there is out there. He's done all the
+[40:21] work. I of course am an adult. I don't have my time for that. And so I'm not doing very well in the game. So every and we were playing together against the
+[40:28] computer because he liked playing with me. And what would happen is every so often he would give me some he would do a cheat and give me something that I
+[40:36] needed to do a little better and he'd tell me he was giving it to me because it comes through the game system. And so it was a way great way for him to have a
+[40:45] relationship with an adult in which he actually was the one who knew the most and could do the best job in the game.
+[40:53] and and you know that that kind of um social dynamics is okay that's an extreme example or rather a very
+[41:01] pecific example but that happens between people in games normally all the time. It's it's a way that people can
+[41:08] layer out in games and become better and better and uh play together and do things like that uh without having to
+[41:16] worry about being really the best at anything because you won't get very far if you have to be the best.
+[41:23] So, so games. So, now we've gotten up to the point where we're actually designing the game. We got the concept, we got the mission, we got all that kind of stuff.
+[41:32] It's in the right category for us. Now, we're talking about engagement.
+[41:38] And this is and games are a flow phenomena.
+[41:42] So, uh flow is a mental state of immersion and activity with enga energized focus, full involvement and enjoyment in the process. And we see examples here.
+[41:53] Uh surfing, uh tennis, gaming,
+[42:00] uh well, I wouldn't do that, but if you want to, I'm I'm sure it's flow.
+[42:06] It's also insane. Um so flow state intense and focused concentration on the present merging of action and awareness
+
+## Chapter 10: Achieving the flow state
+[42:14] loss of reflective self-consciousness being so engrossed that other needs become uh negligible and alteration of the subjective experience of time. Now I
+[42:22] just told you a story about that a few minutes ago, didn't I? Balance of power.
+[42:28] I was gone for 12 hours. Just gone.
+[42:35] No sleep, no food, nothing to drink, just gone. And then another two hours after I woke up, I went back.
+[42:45] So here, what I'm trying to do is, and this is small, but what I was trying to do was reflect on what are the conditions for flow and think about how
+[42:53] they apply h how how we interpret them in gaming in the building game context. Clear set of
+[43:00] goals. That's the mission. You got to have lots of missions. missions are um hierarchical. Your big mission, you know, to defeat the univer the evil in
+[43:09] the universe, but now I gotta free this world and to do that I gotta do this and this and this and do that I got to do this. So missions uh compelling purpose.
+[43:21] Oh, saving the universe. That's a pretty compelling purpose. A lot of games have very uh uh fantasy oriented purposes.
+[43:28] Not all of them, but a lot of them do.
+[43:31] Um, personal agency, consequential actions in the game. What I do must matter. Now, you'd think that, well, of course, but a lot of narrative games in
+[43:39] order to try to save on resource, you'll take this path and it will converge with this path. People figure that out and then they don't like the game anymore and they stop. That's why a lot of
+[43:48] narrative games did not work. We're more sophisticated about narrative games now than we were then. But anyway, um, clear
+[43:54] and immediate feedback. I need to know what the state is, what my progress is, and what the actions I just did
+[44:02] accomplish. I need to be able to tell that close match between perceived challenge and perceived skills. Fairness is really important in games.
+[44:12] If I sense that it's unfair, meaning that I can't learn my way through this obstacle, then uh then and that's so
+[44:20] like the seniority thing has to be pretty subtle. You can't let people know what you're doing. Um, that's really important. And then survivable
+[44:28] frustration. I'm going to talk about frustration curves in a minute, but frustration is what I manage when I'm designing a game. Frustration is my
+[44:36] primary management tool for you, for getting you by whatever and getting you to continue all the way through the game, putting you on a leash. So, the
+[44:44] requirements, you got to know what to do or believe that you can figure it out.
+[44:48] You got to know how to do it or believe that you can acquire the skill. You got to know how well you're doing. Um, am I
+[44:56] and part of that is so I can figure out what I need to get better at and get better at it. Um, I need to uh know
+[45:04] where to go. Um, exploration is fun, but not if I am lost. Those are different
+[45:11] experiences. They look the same from the outside. You're wandering around. But in one case, I'm I'm going to quit playing
+[45:18] and in the other case I'm not. And games have all sorts of tools in them for helping people who feel lost without giving away things that uh without
+[45:28] getting rid of exploration. High perceived challenge. You need a challenge ramp that create that always keeps your challenge level high but high
+[45:37] perceived skills which are either at or just below the task you're being asked to do so that you perceive of yourself
+[45:45] as being well I lost this time but I can I'll get it next time. And of course, freedom from distraction, which in
+[45:52] games, it's true in the world at large as well, of course, but inside the game, there has to not be things that distract me from what I'm trying to accomplish, unless that's part of the game.
+[46:03] So, there's the rule from the master. Simple, hot, and deep.
+[46:08] Um, so we're going to design a game. We want to design a game that's simple.
+[46:12] It's hot, and it's deep. Not all games need to be simple, hot, and deep. There are all sorts of wild exceptions, but as
+[46:18] a rule, uh, breakout games are simple, hot, and deep. We got our compelling concept.
+[46:27] Um, and so we're we want to figure out the game around that compelling concept, whatever it is.
+[46:38] Um, now here's a uh,
+[46:53] so a rule of thumb is that games need to be about a buck an hour.
+[46:59] Old video games had to be at least 50 hours. We actually shot for 150 hours, but 50 hours because they cost 50 bucks.
+[47:07] And if and if a game was played in less than that, um like the first Metal Gear Solid, most of the people in my studio finished it in about eight hours. It
+
+## Chapter 11: The Bullfrog development process
+[47:15] took me about 15. They were better game players than I and half my age, so of course they were better game players than I. But they played in about eight hours. They all thought it was a terrific game and too short.
+[47:27] I thought it was a terrific game period and and quite a model breaker in terms of games because it was a full narrative game and uh and the narrative was
+[47:35] wonderful. But um so there's a there's a there's a a kind of a quantity of gaming that we're shooting for as the minimum.
+[47:44] And of course we can talk about the fact that that's that is really the minimum because we can do a lot better than that
+[47:51] um um uh when we have multiple person games. Um so um
+[48:07] I don't know why I'm talking about that right here. Ah yes I do. All right. So, how do you get the simple hot and deep?
+[48:15] Bullfrog had a very interesting design philosophy that almost no game company has done and I think it is not so uncommon in breakout game companies.
+[48:25] They had their concept, they built the game.
+[48:29] Now another kind of modern idea about um about um
+[48:38] the way we develop software is that the problem and the solution co-evolve.
+[48:46] Right? This is the furthest you can get from the old waterfall model. We went from waterfall to spiral to iterative to
+[48:53] well now it's co-evolved. I won't actually know what product I'm building until I built it. and then rebuilt it as I'm learning what it does and how people
+[49:02] are using it and I rebuild it. So what what uh what Bullfrog did 25 years ago
+[49:09] was they built the game and then they started making it fun and they actually so they had all the game mechanics in
+[49:16] place. They had the overarching goals but then they would play it and they would figure out how to make it a great
+[49:23] game. So they made it a great game by playing the game and changing it, but you can't do that until you have the
+[49:31] game. So they didn't worry so much about whether the game was fun as they were building it. They spent a year and a half of 100 to 200 people building
+[49:39] something that they did not know what it was going to be at any detailed level and then they turned it into a fun game. One of the
+[49:48] reasons Bullfrog is no longer here is that EA could not do that. That was just crazy. You have to know in advance. But
+[49:57] in fact, Bullfrog games were great, but they weren't great when they first got built. They were great after they had been tuned into being great by playing
+[50:06] them and changing them and playing them and changing them.
+[50:10] Which actually results in another interesting fact. Bullfrog games were multiplayer. All of them. Every single
+[50:17] one of them was a multiplayer game. They weren't released as multiplayer games because there wasn't any way for people to do multiplayer early on. This was
+[50:26] before wide, you know, uh the on a 9600 B modem, you're not going to play one of these games uh uh multiplayer. You
+[50:35] there's just no wide area network that would manage it. But within the company, they were all multiplayer. And the way they figured out how the AI should be
+[50:44] written is by having a human fight another human and then build the AI to do what came out of that. It was very
+[50:51] clever and and um and that's part of the reason that their games were so terrific and seemed so advanced was that they
+[50:59] built the things that they figured out that you needed to do by playing it with each other.
+[51:04] And I think Populace the Beginning was the first game they actually released as a multiplayer game. and and it was it
+[51:12] had to be multiplayer because that's one of the check boxes when it came out. So, it was checked and at the release party
+[51:19] that we do each time that we were done with a game and we're going out the door, two of the best game players in
+[51:26] the company, the lead programmer and one of the uh lead designers there played and we put it up on screens like this
+[51:34] all over the company so everybody could watch. And it was bloody amazing. It was
+[51:42] incredible. We had no idea how good a game it was until we watched those two playing it. It was an amazing game. And
+[51:49] sadly, the marketing ramp on a game is a year to a year and a half long. So, um, while we're figuring out what the game
+[51:57] is, they're already marketing the game that they think it is going to be, which is fun. But what that meant was, you
+[52:04] know, if they'd known that a year ago, a year before, then they could have marketed that as being an amazing multiplayer game. But nobody knew that.
+[52:12] So it was just like a checkbox. Yes, it's multiplayer. And in fact, it wasn't just multiplayer. I mean, throwing
+[52:18] volcanoes at people and releasing floods of locusts and and and vapors from the
+[52:25] ground and just and building a mountain right in the middle of your village and or a valley or things like that. It's just it was astonishing. It was astonishing.
+[52:34] Your marketing guys watched your experts do.
+[52:38] They did, but it's too late then because the game is now on the shelf. They should have done the sort of thing.
+[52:44] They needed to Yeah, they needed to watch our experts doing that a year before, but we didn't have the game to do it with it. There's a it simulated.
+[52:52] It's Yes, it Well, we didn't we didn't have any expectation that it was going to be that good. Um, we did have an
+[53:00] expectation it was going to be that good, a single player game, but we had no idea how amazing it was.
+[53:06] You know, it's called a god game. So now you have two gods fighting each other because you can both do all this. Greeks did that all the time. Yes, the Greeks did it all the time.
+[53:14] That would have been the hint. The Greeks know how to do this. How come how come we didn't think of it? Anyway, it turned out to be quite an amazing thing.
+[53:23] All right, so let's talk about simple.
+[53:27] So there is inherently simple such as in simple game mechanics. This is a really simple game mechanic. Down, up, down, up.
+[53:38] It's too tense for me. This is the game I told you was too tense for me. I don't I like the game, but it's too tense for
+
+## Chapter 12: Simple, hot, and deep design
+[53:44] me. I I I freak out at this. It's like I play it every so often, but it just it makes me tense um when I play it. So um
+[53:54] but that's not the essence of Simple doesn't necessarily mean that it has to be that simple in that sense. Simple
+[54:02] means that I know what I'm supposed to do. I can learn how to do it. Uh I uh I uh know what I need to do now. Um things
+[54:10] like that. Um so, and by the way, this is a place that
+[54:17] collides with a lot of our vaulted UX uh supposed knowledge.
+[54:23] uh consistency is not necessarily a good idea. Fitness for purpose is a good idea. What I discovered in years in the
+[54:32] game industry also testing older people, not just the younglings, is that if I build something that is inconsistent but
+[54:39] intuitively correct for the purpose that it serves, it is way better than using a consistent control that is awkward in
+[54:46] that use. This is not a surprise when I say it that way, is it? But what but the truth is that uh people learn intuitive
+[54:55] interfaces meaning something that fits the purpose that they're doing very quickly. There is very little resistance to that. You don't need consistency for
+[55:03] that. It's the reason that when consistency helps is when you have an awkward control and you need to learn a similar awkward uh activity. Using the
+[55:12] same awkward control may help you but because you already know how to use it.
+[55:17] But if I build an intuitive control, you'd learn it faster and you'd be better at using it.
+[55:23] Um, another thing that is important for simple is a great learning ramp. So,
+[55:31] games used to have tutorials. They still do sometimes, but uh when I started working at uh EA, most games had a
+[55:40] tutorial. And the tutorial could be kind of mildly fun, but mostly people didn't play them. That was how you were supposed to learn the game and the game
+[55:48] started with the assumption that you had played the tutorial.
+[55:53] Since nobody played the tutorials and that meant the game started hard, I thought, let's not do it that way. Let's incorporate the tutorial in the game.
+[56:00] So, what I did was the first five levels of populace the beginning and the first seven levels of Dungeon Keeper 2 had a
+[56:07] lesson plan that we thought about, wrote up, etc. And each one of those levels, you learn the lesson of the level. And
+[56:15] we made it really fast. Boom. Easy. You learned the lesson, you moved on, and you didn't die for five levels in either
+[56:23] or seven levels in Dungeon Keeper or five levels. And you didn't die. My idea here was and and I tested this and it
+[56:30] proved to be true. Um, even a a really skilled game player that's going to zoom through all of those really fast, as
+[56:38] long as they're moving forward, they won't stop.
+[56:42] And the ones that aren't good game players will learn their way through it.
+[56:45] They'll move a little slower. They'll learn their way through it and they'll get to the place they need to be to actually play uh consequential levels.
+[56:52] So forward momentum became a concept that I started uh broadcasting inside the industry. It's like there's an idea
+[56:59] that the idea is that early in a game, don't slow people down. If you don't slow them down, it's a leveler. You can
+[57:08] take somebody from the ground up or you can take a really great game player to there and as long as they're moving,
+[57:15] they'll stay and and then the game better be fun once you get there. But but the point is to get them there to where they're actually playing the
+[57:23] actual game. So that was one of the one of the things I worked out there. um that really worked and and so we so uh
+[57:32] every game that was designed while I was there had an instruction plan for the first levels which was how you learned the game and that had to be very
+[57:39] carefully thought out with progression of course you learn one thing and another thing and another thing uh and no death early on no nothing to slow you
+[57:47] down early on now the next thing is the player has to know what their goal is and that's at
+[57:55] the grand level of course they bought the came to defeat the universe or whatever, but it's also at a low level.
+[58:02] So, um um so the top one, that's uh that's Dungeon Keeper. That's uh that's our good old Dungeon Keeper telling you that uh you have to do a specific task.
+[58:13] Um um President Ronnie has been kidnapped by the ninjas. Are you bad enough dude to rescue Ronnie? That's a mission, right?
+[58:22] You have your mission. Games have to tell you your mission. So, you got to know your mission. And that's part of simple. I need to know what I'm doing. I
+[58:30] need to know how I'm doing it, which was the ramp. And I need to know what I'm doing, which is the mission.
+[58:37] And that mission needs to be intrinsically interesting. You won't play a mission that's not interesting to you. So, you got to play something fun.
+
+## Chapter 13: Managing player frustration
+[58:50] All right. Hot.
+[58:54] Fun comes from these compelling action consequence sequences.
+[59:01] Game mechanics are generally the thing that makes it fun. Firing a gun, having things blow up, racing a car, jumping
+[59:08] off cliffs, diving, flying, racing, swimming, whatever the thing is, that's generally the fun. But sometimes it's not the game mechanic. Sometimes it's the game play.
+[59:19] Resident Evil is an example of this.
+[59:20] Resident Evil has an awkward game mechanic. It was a great bestseller, but it has an awkward game mechanic because when the camera shifts, the direction
+[59:29] you need to move shifts to sh hit your target. And if if you're and in many games, you move while you're shooting.
+[59:36] And if you move while you're shooting and the camera changes, suddenly you're moving towards the target, you had to change. That's an awkward game mechanic.
+[59:46] But it didn't matter because it was great gameplay. And when that camera changed, it usually scared the dickens out of you because it did a cutaway shot
+[59:53] to something scary. The shots were great. They were close-ups and back shots and the music was was exactly as
+[1:00:00] it needed to be. And so it worked. Even though the game mechanics weren't hot, the game play was. So it's still got to be hot. It's got to be hot somewhere.
+[1:00:10] You got to do something hot.
+[1:00:16] Um, so and this forward momentum concept remains. I need to be moving through the game rapidly.
+[1:00:28] So there's all sorts of games. All of them have these loops. The loops are slightly different in different games.
+[1:00:34] You know, whether you get powerups or a new car or uh a new life or you get to buy stuff that gives you more things.
+[1:00:42] all these loops all the time. You got to have them. Um, these things give a person a sense of forward motion and it
+[1:00:50] makes them feel like they're better at what they're doing. They get the hotter car. They can race faster in the hotter car. Actually, they race about the same
+[1:00:59] because that's their skill level, but they think they race faster because we gave them a hotter car.
+[1:01:04] Um, you got to design death. If you have it
+[1:01:13] in your game, you got to design it. When you lose, what happens? You get killed by the enemy. What happens?
+[1:01:20] This has an opportunity to really break forward momentum. Or maybe you can get some gameplay in or maybe give them a hint about what they need to do to do better next time.
+[1:01:30] So, that's hot. And then finally, deep.
+[1:01:32] um your environments get more complex, goals are more um difficult or or or
+[1:01:40] complex as you go along, obstacles become more challenging and so on. These are the things you would expect.
+[1:01:48] Um I'm just putting this up here because this is a pseudoku game that I play
+[1:01:56] and each you can choose the level in the game that you want to play at. And each level requires you to know specific
+[1:02:05] mathematical things that you use to actually solve the game. And as you see, uh there's actually 17 levels in the
+[1:02:13] game, but here's like seven here. Um there are specific solving techniques
+[1:02:20] that define what level this g particular game goes into. And so as you learn these techniques, you can move through
+[1:02:28] these levels. Now, this is this is cool in a way, but it's also not exactly how I do it in a game because I want
+[1:02:36] somebody to be able to play into a new level and learn it u in an in the order that is easiest for them to learn.
+[1:02:45] If I'm a combat player or a fast twitch player, I can learn things one way. If I'm a puzzle solver, I learn them
+[1:02:53] another way. One of the cool things you can do in games is is create an obstacle to be overcome and have actually two ways to overcome it.
+[1:03:03] I could solve one or the other. Here in one of these games, you got to know that technique to solve this game. But in a
+[1:03:12] console video game, uh I can actually make certain that you can get to the end without having to know any particular technique.
+[1:03:21] Well, you don't have to know this technique. You can do it with a different technique. And then what do you get out of that? This
+[1:03:29] part of what makes games so compelling is is the it it's theoro in Italian. The ecstasy of winning.
+[1:03:41] Now, in order to get to the ecstasy of winning, that's another piece of how how games get designed. This is the way I design a game.
+
+## Chapter 14: Balancing and tuning
+[1:03:51] And it's quite explicit. I put these games if the first couple hours of play, I watch them play it. The first 10 hours of play, I watch them periodically play
+[1:04:00] it. The first hundred hours of playing, I get I have my QA team. There's 200 people who make no money out in the
+[1:04:08] backyard playing all or back uh studio playing all these games all day long. And there's two things I need to know.
+[1:04:17] What level are you playing at? How long did it take you to play it? I want it turned in every night. And then if I see
+[1:04:23] a spike like this, unexpected, that's not on my plan,
+[1:04:31] then I I put out to the to the QA studio, the next person who's playing this level, call me before you start.
+[1:04:40] And I watch it because I got to get this.
+[1:04:46] It's got to work like this. Now, this isn't just an esoteric video game. You can see this in um in Candy Crush Crush.
+[1:04:55] You can see it there. When you win a really hard one, the next one is really easy, and the next one's a little harder, and then it's easier again, and
+[1:05:02] then it's harder again, and then it has boss levels just like a console video game does.
+[1:05:10] Those big peaks, those are the boss levels.
+[1:05:14] And when you finally win one of those, you get that.
+[1:05:21] Now, how do I get you to the point where you're willing to put in that much effort? Notice the time scale is also expanding. It takes longer and longer to win because it's hard.
+[1:05:34] So, the way I do that is think of frustration as kind of a bank account.
+[1:05:42] Every time you win, you put some money in and you'll use that to to win bigger.
+[1:05:49] And then you win bigger and you put some more money in, you put that money in and then you'll be have more money to win bigger. So,
+[1:05:57] one of the things I tell people who would like our level designers is make friends with the frustration
+[1:06:04] because your job is to frustrate people just to the point that they're almost
+[1:06:12] ready to leave and then give them a win and give them a big reward for the win and then do it again and again and
+[1:06:20] again. But each time it goes higher and that's how you get to that. And once
+[1:06:30] you get that, you got them. They're going to keep playing. This is a very This is one of the most powerful
+[1:06:38] chemical releases, pleasurable chemical releases you can get in your brain. It's a dopamine surge.
+[1:06:45] And it's very it's very engaging.
+[1:06:47] [snorts]
+[1:06:48] You don't want to stop.
+[1:06:52] But you're tired now. That's why it has to go down. And I have to And it has to be fast down. Like good. You're going to
+[1:07:00] knock one off and knock another one off and knock another one off. Knock another one off. You might stop playing for a bit and you come back in, knock another couple off, and then boom, we'll start
+[1:07:08] climbing the mountain again, heading for the hard one. And that's and in, you know, in a in a console game that
+[1:07:15] usually has some story to it. meaning you know the next bad guy whoever he is that you got to defeat and you're kind of working your way towards them.
+[1:07:27] But this is true in this is this kind of a curve is true in everything you play.
+[1:07:33] It's true in uh Angry Birds, Candy Crush. It's it's true in uh in any game
+[1:07:40] that has had its levels carefully designed to engage you because we want to move you to the point where you'll work really hard to win and then feel really victorious when you do that.
+[1:07:54] Yeah. Um, are you literally are you sort of giving a sense of how the levels change or do
+[1:08:01] you mean literally having that number of I actually rises?
+[1:08:05] I actually this these aren't the actual charts because I couldn't find any of them but uh the QA department turned in their timing numbers every day and they
+[1:08:13] got plugged into an Excel spreadsheet and I charted them. So yeah, it looked kind of like this except it was a bar chart if I remember correctly. Yeah. Any
+[1:08:21] reason why um level two and level three don't have to dip as far as six?
+[1:08:26] This remember the the level the learning thing I was telling you about? That's kind of what I was illustrating there. I wanted to really just I you you learn a
+[1:08:34] little bit and you get it goes basically there's only like two two episodes per level here. You know, it's like you play
+[1:08:42] the first one, you win, you play this the you play 2 A and you win, but it's pretty easy. And then 2B is a little
+[1:08:50] harder. Then 3A is a little easier. Then 3B is a little harder. But you haven't even died yet. You're just going boom boom boom boom boom boom. And it doesn't
+[1:08:58] have to be exactly that way. The way you the way you do the first um the learning levels doesn't matter much as long as you keep them moving forward and you don't slow them down.
+[1:09:08] But so that's not You're right. I did show dips because you can do that but you don't have to. They could it could go straight up if you wanted slowly straight up if you wanted.
+[1:09:21] But once you get past that, like level four is the first real level in this diagram. But yes, I didn't I don't I
+[1:09:28] think I did bar charts. My memory is I have old bar charts somewhere lying around of those games. And um and when
+[1:09:36] when anything went outside of a band, you know, it wasn't I didn't really do
+[1:09:43] do stats on this. I just looked at them and when it didn't when it went out of the band of what I kind of expected.
+[1:09:50] Now, I didn't define necessarily fully define all those dips and things. Some of that just came out of the because I didn't do the levels. The level
+[1:09:58] designers did them. But I would go to the level designer and say that level's too hard and too early too hard. So you
+[1:10:05] got to pull it back, make it easier, and you you get to make yours harder. So uh
+[1:10:11] so the actual contour is kind of um uh um comes out of the making of it and
+[1:10:20] isn't fully predicted in advance, but the boss levels are fully predicted. And the fact that we got to get you up to the skill level to beat the boss and
+[1:10:27] have you energized enough to want to beat this boss with your bank of of uh frustration in uh uh anti- frustrust in the bank.
+[1:10:39] That's the important part. So this is the idea of that investment.
+[1:10:49] Um you're making an investment as you go through it.
+[1:10:54] Um, and you see this in uh massively multiplayer online games where people sell characters and accounts there.
+[1:11:03] There places where you can go to buy somebody who's put, you know, 200 hours into a character and has all this good stuff and then you just go buy your way
+[1:11:11] in. You won't have the skills, but you can buy the the power. You don't want to short sell.
+[1:11:19] Yes, they should do that, too. So this is this is the um this is the point that Bullfrog made.
+
+## Chapter 15: Rewards and narrative
+[1:11:30] Games require a lot of balance, tuning and balance. These are slightly different. First you got to discover the game. You build it, then you discover
+[1:11:38] it. This is the Bullfrog way, not the way any other game company works that I know of. First you got to discover the game. So you build it and then you
+[1:11:45] discover it. Then you got to tune it so that you can keep the momentum correct all the way through it. And that
+[1:11:53] includes all the frustration levels and all that kind of stuff.
+[1:11:57] Um, you got to make certain that the losses feel like they are recoverable, that I can learn my way through this,
+[1:12:04] that it is achievable. Just like going to Stanford. What he's saying I don't understand yet, but I can learn it. If I start feeling like I can't learn it,
+[1:12:13] then I will quit. Stanford or game. Um and then finally there's balance. Now
+[1:12:21] most game many games have all these things in them and each thing has some numbers. It's a big spreadsheet like how
+[1:12:28] much power does this have? What does it defeat? What can it do? Blah blah blah. How long how durable is it and all that.
+[1:12:34] My rule of thumb was we we have this spreadsheet. We start somewhere and we keep track of it. So we have it in essentially a version control system and
+[1:12:44] if by the time the game is released every single one of those numbers hasn't been changed then we have to then we have to figure out where it hasn't been
+[1:12:52] changed and go back and change it or figure out why it hasn't been changed because in truth they all need to be changed. That's the tuning of a game.
+[1:13:01] And you tune a game in order to keep people in flow.
+[1:13:08] If it gets too challenging, then they blow up. If they if it gets too challenging, they blow up. So,
+[1:13:16] there's this whole emotional chart of what kind of emotions you have depending on where you are relative to difficulty and skill.
+[1:13:27] You certainly don't want the bottom left corner, apathy, but uh the top left corner is I'm leaving. This is this it's
+[1:13:36] like me and uh and uh Tiny Wings. I just can't do Tiny Wings. It makes me too anxious.
+[1:13:45] So now, if you were designing a game and you had that as your premise, you got to keep them in the flow. You would probably create bumpers of some sort.
+[1:13:53] You'd say, "Oh, dynamic difficulty adjustment. I need to have dynamic difficulty adjustment." Right? There's a nod. There's a shake
+[1:14:01] ahead back there. Dynamic difficulty adjustment. We tried it 30 years ago, 25 years ago, and it's really hard to do as
+[1:14:10] as such, meaning actually trying to make things easier or harder. There's all sorts of unintended consequences. Didn't really work. But there are natural forms
+[1:14:18] of this. For example, in a racing game, putting the gun only in the front of the car.
+[1:14:24] If you get ahead of me, I can shoot at you. I knock you off the track, and now you're behind me, but you have a gun in front of your car. So that's dynamic
+[1:14:34] difficulty adjustment built into the game.
+[1:14:38] And one of the things about this is if I know how I'm doing, if I have good feedback, I know when to back out of a
+[1:14:45] room because I'm not going to win because there's too many of them or whatever, that allows me to adjust my movement
+[1:14:54] down the flow channel, which is fun. I like that.
+[1:14:59] Um, so there are uh lots of ways to balance games. Oh, another one just is uh I'm
+[1:15:07] try I got to fight you and you're too big and powerful. I can't do it, but I can solve all these things over here and get bigger and bigger weapons. Now I got bigger and bigger weapons.
+[1:15:18] Oh, now I can fight you. So that's dynamic difficulty judgment adjustment.
+[1:15:23] And maybe I got those weapons by solving puzzles, which I'm good at. I really don't like fighting that much, but now I got a gun so big it doesn't really
+[1:15:30] matter. Boom, you're dead now. But I got it by doing these other things. Or I'm terrible at puzzles and I got to break
+[1:15:38] into the safe and I don't know how to do it. So I go and shoot up a bunch of people and one of them tells me a clue before he dies and now I know how to get into the safe.
+[1:15:47] Dynamic difficulty adjustment but built into the game itself.
+[1:15:52] That works. We did a lot of that in across our games. Um,
+[1:15:58] and that actually does work, but but the trying to actually modify the difficulty
+[1:16:04] of the game, every time we tried that, it screwed something up and just didn't really work. So, uh, I I don't know
+[1:16:14] where people are in the state of the art of DDA now, but uh um, we couldn't make it work. And there were some principles why, which would be a whole another talk which I won't give right now.
+[1:16:25] Finally, I got to get all sorts of rewards, of course, constantly.
+[1:16:30] Power-ups, new cars, new guns, money, houses, uh, friends, um, whatever the game is about, I got to get more of it.
+[1:16:41] And you can have lots of these at the same time. They're called collectibles.
+[1:16:45] So, in Harry Potter, you can get wizard cards, you can get Berniebots beans, and those are parallel games, but they actually interact with each other and
+[1:16:53] with the game itself. If you get enough of this, then you can do that in the game. So, they are essentially power-ups, but they're but they through the game, they're played Oh, Mario, of
+[1:17:02] course, stars and they and you and to win when you finish the game, you win a certain way, and that way depends on how
+[1:17:10] you played it. So, so the so narrative in games is much better than
+[1:17:19] it used to be, but mostly they are histories. You make the narrative after you play it. How did I win this game?
+[1:17:26] And of course, I've got lots of stories about how I won various games. And those are my history. They become my story.
+
+## Chapter 16: The power of multiplayer
+[1:17:33] So, the point here is history becomes story because we're story creatures. We build stories.
+[1:17:39] Uh, this is slightly out of order, but part of what you need to do is you need to know what's going on to get to a
+[1:17:46] game. This is a heads up display which gives me all sorts of information that I need to know in this instant. So it's
+[1:17:53] part of the the cycles is what I'm what is the consequence of what I'm doing and what is my current state.
+[1:18:00] And finally, the last thing that has really turned gaming kind of,
+[1:18:08] if you want to talk about addictive, what you want to talk about is uh multiplayer games because
+[1:18:16] like World of Warcraft, what you can do is you can build teams
+[1:18:24] where everybody on the team is different. You're the healer. You're the You're the wizard who uhh can fight certain kinds of things. You're the one
+[1:18:32] who can fight. You're the strong man with a big can break open doors. You can do this. You can do that. And if you don't get together, you can't win.
+[1:18:43] Now, each of you can play independently.
+[1:18:45] Yay. And build up your strength and by yourself. But much of your game play is
+[1:18:51] going to be with your team. And my friend who lost his ear to World of Warcraft, the last three or four months
+[1:19:00] he was done, but he couldn't be because he would put he would let down his team that he'd been playing with for nine months. And the game has good tools in
+[1:19:09] game for making appointments for when you're going to play and what challenge you want to play and things like that. And so it kept him in a lot longer.
+[1:19:18] The other thing is that I told you earlier about 50 hours, 100 hours, 150 hours of gameplay. Those all require assets. But if you have a multiplayer
+[1:19:27] game, I don't have to keep building things. I can just let you fight other people who will be creative and interesting. And so that wildly extends
+[1:19:36] the amount of creative interesting obstacles you have. If I set up the world correctly, so that you have internal conflict.
+[1:19:49] So games are intrinsically an alternative reality learning experience designed to induce a flow state. You're going to
+[1:19:57] learn for sure at the very least you're going to learn the physics of the world.
+[1:20:02] You're going to learn the game mechanics. You're going to learn the game play. You're probably going to learn tactical and strategic skills that are needed as well as hand eye
+[1:20:10] coordination. Um, you're going to learn um uh you're going to learn uh oops, don't
+[1:20:18] want to lose that. You're going to learn specific tools that are part of the game world.
+[1:20:28] Um, and all of that, uh, you're going to learn over a long period of time and become a master of in
+[1:20:36] order to complete this game. You you're going to master it. Um
+[1:20:44] in order to get well conditions for flow, clear set of goals, compelling purpose, personal agency, clear and
+[1:20:52] immediate feedback, and um a close match between your perceived challenges and perceived skills,
+[1:21:01] which then means that you have to know what to do, know how to do it, know how well you're doing it. That's what the uh endgame display tells you.
+[1:21:11] heads-up display, know where to go if there's navigation involved, um have high perceived challenges, high
+[1:21:19] perceived skills, and freedom from distractions. So, that's how it maps the flow state, but what we've gone through
+[1:21:27] here is a lot of the game design specific things that um you need to do in order to make all of that work and play out.
+[1:21:38] So, that was the rush through um 10 years of what I learned in the game industry. Obviously, I could take any
+[1:21:46] one of those things apart um and talk about it more, but um I wanted to give you that overview uh because I figured
+[1:21:53] not most of you would be bored if I talked about DDA all the time or some other specific topic. Yeah, it's question time. I've known you a long
+
+## Chapter 17: Psychology and application
+[1:22:01] time and if memory serves in an earlier life you studied psychiatry. Psychology and psychiatry. Yeah.
+[1:22:09] So to what extent did that background give you the right setup to know what to even be looking for as opposed to an
+[1:22:17] engineer that I'm sure would go at this entirely the wrong direction and not know what he was trying to accomplish.
+[1:22:23] Yeah, I I I think that's a a reasonable point. Um so it gives me tools at multiple levels. First psychologist I I
+[1:22:33] uh I was doing user studies as a psychologist.
+[1:22:37] We now now I call them play testing or user testing and I don't do do them with enough numbers to create the statistics
+[1:22:45] necessary to publish but the work is the same. The frame is the same. So like the way I study a game that I'm developing is pretty much the way I studied
+[1:22:53] subjects when I was doing experimental cognitive psychology. Another piece of it is that a lot of things that are principles of how people see and how
+[1:23:02] they behave are things that come from cognitive psychology. I know this like like uh I'm looking here and I have a a
+[1:23:11] central peripheral field, a mid- peripheral field and a far peripheral field and I have different receptors across all of those and what kind of
+[1:23:18] stimulus will get my attention varies based on where that is. There's some there was a really great study on this at Kai this year about time. We've all
+[1:23:27] everybody who works on things like popups and stuff like that have been having to solve these problems forever and now there's finally some studies
+[1:23:35] that you know eight factors three intensities and different the three different fields finally good data
+[1:23:42] didn't surprise me but nonetheless some of it did luminance works better than color yeah uh luminance works better than color for example that was a
+[1:23:50] surprise but psychology helps with the details like that it does and And I'm
+[1:23:56] I'm and I use it a lot. Anything else that somebody's dying to know? How do how do you know this color?
+[1:24:05] That was in that study. They studied it. They use it in you know those things.
+[1:24:10] Have you had your eyes tested where they're testing your peripheral vision by blinking things in and out? So they do just noticeable differences and at
+[1:24:19] different intensities. They're looking for just noticeable differences at different intensities in each of the fields. And they do color and luminance
+[1:24:27] as separ they separate them and see which h how they impact each other. And it turns out that color as you would guess from your knowledge about where
+[1:24:35] color receptors are in the eye goes kind of like this. Luminance goes a little further out.
+[1:24:41] Isn't that interesting? So if I want to go a little further out, luminance changes would be interesting.
+[1:24:46] So this is from a reaction time noticing time. Do I notice the difference? That's what they're doing when you're doing a proof of do do I see this difference?
+[1:24:55] Yeah. Yeah.
+[1:24:58] Um games are something where the game player knows in advance that I'm about to plow into something that's meant for
+[1:25:05] entertainment and distraction and absorption and addiction and all that.
+[1:25:10] Uh Dilbert had a script a couple of weeks ago suggesting that people designing actual office application
+[1:25:17] software are using these techniques in order to make people get addicted and become deliberately unproductive so as to [laughter] keep them hooked on working on something.
+[1:25:28] Are there moral issues with these ideas being applied to non-game applications as a way of of abusing potential
+[1:25:37] customers? I I don't I I the the example you used I don't believe
+[1:25:44] but meaning I have never used an office application I thought was even vaguely addictive but the but marketing frustrating
+[1:25:52] frustrating for sure but the reward parts is missing good games they're not good games yes uh but you
+[1:25:59] know if you look at uh our ability to to manipulate through marketing audienc's beliefs in things which we've seen lots
+[1:26:07] in the last few years. It's getting better and better and I think there are all sorts of moral, political and social implications of that for sure. Different
+[1:26:16] talk, but definitely I agree with the implied concern there. Is that it?
+[1:26:24] Cool. Thank you all.
+
+## Chapter 18: Conclusion

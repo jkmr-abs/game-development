@@ -1,0 +1,222 @@
+Title: How Can You Make Backtracking Fun?
+Playlist index: 13
+URL: https://www.youtube.com/watch?v=wM4WF4MnZCc
+Segments: 190
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: The problem with backtracking
+[0:11] The best locations in games are full of landmarks, scenic views, houses and shops, twisty passages,
+[0:18] and secret chambers, with layers of unique people, items, quest lines, and dialogue that connect it to the rest of the game.
+[0:25] It’d save a lot of dev time if we could reuse it. Just make a player backtrack through town again. And again. No one will mind…
+[0:34] right? Careful! You might be about to make a terrible mistake. Shoving in mindless backtracking can bore your players until they have died.
+[0:43] From boredom. The threat is real. Great locations can decay.
+[0:48] Just because an area was great to visit the first time through doesn’t mean it’s as good on the second, fifth, or twentieth run.
+[0:55] You CAN make backtracking work, it’ll just take some planning. Let’s retrace our steps and figure out how to make backtracking fun.
+
+## Chapter 2: Factor sponsorship
+[1:03] OK, I’ve figured out the perfect ad segue for this video. I’m gonna backtrack to last month’s sponsor! Are you too busy for Hello Fresh?
+[1:11] That’s fine. I’ve got something even faster. Today’s hot new sponsor is Factor.
+[1:16] Factor’s the same company as Hello Fresh, but with Factor, they’ve done most of the cooking for you!
+[1:22] Factor delivers fresh, never-frozen, dietitian-approved meals directly to your home. Actual, for real good ones.
+[1:29] All you have to do is take 2 minutes to heat them up. You can do that. Bam, easy.
+[1:33] If you’re an office type, you’re gonna get some jealous stares from the weird, boring sandwich guy at work when you pull out your steak and asparagus lunch.
+[1:41] They’ve got over 34 meals to choose from this autumn, with premium ingredients.
+[1:45] Broccolini, leeks, truffle butter, asparagus - we’re talking premium sides to go with premium proteins. Shrimp and salmon.
+[1:54] Roast chicken and steak.
+[1:55] It’s been so nice to go from being neck-deep in video edits to just heating up something right from the fridge and having an actual good lunch ready in literally two minutes.
+[2:04] Don’t be the weird, boring sandwich guy. Try out Factor!
+[2:07] Head to FACTOR75 dot com or click the link below and use the code DESIGNDOC50 to get 50% off your first Factor box.
+[2:15] That’s FACTOR75 dot com and use code DESIGNDOC50. Thanks, Factor!
+
+## Chapter 3: Bad fetch quests
+[2:22] So why is the idea of backtracking so negative, anyway? I think a lot of it is an issue of perception.
+[2:28] For most people, when you say ‘backtracking,’ they might think of things like being sent on a fetch quest to get something in a town from three chapters ago.
+[2:36] You’re passing through screen after screen, talking to no one, seeing places you’ve already seen, hitting X to grab a thing, and then walking all the way back.
+[2:46] Backtracking on its surface sounds like a problem of geography, but really it’s more a problem of quest design.
+[2:52] Being sent on a long fetch quest without anything new along the way is the problem, not the fact that you’ve already been in that town.
+[2:59] The backtracking that is blatant enough to be stuck with that label most likely has a problem with the underlying things the game is asking you to do.
+[3:06] How about we start with the most common type: really bad fetch quests. Dull fetch quests can add a touch of backtracking into even the best story-driven games.
+[3:15] Paper Mario: The Thousand-Year Door is an amazing game, but its biggest problem is how it handles backtracking.
+[3:22] Over half of its chapters involve players running sprints between key locations without adding things in between the endpoints.
+[3:28] Some NPC will tell you to go somewhere to do a thing, so you go somewhere, do a thing, then retrace your steps to where you came from.
+[3:36] Talk to the same NPC to progress the story, and then retrace your steps again for the next bit.
+[3:42] Most of the level design in Thousand-Year Door is linear hallways peppered with respawning and hard-to-avoid enemies.
+[3:48] As you run errands, the things you run into lose their novelty, and they degrade.
+[3:52] The repeated trash mob fights go from being breaks in the action to being the things keeping you away from the next chunk of action.
+
+## Chapter 4: Paper Mario's backtracking
+[4:00] Chapters 2, 4, and 5 are all very, very guilty of this design approach, but the very, very guiltiest of them all is Chapter 7.
+[4:09] First, you’re told to find two bob-ombs, Gold Bob and General White, so you can gain permission to use a cannon to get to the moon.
+[4:17] Y’know, fun. Gold Bob is right here. Great! Already halfway done. But General White takes you on an infamous goose chase.
+[4:25] The hunt for the General makes you go back to almost every major area you’ve visited before in the game, and in each you’ll be told that you JUST missed him, and be told to go to another major area.
+[4:36] You do this in Petalburg, then to Keelhaul Key, then to Glitzville, then to Boggly Woods, then to Twilight Town and then back to where you started in Fahr Outpost.
+[4:47] And it turns out he was sleeping in this house by where you started this whole time. Haha, isn’t that funny.
+[4:55] Why aren’t you laughing. The framing is meant to be a joke, but it doesn’t quite land right.
+[5:01] Pointing out annoyances doesn’t automatically give a free pass to leave in the annoyances.
+[5:05] A brisk 25-hour game is better than a 25-hour game with 5 hours of chores mixed in.
+
+## Chapter 5: Missable items and lockups
+[5:13] Some of the worst story-driven backtracking can pop up when a game uses missable key items.
+[5:18] It’s very rare nowadays for this to crop up, but that’s a hard-fought game design fix.
+[5:24] In almost every modern game, if you need a story-critical key item, you won’t be able to leave the area without grabbing it, or at least you can’t get very far without it.
+[5:33] Not so with the Sierra adventure games of the ‘80s and '90s.
+[5:36] They were notorious for having puzzles designed with solutions involving items that could be missed, and you’d have to backtrack to a table or cupboard from way earlier in the
+[5:45] game to grab it, or at its worst, missing an item that you simply CAN’T go back and get.
+[5:51] King’s Quest 3 - Don’t use these coins to buy a drink, you need all of this money hours from now. King’s Quest 4 - Hope you grab this fish.
+[6:01] You can’t come back here and you need it hours from now. King’s Quest 5 - Now Graham, dont-you-eat-this-pie!
+[6:09] Also don’t feed it to this starving eagle. You need to THROW IT IN THE FACE OF A YETI HOURS FROM NOW OR YOU WILL LOSE.
+[6:18] Space Quest 2 - If you wander into the wrong screen, you get an Alien parody scene where a Xenomorph kisses you. Haha, ya got me.
+[6:27] And back on the adventure you go.
+[6:29] Little do you know that you now have 15 in-game minutes to live before a chestburster makes an appearance.
+[6:35] Unless you’re playing the much better looking remake where they thankfully changed it to kill you a lot quicker. They know what they did wrong.
+[6:42] Gold Rush - If the RNG doesn’t like you, partway through the game you can just… die of cholera! Through no fault of your own!
+[6:49] You just fall over! I could go on like this. For some reason, Sierra built in a bunch of very slow-rolling soft locks.
+[6:58] In that case, the backtracking is ‘load an old save.’ You DO have an old save… … right?
+
+## Chapter 6: Time travel design
+[7:06] Story-driven backtracking can do a lot more than bad fetch quests and items you forgot about. There are ways to incorporate it in a more natural way.
+[7:14] What if the story changes drastically in the same place, depending on… WHEN you are? Heck, if it makes sense in the story you’re telling, you could pick the times yourself.
+[7:24] Radiant Historia is an RPG about traveling between different timelines to set things right and save the world from a slow end.
+[7:31] You play as Stocke who can jump through history thanks to his magic book, the White Chronicle.
+[7:36] There are two major timelines you’ll need to jump between to find the right path forward and prevent disasters.
+[7:42] Radiant Historia isn’t so much about carefully making choices as it is about exploring all of the different options at your disposal.
+[7:49] No matter what you choose, you eventually run into a dead end that requires you to jump to another timeline to do something that will help unblock you in this one, either through new skills, items, or new information.
+[8:01] The nature of the game makes you travel through the same points over and over, but the locations aren’t going to feel the same depending on when you are.
+[8:09] Different NPCs and areas are available or locked away at different times. There will be different types of enemies on each timeline.
+[8:15] It’s often the same location geometry, but what’s stacked on top of it is totally different.
+[8:21] Radiant Historia’s sidequests take full advantage of the timeline structure, where you often get a quest that’s literally impossible to do without time-hopping.
+[8:29] An early one starts when you find a fallen soldier trapped in a cave. You can save him, as long as you head back to an earlier era.
+[8:36] You might receive a request in an early chapter to grab an item from a place you won’t even visit until much later in the timeline.
+[8:43] The game forces you to think on an extra dimension to puzzle your way through the solutions to the problems it gives you, and your familiarity with the locations thanks to all the times
+[8:51] you’ve visited them becomes an asset to help you figure out where and when you need to be, and makes doing the quests feel different than most JRPGs of this style.
+[9:00] It’s not perfect.
+[9:02] It can get a little annoying to travel to a time and find out you misremembered when a particular NPC was available, and there are some annoying repeated battles, but the
+[9:11] timeline structure in the game feels different enough to carry it, even now a decade after its initial release.
+[9:17] It leans into its backtracking and gives the world enough layers to make the same locations feel different every time you visit.
+
+## Chapter 7: Development time constraints
+[9:25] Not every case of clunky backtracking is done by choice. Sometimes it’s borne from necessity. It’s definitely less work to reuse an old location than to create a whole new one.
+[9:35] For a game running behind schedule, it can be a way to cut a few corners, but that’s not necessarily a bad thing.
+[9:41] If you’re going to cut corners though, you at least want to hide the jagged edges. Excessive backtracking can sometimes be a sign of a rushed or troubled development cycle.
+[9:51] Retreading the same ground can be thought of as a bit of a shortcut if you need to fill out a game’s content with just… SOMETHING.
+[9:58] Devil May Cry 4’s campaign is one of the most infamous uses of backtracking as padding.
+[10:03] After fighting your way through level after level with Nero, some stuff goes down, Nero’s taken out of commission, and control shifts to fan favorite Dante for the second half of the game.
+[10:13] He’s great to play as in this one, with a high skill ceiling and lots of moves to work with, but you aren’t going anywhere new with him.
+[10:20] His campaign is just another lap in the same areas, but in reverse order.
+[10:24] The level designs are a touch different, but you’re still fighting the same enemies and the same bosses.
+[10:30] It could’ve been worse without Dante’s new moves, but they can only carry this one so far.
+[10:35] There are signs throughout the game that there was supposed to be more to the Dante sections, with more unique bosses designed around him specifically.
+[10:42] In the series, usually when you beat a boss, the loot is a weapon named after and themed around that boss. Except here.
+[10:49] When you defeat Echidna, this plant snake demon that attacks with vines and seeds, you, of course, get a gauntlet weapon called ‘Gilgamesh.’
+[10:57] When you beat this icy angler fish/frog hybrid thing named Bael, you get ‘Pandora,’ which is a briefcase.
+[11:04] If your game has to make deep content cuts, to things as core to the experience as DMC’s bosses, then it makes sense that some planned locations might get cut as well, and adding
+[11:13] in more backtracking seems like an acceptable idea to just help get the game out the door.
+
+## Chapter 8: Good backtracking design
+[11:20] Backtracking isn’t just an unfortunate side effect to work around, though.
+[11:24] There are plenty of ways that games can use backtracking to make a game better, or even to make whole new kinds of games.
+[11:30] If you want to use it, though, you have to fully understand what people don’t like about it.
+[11:35] Player complaints about backtracking are largely just griping about the game’s current actions not being interesting.
+[11:41] The General White quest isn’t Petalburg’s fault, it’s the fault of the feeling of being railroaded, with nothing else to do besides the fetch quest.
+[11:49] You can reuse a location all you want, as long as you keep providing SOMETHING new.
+[11:54] If you’ve designed an area a little too big to see in one visit, a backtracking sequence can be a great excuse to get players to explore it some more.
+[12:02] Each area of Bomb Rush Cyberfunk has a lot of optional stuff just off of the beaten path.
+[12:07] Graffiti, songs, cosmetics for your bikes, boards, and skates, and even additional characters to recruit can pop up in optional parts of the stage after you get through some of the main story sequences.
+[12:17] The branches off of the critical path are easy to miss, and backtracking can help spotlight some of that extra optional stuff.
+[12:24] At the start of chapter 4, after you’ve gone through and competed against other crews for the title of ‘All City King,’ some stuff goes down and you need a doctor.
+[12:34] Time for a bit of a fetch quest.
+[12:35] You’ll have to go back through several of the major areas you’ve seen already to find him. It sounds a lot like the Paper Mario quest, but the difference is in the details.
+[12:44] In Paper Mario, there’s hardly anything new to do in an area after you clear its respective chapter. That’s not the case in Bomb Rush.
+[12:51] If you hadn’t already gone out and wandered the city streets, now’s a great time to do that and set the main story aside for a moment to find a cool bike skin or a song.
+[13:01] And even if you did all of that already, you can blaze through this sequence pretty quick and get back on track in no time.
+[13:07] The backtracking quest design is more there to remind you of all the extra stuff you might have missed, rather than tacking something on to pad out the game.
+[13:16] You can go overboard, of course.
+[13:18] If you take a specifically awful approach to backtracking, you can make a really heinous structure. Donkey Kong 64 set a world record.
+
+## Chapter 9: Collectathon backtracking
+[13:26] A Guinness World Record! For ‘Most Collectibles.’ 3821 things.
+[13:35] Donkey Kong 64 is legendary for the degree at which it uses backtracking.
+[13:40] Most collectibles in the game are color-coded, where only one of the five playable Kongs can collect them.
+[13:45] Everyone has their own exclusive set of Golden Bananas, color coded Bananas, Banana Coins, and special Blueprints to collect, among other things.
+[13:55] But you can still see all the stuff you can’t collect yet! Did you see a blue item while you’re playing as Tiny?
+[14:00] Too bad, you’ve gotta go back to the special barrel but that lets you swap characters, then work your way all the way back to where you were and grab it.
+[14:08] The collectibles don’t really do anything special either, you now just HAVE the things.
+[14:14] Donkey Kong 64 levels need at least 5 separate run-throughs to collect everything, and most of it is just taking yet another lap around the level geometry you’ve already walked to several times before.
+[14:25] You can’t always even cleanly get through and collect everything on a single run.
+[14:30] Sometimes you have to unlock a pathway as one character before you can even get there with another.
+[14:35] The levels have a Water Temple problem as well, where there aren’t a lot of great landmarks to orient yourself, so it’s very possible to get lost on your way back to find a stray collectible you saw while playing as someone else.
+[14:46] The game becomes a flood of faded out collectibles that constantly remind you that you’ve got to come back later. For completionists, it can be hell.
+[14:55] For some, it can be trance-like and soothing, I’ve heard.
+[14:59] But for me, the extremes that Donkey Kong 64 goes to in its collectible-focused backtracking makes the game feel exhausting.
+[15:09] Oh, and Banjo-Tooie - same problem, but swap out characters with ridiculous scale.
+[15:16] Loot and collectibles are cool and all, but they’re a pretty blunt tool. Let’s make something a little more subtle. Maybe drill down more on making the gameplay of backtracking more interesting.
+[15:26] Oh, wait, there’s a whole genre in here. Metroidvanias are all about designing backtracking to be an essential part of gameplay.
+
+## Chapter 10: Metroidvania structure
+[15:34] Let’s focus on Metroid. At its best, the world in a Metroid game is like one flowing dungeon, divided into interconnected sections and filled with tons of elaborate locks and keys.
+[15:46] You explore what’s available, stumble into unique roadblocks, and steadily gain new abilities that expand your movement and combat options.
+[15:54] Those abilities also let you blast through those roadblocks to open up even more branches of the world to explore, which have their own roadblocks and powerups, and the cycle repeats.
+[16:04] The typical Metroid gameplay loop is built around a semi-linear progression.
+[16:08] It wants you to become familiar with the locations of the world and how your abilities can interact with those locations to turn a dead end into a path forward.
+[16:17] Sometimes the path is obvious and in front of your face, and sometimes it’s twenty rooms back, only accessible when you’ve learned how to Tony Hawk, er, Tony…
+[16:26] Chozo your way up there.
+[16:28] When you pass by a door or a glyph or something that you know is important but you can’t do anything with yet, the game plants a nagging seed in your mind.
+[16:37] What’s the deal with that thing? What’s hiding behind the door? What’s gonna be the power-up that gets me in there? That’s probably gonna be pretty cool.
+[16:45] The game lets these questions hang around for a while without immediately solving them.
+[16:49] The open questions stay with you, maybe for hours, as you progress through the game and resolve them one by one.
+[16:56] The world is an unfolding puzzle box that you unlock piece by piece, and you have to crisscross all of it to get the job done.
+[17:03] That’s not to say there aren’t backtracking problems in these games. Some are very backloaded.
+[17:08] Fusion, Zero Mission, and Other M all have a big ‘endgame item hunt’ that doesn’t take advantage of the structure that backtracking can provide.
+[17:16] Most often they restrict your ability to backtrack for story reasons, or by locking away tons of optional powerups behind barriers that only come down after you acquire the FINAL piece of your full kit.
+[17:27] Zero Mission is easily the worst version of this problem.
+[17:31] You get 4 major powerups almost at the same time, and all within about 20 minutes before the door holding the final boss.
+[17:38] The game wants you to basically do a full lap right before the end to unlock ALL the doors you’ve been passing by the whole game.
+[17:45] It’s too condensed, and jamming it all at the last second is too much all at once. What is there to differentiate all these powerups if I’m getting them all at the same time?
+[17:54] Why do I even need these powerups if I’m right at the final boss anyway?
+[17:58] Getting essentially a skeleton key and doing a lap of the world dampens some of the satisfaction you would get if you were being drip-fed mystery solutions slowly over the hours and backtracking to resolve them one at a time.
+
+## Chapter 11: Changing the environment
+[18:11] If you really want players to revisit the same area, you could do the hard work and actually change the area when they see it again. Hollow Knight’s Forgotten Crossroad is a hub.
+[18:21] You’ll be traveling through here a lot as you head to other areas. Throughout the game, there’s a looming threat called ‘The Infection’ - this orange goop.
+[18:29] The deeper you explore the world, the more enemies and areas you’ll see that have it. Some NPCs even succumb to it over time and become hostile.
+[18:37] The full gravity of The Infection hits you when the Forgotten Crossroads turn into the Infected Crossroads.
+[18:44] The atmosphere is totally changed. Some old routes are blocked off. Once simple enemies are now ramped up to a much greater threat.
+[18:52] These quiet caverns you’ve gotten to know are transformed into a late game challenge. It’s great environmental storytelling, elevated by the familiarity you had with the old location.
+[19:02] Everything old becomes new again, in the worst way possible for its inhabitants, and the process underscores the threat you’ve been fighting against.
+[19:10] A Metroidvania-like structure isn't the only way to use backtracking in the core of your gameplay loop. Some platformer styles adopt it into their general level design.
+[19:20] The later Wario Land games and spiritual successors like Pizza Tower have a sort of out-and-back design goal.
+[19:26] You venture through a level, get to the end, trigger a timer, and it's a mad dash to retrace your steps back to the start before the whole level collapses on you.
+[19:35] It’s the Legends of the Hidden Temple game I’ve been waiting for. The first run-through is a crash course training exercise for the second run-through in reverse.
+[19:44] Levels can be designed to be harder to go one way than the other. The same geometry can pose different challenges depending on your approach.
+[19:51] One-way exits, new platforms, and even whole new routes might open up to spice things up a little.
+[19:57] The timer ticking away ups the pressure even more, turning the platforming challenge into a mix of a speedrun and a pop quiz that you're barely prepared for.
+[20:05] It doesn't feel like you're backtracking as much as you're escaping, which makes even the stages with minimal differences on the way back still pretty exciting to go through.
+
+## Chapter 12: Mystery and knowledge
+[20:16] If you want something less frantic, games focused on mystery can be great friends with a backtracking-heavy design.
+[20:22] It’s a powerful motivator to retrace your steps, not because the game is letting you do something new, but because you just thought of something.
+[20:30] Tunic doesn’t explicitly tell you what your new powers can do, or all of the things even your basic moveset lets you do in the world.
+[20:37] It’s all a mystery, wrapped in an instruction book written in a language you don’t understand.
+[20:42] You can figure it out on your own, though, and once you do, there are all kinds of places that you can backtrack to to find things hidden just under your nose.
+[20:51] Players love feeling like they’re the ones who solve the mystery. This style of game is not without risk, though.
+[20:57] There’s no guarantee that every, or even most players will be able to work it out themselves, so you have to be careful.
+[21:04] But when it hits, it HITS. Outer Wilds is a game about figuring out why your sun is exploding every 22 minutes.
+[21:12] What a mystery!
+[21:13] You have limited time to get anywhere and do anything before that happens, so you need to quickly find out what you need.
+[21:20] The nature of the game involves restarting over and over, which means you’ll be walking through the same areas a LOT.
+[21:26] But even though the areas might be the same, you won’t be.
+[21:30] As you find more clues, you’ll start to see the same locations you’ve been to in a new light.
+[21:35] Things that weren’t all that important a couple of hours ago all of a sudden become way more intriguing. It’s sort of like an intrinsic version of a Metroidvania.
+[21:44] Instead of extrinsic abilities that give you access to blocked areas, like in Hollow Knight, in Outer Wilds you’re gaining access to areas thanks to the knowledge you’ve gained since the last time you were there.
+[21:54] The path was always open, you just had to know how to see it.
+[21:58] And once you find one of these, who knows what other paths are lying just under your nose? Better find some more clues.
+[22:04] The locations in Outer Wilds aren’t full of NPCs changing their story, but that doesn’t keep them from changing over time.
+
+## Chapter 13: Conclusion and credits
+[22:13] And there it is! One more video done, and one more milestone reached. I want to thank you all for getting us to 300,000 subscribers.
+[22:21] I’m pretty much permanently shocked at how big the channel has grown over the years, and I’m grateful to have you all around to watch it.
+[22:28] By the way, we’ve got our behind-the-scenes podcast, our newsletter, and some extra perks up now for patrons over at our Patreon, so check those out at the link in the description.
+[22:39] Backtracking is a structural problem that can pop up almost by default, but it’s very fixable.
+[22:44] Plan out how you’re going to freshen up old locations, and you can make the same place work for you for all time.
+[22:52] *chill vibes from Tunic*

@@ -1,0 +1,104 @@
+Title: How To Make Game Graphics When You're Bad At Art - Devlog 2
+Playlist index: 70
+URL: https://www.youtube.com/watch?v=wiD0CYhzIHI
+Segments: 84
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Fixing game bugs
+[0:00] i'm making a video game the last time you saw it it looked like this today it doesn't if you'd like to know what it looks like now
+[0:07] let's talk game design first of all though
+[0:10] [Music]
+[0:11] thank you to mono in the previous devlog's comments for pointing out that my disappearing platforms will start disappearing even if you're not actually standing on them it comes as no surprise to me that
+[0:20] i managed to make one prototype with less than a dozen mechanics and still have so many game breaking bugs in it this has now been fixed and thank you as well to all of you that
+[0:28] suggested new mechanics or fed back on what i'd got last time i'll be implementing and playing around with some of those suggestions in the next couple of weeks for now though we need to address the
+
+## Chapter 2: Designing without drawing
+[0:36] badly drawn elephant in the room
+[0:38] [Music]
+[0:40] i cannot draw i've mentioned this a couple of times before but it bears repeating because really i can't draw sadly video games need
+[0:47] graphics don't get me wrong text based games are still great but it's pretty difficult to make a 2d platformer with just letters difficult but not impossible so what do
+[0:56] you do when you need graphics for your video game but you have the artistic ability of a particularly talentless three-toed sloth easy you cheat when people talk about
+[1:04] not being very good at art they often use the phrase i can't even draw a straight line thankfully game development generally happens on a futuristic wonder device
+[1:12] known as a computer and my particular computer has an art program in this case paint.net i don't know why i use paint.net i just always have
+[1:21] there might be better programs but you have to understand i make games in clickteam fusion 2.5 so i'm clearly not interested in using better more up-to-date software
+[1:29] paint.net like most art programs has a line tool so when i'm struggling to draw a straight line i just hold shift click and drag and the program does it
+[1:37] all for me marvelous it has a few more of these including what we'll mostly be using today rectangles do not underestimate the power of the rectangle
+[1:45] this is 2012's thomas was alone by mike bithell it's literally a game about rectangles having personal problems and i highly recommend it
+[1:52] the game's overall lasting quality is thanks to a combination of things it has clever puzzle platforming good writing and professional narration which means the graphics aren't really
+[2:01] the key selling point however despite having all of those attributes it still wouldn't have been as successful if it didn't at least look striking polished and in some fashion
+
+## Chapter 3: Using contrast in design
+[2:09] appealing and again it's about rectangles i can draw a rectangle there i just did it thomas was alone's visual presentation uses a key technique to make the
+[2:18] rectangles look good i don't really know how to explain contrast and thankfully because you're a very intelligent person please like this
+[2:26] video and remember to subscribe i don't think i need to there's probably a very clever art theory thing that explains all about how and why contrast works and how it tricks your
+[2:34] eyeballs into going mmm that looks tasty but i know so little about art that i need software to draw a straight line so i'm clearly not the man to talk
+[2:42] about it what utilizing contrast lets you do is make sure that the foreground as in the stuff that's happening in the front of the screen that the player needs to care about
+[2:50] is sufficiently different from the background as in the stuff that's happening in the back of the screen that the player doesn't really need to care about now i don't want to sound pretentious
+[2:58] but it seems to me that being able to tell where your player character is might be handy if you're trying to do complicated and tricky momentum based platforming
+[3:06] and accentuate your game's feel so i think we might want some of this contrast stuff another game that uses contrast effectively is electronic super joy
+[3:13] which doubles down on the idea of making the foreground a strongly contrasting color to everything in the background and does so with such commitment that everything pops in a satisfying and
+[3:22] sometimes headache-inducing fashion and we're going to steal it here's where we're starting a complete redraw of absolutely everything
+
+## Chapter 4: Overhauling the visuals
+[3:30] other than the bits i haven't done yet all placed in a test level that i've set up just for sorting out the game's aesthetic oh and we're in 1080p now the last version
+[3:38] you saw was running at 1280x720 but i experimented with bumping the resolution up and i loved the extra screen real estate so much that i have to keep it
+[3:46] scaling down for resolutions smaller than 1080p might cause issues when i come to do runtime options but that's a problem for future zane so we've got our new spring which now
+[3:55] actually moves when you bounce on it for some added juiciness we've got a vertical moving platform which if you look really closely you'll notice has arrows that shift
+[4:03] direction along with the way you're moving and with this by the way we've got a dotted line that shows the start and end points of the platform's path a lot of 2d platformers don't do this
+[4:12] and i'll be honest i don't know why unless your platform is moving between two clearly solid elements like over a pit in the floor or operates on some kind of visible grid
+[4:20] system it's unfair to ask your player to judge a jump either from or to a moving platform when they can't accurately tell where it's going to be
+[4:28] teachable moment treat your player fairly by clearly marking the limitations of a level's mechanics and obstacles good games have done this for years and
+[4:35] when you're being fair to the player you can afford to make the game as hard as you want and they won't feel cheated i will at some point do an entire video on player fairness and
+[4:43] designing difficulty probably when i get to the level design stage anyway i've also redrawn the wind which sounds incredibly poetic
+[4:50] it's now a sort of diagonal tv static effect with a lot of transparency in it so you can clearly see your player sprite while you're stuck in it the jelly floor also got redone
+[4:59] which is clearly an improvement over generic pink and the spikes have had a makeover in fact i just cleaned them i got rid of the bloodstains because frankly that's
+[5:07] just making the place look untidy and i replaced that with a black and white pixel grid layout to make sure you'll notice when they're coming up because if you land on these
+[5:15] it's entirely on you get good just saying i also replaced that thrusting swimming animation with something a bit more reasonable so that
+[5:22] i don't have to mark any future devlogs as 18 plus for suggestive content but i'll be honest with you that's not really why i'm here today you can see that i've gone to
+[5:30] great lengths to implement the most basic color contrast there is it's crystal clear and literally laid out in black and white the main reason for this
+[5:37] is this thing this big grey boring background nobody likes this it's dull and it reminds me of my nan's colour choices
+[5:44] when she's decorating the lounge so now the moment you've all been waiting for revealing the background graphics
+
+## Chapter 5: Creating better backgrounds
+[5:53] oh yeah drink it in we've got five background layers with parallax scrolling we've got lighting effects we've got subtle rotation to create
+[6:01] interest without being distracting and we've got a hell of a lot of rectangles you'll notice that the background layers get progressively lighter as they get further away
+[6:08] real life does that too i learned this from watching bob ross and i highly recommend watching bob ross not for any particular game design reason he's just relaxing and wholesome
+[6:16] now obviously this isn't perfect and i imagine i'll probably tweak and play with it over the coming weeks and months but it's something that i think fits the criteria for a good
+[6:23] background it's striking it's polished it provides sufficient contrast to the foreground so it won't get in the way of your gameplay focus and i think it's quite appealing as long
+[6:32] as you like red we've also got a little trail that comes out of the player now and marks the path that you've taken through the level now i like this because it adds almost
+[6:39] zero extra resources and it gives the player visible feedback and a physical indicator of their progression it's as if they're contributing to the contents of the
+[6:47] level just by playing it which is a very satisfying feeling that i find difficult to describe that's also red so i hope you like red now
+
+## Chapter 6: Lazy art techniques
+[6:55] stay with me on this i need to run you through a quick hypothetical thought experiment imagine that you are the actor jason david frank better known as having
+[7:03] played tommy oliver in the power rangers franchise and imagine that you jason david frank have been pulled into a time traveling wormhole from the year 1993
+[7:11] before you went on to play any roles as either the white or red rangers what if you jason david frank from 1993 are currently the green ranger and you
+[7:20] feel underrepresented in the 2d platformers of the year 2020 that you've somehow found yourself in well don't worry jason david frank from 1993
+[7:28] i've got you covered in all seriousness one key thing about making this game is that i need to be lazy about it i want this game to be finished and released in
+[7:36] a reasonable time frame the end goal is just to get a game out on steam that i can be kind of proud of if that means shifting the hue of the background colours to quickly and lazily
+[7:44] create a bit of variety then that is absolutely fine in fact we've got all sorts of colours you like purple we can do purple here's some purple for you you are
+[7:52] welcome blue oh you mean this one did you mean this blue or was it this blue because we've got both orange yeah you can have orange i'm not
+[8:01] a big fan of orange but to each their own and then i asked my girlfriend what her favorite color was and then obviously she said i can't believe you don't know what my favorite color is
+[8:08] and then obviously we had an argument and then obviously i slept in the spare room and now obviously she's not talking to me so obviously i made a pink one because she likes pink that's not true my girlfriend is lovely
+[8:17] how many power ranger colors have we got left i can't really do black because it'd just look gray and we started with that oh yellow does it work with yellow of
+[8:25] course it doesn't yellow looks awful yellow is a terrible horrible color that i hate quite a lot and this has absolutely nothing to do with the fact that every time cd projekt red delay
+[8:34] cyberpunk 2077 they do it on a bright yellow background and now i've got some sort of yellow related ptsd nothing to do with that at all so now i
+[8:41] have something i am reasonably comfortable presenting in screenshots with an aesthetic that i think accentuates the core focus of the game i'm not done adding types of background
+[8:49] either so look forward to more of that in the future this is just the rectangles and light beam version i would love some feedback on it
+[8:57] whether you like it whether you don't whether tommy was your favorite power ranger whether you were even alive when power rangers was first on tv whether i'm too old and i shouldn't have
+[9:05] done that segment at all please leave them in the comments below as well as any other suggestions or observations because i like getting other people to do my work for me and if you came here purely because of the
+[9:14] title of the video i don't want you to feel like i've click-baited you so let's recap what we've learned how to make video game graphics when you can't draw you should cheat as much as
+
+## Chapter 7: Final recap and outlook
+[9:22] possible be very lazy in exploiting the assets you end up making use basic geometric shapes that you can manipulate via your engine of choice
+[9:29] and design with a basic understanding of what contrast does to your player and how you can use that to your advantage there's obviously more to this topic but this is all i can really demonstrate to
+[9:38] you right now so as development progresses i'll highlight the graphical improvements if and when they happen hopefully the next time i come to you via devlog i'll have figured out what i'm actually
+[9:46] doing with this game i still don't know if it's going to be like super meat boy where you just get to the end of a level and win or whether it will be like n plus plus with a focus on scores and collectibles
+[9:55] or maybe it will be a time attacked speed running game like dust force i have no idea which is bad because i'm a game designer and ideas are literally what i'm supposed to do
+[10:04] i would love to have you here for the next video so if you've enjoyed the story so far then please do leave a like and remember to subscribe and switch those notifications on so you don't miss
+[10:12] the next one thank you for watching and i'll see you next time
+[10:20] [Music]
+[10:30] do
+[10:32] [Music]
+[10:35] you

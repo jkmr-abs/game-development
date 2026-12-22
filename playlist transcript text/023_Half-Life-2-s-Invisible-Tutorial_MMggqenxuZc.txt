@@ -1,0 +1,66 @@
+Title: Half-Life 2's Invisible Tutorial
+Playlist index: 23
+URL: https://www.youtube.com/watch?v=MMggqenxuZc
+Segments: 48
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Bad tutorials vs good design
+[0:01] Hi, this is Mark Brown with Game Maker's Tool Kit: a series on video game design.
+[0:06] Let's say you're making a game where the player can chop up enemies, as a more efficient way of killing them. How do you teach the player that they can do this?
+[0:13] Well if you're making Dead Space, you might write CUT OFF THEIR LIMBS in blood, then pop up a screen that says "shoot the limbs off of enemies for extra damage", then provide
+[0:22] an audio log that says: AUDIO LOG: Listen! Forget about shooting them in the body. You gotta cut off their limbs.
+[0:28] Then have another character call in and say: ZACH HAMMOND: Shooting them in the body didn't seem to work. Go for the limbs! Dismember them. That should do the job.
+[0:35] And then pop-up a screen that says "cut off limbs to kill quickly".
+[0:38] At that point, the player might just start to catch on. Or, they might feel like they're being treated like a baby.
+[0:44] Four year before this, Half Life 2 managed to explain the same thing using just two moments and zero words.
+
+## Chapter 2: Half-Life 2's teaching method
+[0:51] When you first enter Ravenholm you see this: a dead zombie, chopped in half, with a saw blade in its stomach.
+[0:57] Then, you notice that the doorway to the next section is blocked by this table and these blades. You pluck a blade out of the wall with your gravity gun and at that moment,
+[1:05] a zombie wanders into view. You instinctively hit the fire button and wa-pow! - you chop the sucker in half.
+[1:11] And that's it! In about ten seconds, Valve has taught you that saw blades are an effective weapon against zombies, without making you read anything and without treating you like an infant.
+[1:19] This is the sort of subtle design that makes Half Life 2 so special, and has given the game such an enduring legacy amongst fans.
+[1:26] Throughout the whole game, Valve expertly directs the action and the player, and - without ever taking control of the camera - manages to make you see something, feel something, make you jump, or make you laugh.
+[1:37] ALYX VANCE: Oh, back so soon?
+[1:41] But for this video, I want to focus on the way that Valve's invisible guiding hand is used to make you learn something, and the way that Half Life 2's designers teach you
+[1:48] about the game's mechanics, weapons, enemies, and puzzles, without beating you over the head with pop-up explanations.
+
+## Chapter 3: Learning mechanics and enemies
+[1:55] From the very beginning of the game, it's teaching you how to play without using obvious tutorials. When you're escaping Barney's back room, for example, you need to learn how to pick up and drop physics objects to advance.
+[2:04] And when this chap says: COMBINE: Pick up that can The more defiant players will immediately learn how to throw objects.
+[2:12] Valve continues to do this throughout the game. Take the barnacles, for example: these are monsters who draw you up with their tongue and chew you into tiny bits. But you're not told this, you're shown it. Look how you're introduced to these jerks.
+[2:30] Now you know exactly what they do, and that you should probably avoid them in future, A little later on, you have to squeeze through a narrow gap and you end up knocking down
+[2:37] some barrels that are in your way. They slide down a hill and get caught by these barnacles' tongues, teaching you that you can use objects to bypass this enemy.
+[2:45] And then just around the corner you get some explosive barrels and a whole host of barnacle tongues and you think to yourself, I wonder if I can do this…
+[3:03] And now you know how to avoid and fight barnacles for the rest of Half Life 2 and its episodes.
+
+## Chapter 4: Safe training environments
+[3:08] Like the barnacle, almost all the enemies in the game are first shown to you in a safe environment. The first zombie you see is behind a fence, so you can see that it's able to throw objects, but you don't actually get hit.
+[3:18] And when you first see a combine zombie... ALYX VANCE: That's, that's like a, erm, a Zombine. Right?
+[3:27] It shows you that it can blow itself up with grenades, but it does so from behind bulletproof glass.
+[3:33] You're also taught how to kill these things. You come up from behind the first sniper in the game, so you can safely practice lobbing grenades at them, before you have to fight the real deal.
+[3:42] And before you battle the chopper in Episode 2, you have to use your gravity gun to remove this mine, which should help you figure out how to fight the helicopter itself.
+[3:50] And when you finally meet the rollermines along the coast, maybe you'll think back to how you threw Dog's ball around at Black Mesa East.
+[3:57] That part happens during a sequence where Alyx and Dog explain the ins and outs of the gravity gun. So yes, more traditional tutorials do crop up in Half Life 2. When you're
+[4:05] learning about the sandtraps, the beacon radar, the rocket launcher, and the Magnuson devices, characters literally explain the mechanics of the game, and sometimes provide a place to practice too.
+[4:16] But at least it happens inside the world, in a believable space. And these moments can offer a nice change of pace, and provide a bit of humour or backstory.
+[4:23] ALYX VANCE: Gordon, this is Dog. My dad built him to protect me when I was a kid.
+
+## Chapter 5: Environmental puzzle design
+[4:30] Valve uses a lot of tricks to help guide you through the game's puzzles, but without providing traditional hints or just giving you the solution. Like take this physics conundrum where you have to weigh down a plank: maybe you'll think back to the children's seesaw in City 17.
+[4:43] It even has the same cinder blocks next to it.
+[4:47] And this simple puzzle teaches you both about counterweights, which are used later in the game. And also that you should follow bits of rope or wire to find the next part of the puzzle which is something that happens time and again in Half Life.
+[5:00] Other puzzles hint at their solution through the world design: this one, which involves using a grenade to fling yourself up to this balcony, has a big box of grenades in the
+[5:08] corner, a wire that runs up to green button, a scorch mark under the flap, and even a dead body up in the rafters.
+[5:15] And sometimes, puzzle mechanics are layered on bit by bit. At the beginning of Episode One you get this very easy puzzle to show that you can plop energy balls into connectors.
+[5:24] Then you do it again, and then you do it with an obstacle, and throughout this section in the core the same puzzle is repeated but the complexity ramps up just one notch at a time so you're never overwhelmed.
+[5:35] Valve would go on to use this style of puzzle game training in Portal, which maybe we'll look at in a future episode.
+
+## Chapter 6: The legacy of organic tutorials
+[5:41] Half Life 2 is, of course, not the only game to explain itself without the use of tutorials.
+[5:46] Classic games simply didn't have enough room on the cartridge for explanations, so were forced to show their rules during gameplay. Check out the description for a link to Egorapter's popular video about the ways Mega Man X does this, if you haven't seen it.
+[5:58] And in the modern era, games like Resident Evil 4 and Super Mario Galaxy have done a good job of teaching players in an organic, understated way.
+[6:06] But it's still uncommon, and today's games far too frequently fall back on the bog standard teaching mechanics that either break the flow of gameplay or completely patronise the player.
+[6:14] Yes, some games may be too complicated or open-ended to copy Valve's solution. And not every developer has the luxury to spend years on play testing. But I hope that more developers
+[6:23] are influenced by the way Valve teaches it's players and not just its physics puzzles, its dystopian future, and those damn tram ride intros.

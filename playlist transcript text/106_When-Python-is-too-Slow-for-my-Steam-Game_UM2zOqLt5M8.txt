@@ -1,0 +1,57 @@
+Title: When Python is too Slow for my Steam Game
+Playlist index: 106
+URL: https://www.youtube.com/watch?v=UM2zOqLt5M8
+Segments: 41
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: encountering performance issues
+[0:00] python can be great for developing video games since python syntax is beginner friendly while also allowing for complex logic to be expressed in a small amount
+[0:08] of code this can result in very Speedy development in experienced hands however Python's well-known downside is its
+[0:16] performance I've always said that python can be used for nearly any 2D game without much worry as long as you know
+[0:23] how to organize data that said there are some edge cases and since I'm someone who designs a game first worries about
+[0:30] implementation later I appear to have had a runin with Python's performance limitations in my upcoming steam game if
+[0:37] you haven't seen my game yanuk before it's a top- down shooter that originated in a black th prod competition where you fight cellular automata instead of
+[0:45] typical enemies which listed on Steam cellular automata are algorithms that can create lifelike Behavior using
+
+## Chapter 2: expensive cellular automata
+[0:52] simple rule sets to determine the state of a cell based on its neighbors yanuk started with Conway's Game of Life which is an extremely simple and popular
+[1:01] algorithm that can create some interesting enemy patterns it performs just fine in Python since each cell just
+[1:08] looks at its immediate neighbors however some of the more interesting cellular automata need to make decisions based on
+[1:16] hundreds of neighbors running that in a world with over 10,000 cells where each cell needs to look at hundreds of other
+[1:23] cells without causing a stutter in your game's frame rate is one of those cases where Python's limitations can start
+[1:30] popping out to set the bar I plan on using Smooth Life as one of the enemy automata in yanok now as a seasoned
+
+## Chapter 3: python solutions
+[1:38] python game developer I know I have a few options available to me first I could attempt to optimize my code in vanilla python by either writing some
+[1:46] big brain code or by using existing modules that are written in C under the hood for improved performance in this
+[1:54] case there may be a route with scipi using convolutions to gather neighboring cell information however this kind of solution could end up taking a decent
+[2:02] amount of effort while still only being applicable to one cellular automa algorithm option number two is to either write some C to use with python or use
+[2:11] compiled python code for increased performance which could be done with things like piie or number now option
+[2:18] number three is to solve the problem by running the algorithm on the GPU of course python doesn't run on the GPU
+[2:25] natively but there are some tools like n that can allow you to write python functions that run in parallel on the GPU these are all potential options to
+[2:33] consider if you run into performance limitations yourself but I only need one solution for yanok cellular automata is typically a highly parallelizable
+
+## Chapter 4: yawnoc's solution
+[2:41] problem since usually each cell will drive its next state based purely on the old state of the world rather than being intricately connected to neighboring
+[2:50] cells each cell can be computed separately based on a single World texture input into the automata this applies to Conway's Game of Life Smooth
+[2:59] Life and even lenia well wait a minute we take in a texture and change the state of each pixel based on a single
+[3:06] input texture and some constants that's a Shader the nice thing about solving this problem with a Shader in opengl which you can use with python is that it
+[3:16] is broadly supported on almost any hardware interestingly enough nearly all of the niche cases where interpreted
+[3:22] python is too slow in 2D Game Dev can be resolved with shaders want to paint the world with watercolor effects shaders
+[3:31] one to simulate water surfaces shaders one to have physically R casted lighting also shaders I already use shaders all the
+[3:40] time in my games nowadays I have a video on that if you want to learn so all I really have to do is yon the Smooth Life algorithm drop it in a glsl fragment
+[3:48] Shader and poof I have Smooth Life running in Python I've also gone ahead and ported the old conways Game of Life algorithm from python into a Shader each
+[3:57] area yanuk will run a different autom algorithm and Conway's Game of Life is the algorithm for the first area there is still one more step in making the
+[4:06] Smooth Life automa compatible for yanok for future areas downscaling if you want to see how that works you'll have to wait for the next yanok devlog in the
+
+## Chapter 5: new yawnoc features
+[4:13] meantime I've made significant strides towards turning yanuk into a proper game I've added terrain Shadows proper level editing for me at least water a proper
+[4:23] shopping area to expand the world with Gary the armadilla blacksmith centipede pathfinding and physics secondary weapons at gun shop and a new gun that
+[4:32] can create walls for defensive purposes I had a massive questionable code that was originally written as quick as possible for the Blackthorn prod competition that needed to be cleaned up
+[4:41] to extend the game with that cleaned up I am now ready to make even bigger additions as the
+[4:49] newly announced release month approaches November 2024 if Yano seems interesting I would greatly appreciate wish list on
+[4:56] Steam the upcoming tasks Focus primarily on new content rather than mechanics such as areas automata upgrades Etc and
+[5:03] typical Quality of Life game features such as menus settings and the like this will be my first steam game in 5 years I'm getting pretty excited there will
+[5:12] probably be a demo and a teaser trailer in a couple of months thanks for watching
+[5:18] [Music]

@@ -1,0 +1,213 @@
+Title: How To Make Game Art
+Playlist index: 63
+URL: https://www.youtube.com/watch?v=ZtTGGllR36o
+Segments: 155
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: The Game Art A.C.T
+[0:00] i'm an artist that started making games a couple  years ago and i realized that basically every game   art style can be broken down into three simple  elements in this video i thought i'd share that
+[0:08] with you with some real examples before showing  you my process for putting those elements together   to create a mock-up with a challenge at the end  so you can give it a shot as well as a disclaimer
+[0:16] this video should apply to all game art styles but  i'm mostly experienced with 2d and pixel art so   please keep that in mind and in no way are these  set rules these are just my observations that i
+[0:24] thought could help you out if you have anything to  add then please let me know in the comments let's   learn together so what are the three elements  well it's what i call the game art act atmosphere
+[0:33] clarity and theme let's dive a little deeper  into this with the help from arty a little   art robot i created to help illustrate the  points in this video and also as a way for
+[0:41] me to procrastinate actually making a video stop  with atmosphere which is the feeling of game art
+
+## Chapter 2: Atmosphere
+[0:48] we know that looking at art can evoke certain  feelings right but rather than a static image   games are an interactive medium and a strong  atmosphere can help fully immerse the player into
+[0:57] the world you're building i think it's crucial  to mention it's not just all that contributes to   a game's atmosphere there's so many pieces of the  game atmosphere pie that i can't possibly mention
+[1:06] them all here but nevertheless art can be a very  important slice so how do we do it well we do this   by establishing a style using our art tools the  core fundamentals and design principles we use
+[1:16] these in compositions that evoke certain feelings  it sounds complicated but you don't have to be an   expert to analyze how something makes you feel you  just look at it write how it makes you feel and
+[1:24] then break it down into its odd components  so you can start making some associations   obviously it does help to have knowledge of art  fundamentals and design principles but you don't
+[1:32] need a lot and hopefully this video can get you  started there let's go through some examples   ask you for some of your favorite games and then  i asked you again how they make you feel while
+[1:40] showing you some screenshots let's take a look  blasphemous how does this make you feel the words
+
+## Chapter 3: Blasphemous Art Analysis
+[1:45] i got were intense abandoned creeped out suffering  dark dramatic nervous curiosity mysterious and
+[1:52] shady how does it achieve this context mars so  let's look at that first it's a gothic setting   with elaborate and detailed backgrounds a serious  looking character and some of the shots we even
+[2:02] have some violence or goal which obviously helps  the intense or creepy vibes in terms of the visual   elements look at the lighting it's very dark if we  look at it in value it's low-key overall low-key
+[2:13] basically just means dark or more usage of dog  values overall which obviously contributes to   the dark dramatic and creepy vibe in terms of  size proportions the play is very small and the
+[2:23] world is large or grand in comparison especially  when you see the giant statues which can help make
+[2:28] the player feel alone and abandoned we have some  crumbled worn down rusty over-growing textures
+[2:34] which are really high in detail which helps  immersion but the asymmetrical irregular pattern   textures really help that abandoned shady creepy  aspect of the game's atmosphere notice actually
+[2:44] there's a lot of details left out this is good for  the clarity element which we'll get on onto later   but for atmosphere i think it helps the mystery  and curiosity as your brain wants to fill in the
+[2:54] rest of the details the shapes are also very sharp  the character environment and enemies are full of   triangles generally triangles can be associated  with danger because of their sharp looking nature
+[3:04] which is reminiscent of spikes needles swords  and knives and stuff so from this it might make   us nervous or get the feeling of suffering and  finally the colours which are heavily desaturated
+[3:14] which makes it more grounded in realism and can be  quite dull for that creepy dramatic vibe compared   to the feeling you might get from something more  cartoony like story valley how does this make you
+
+## Chapter 4: Stardew Valley Art Analysis
+[3:24] feel we got happy calm homely engaging relaxing  peace nostalgic chill friendly tranquil and how
+[3:32] does it achieve this well the context is a forming  sim pixel lock game we can see a character fishing   we've got some farm animals all in a natural  setting in terms of visual elements the colors are
+[3:42] really highly saturated with high contrast hues  some saturated reds and greens everywhere which
+[3:48] is really the opposite to blasphemous which makes  it more cartoony and even friendly in terms of   value we have more of a mid-range key which unlike  the dark low key values we got from blasphemous
+[3:58] might give us more of a relaxed feeling the  screen is full with high detailed textures   everywhere you look you discover something new so  it feels fresh and engaging in terms of pattern
+[4:08] and symmetry there's a nice balancing pattern  here we've got elements of uniform tiled pattern   in the grass texture the trees but we have some  unique elements like the paths and grass edges
+[4:17] might be too chaotic or be super organic if  everything is completely different or on the   reverse side too boring or sterile if everything  is the same let's compare this with a similar-ish
+[4:27] game graveyard keeper how does it make you feel  we got medieval grim dull exploration satisfaction
+
+## Chapter 5: Graveyard Keeper Art Analysis
+[4:33] peaceful tranquil and undisturbed the context is  your graveyard keeper in a medieval setting which   immediately is obviously less wholesome than  stardew valley in terms of visual elements for
+[4:43] the patterns both have high detail textures but  graveyard keeper is more towards the unbalanced   unsymmetrical and less structured patterned style  which i think is closer to realism as if nature
+[4:53] was left to just do its thing while the lightness  or value key is very similar notice how graveyard   keeper has a lower value range altogether where  star devalue has a high value contrast everywhere
+[5:03] which i think is more unrealistic or cartoony in  terms of colors they're definitely less saturated   overall for graveyard keeper moving away from  the cartoony towards realism the hues are
+[5:13] tinted towards a dusky beigey brown and are more  analogous meaning the colours are in one limited
+[5:18] hue area of the colour wheel rather than the  fully individual saturated colours that are found   in sturdy valley hollow knight uses an analogous  colour palette too but it's got a very different
+
+## Chapter 6: Hollow Knight Art Analysis
+[5:28] vibe so how does it make you feel well the words  we got were gloomy forlorn melancholic depressing
+[5:33] sorrow sickness mysterious sad creepy and strange  we have unusual bug-like creatures with skeletal
+[5:40] features in low lit areas surrounded by gothic  kind of victorian-esque delicate metal work in
+[5:46] terms of visual components we have the light which  is low-key really dark backgrounds adding to that
+[5:52] gloominess we have analogous colour scheme but  this time it's tinted towards dark blue and grey   sometimes the blues can be associated with  that full lone sadness as it seems cold and
+[6:02] unwelcoming there's a strong usage of fog in the  scenery you get this when the value contrast is   very low as the objects are faded not showing  all of the details which i think helps out to
+[6:11] the mysterious atmosphere of the game the shapes  are very sharp long thin and wiry which aren't   very welcoming or soft proportionally we have a  small character in a big world here which i think
+[6:21] definitely adds to the sadness the loneliness and  the dangerous feeling of this game and if you look   at the characters they're almost expressionless  apart from some of the eyes of some which are
+[6:30] drooped to show the full lone or sad nature of  the world which speaking of has irregular patterns
+[6:36] everywhere and is full of detail this works well  to create interesting and engaging environments   that feel full of life and places to discover  despite the actual characters and colour scheme
+[6:46] being very limited let's take a look at the  messenger which has a completely different style   how does it make you feel well we got nostalgic  retro mysterious secretive mystic fantasy and
+
+## Chapter 7: The Messenger Art Analysis
+[6:56] relaxed in the context is this tiled pixelot game  where you're some sort of ninja definitely helps   that fantasy feeling in terms of visual elements  i think it looks nostalgic and retro because
+[7:06] the graphics share a lot of similarities with  some older retro games these levels have strong   limited color palettes with really exaggerated  and almost unrealistic colours which definitely
+[7:16] helps that mystical fantasy feeling this green and  blue mixed colour palette is high key as well and
+[7:21] full of nature so looks relaxed and mystic despite  the dangers they're tiled assets with repeating
+[7:27] textures everywhere retro games did this because  of the limits of the consoles so it definitely   helps the nostalgic or retro vibe the shapes  appear balanced with squares triangles and circles
+[7:37] appearing throughout and the shapes are also used  to help describe specific backgrounds check out   all of the vertical lines in the trees level which  i think makes you feel like you're high up and all
+[7:46] the sharp shapes and triangles in this dangerous  area this place doesn't feel very welcoming at all   the interesting thing about this game is that the  style of the game changes as you play it from an
+[7:56] 8-bit art style to a 16-bit version which i'll  mention again later on as the style changes so   does the sprite style change if we look at the  8-bit version we have limited detail in a small
+[8:05] pixel size with 4 colors only if that doesn't  contribute to the retro or nostalgic feeling   i don't know what will hopefully you can see  from these examples that the context of the game
+
+## Chapter 8: More About Atmosphere
+[8:15] is helped by the cohesive art direction where  intentional visual decisions have been made in   order to help strengthen the atmosphere of the  game these are just select areas and levels of
+[8:23] the game shown too different areas or levels might  have different atmospheres completely and you can   create different atmospheres for storytelling  purposes to add interest or for just simply
+[8:32] making the player feel a certain way in a certain  area think of super mario for example at the start   it's very light and not very threatening  but the game reaches its climax at bowser's
+[8:41] castle which is dark and threatening to really  heighten the intensity and it's subjective too   what makes you feel relaxed might make someone  else feel the opposite while the answers i got
+[8:49] from the polls definitely trended towards  particular moods there was some variety in   the answers there as well so if you're curious  how your art makes people feel then just get
+[8:56] some feedback during the process our community  discord has a feedback section for this very thing   the second element of game art is clarity which  is more focused on the functional side of game
+
+## Chapter 9: Clarity
+[9:07] art does the player know what's going on do they  know their objective do they feel immersed or are   they just confused you can control the answers  to these questions with some visual design tools
+[9:16] and again it's important to mention that aud  is not the only way to create clarity in games   good game design is vital too but visually the  three c's are key here contrast consistency
+[9:26] and expectations notice how i went against your  expectations there starting with contrast contrast
+[9:32] just means a difference if similarities are  uniform or pattern-like intentional differences   to that uniform style will obviously stand  out we can do this visually in a lot of ways
+[9:43] colour size value detail texture and much more  let's imagine a game with a player enemies
+
+## Chapter 10: Contrast In Practise
+[9:52] pickups and super pickups you have to move around  the map collecting these things while avoiding   the enemies if everything is the same shape and  size and colour how can you possibly distinguish
+[10:02] between the different things so you can play the  game and not be super confused let's make the   enemies a different shape to the player so we can  easily identify the player and the enemy and what
+[10:11] if the pickups were smaller than the character  and the enemies because they're secondary and   less important but because the super pickups are  more important than the normal pickups we'll make
+[10:21] them just slightly bigger how do we know where to  go well we make the walls of different colours so   we know the roots we can take maybe the enemies  have different patterns so we'll have to colour
+[10:29] them differently so we know which one is which  and all of a sudden you've got pac-man a game that   anyone can pick up and play partially thanks to  their effective use of contrast another important
+[10:39] thing to consider with clarity are the players  expectations if the floor is eyes for example a   player might expect to slip if the floor's larva  the player might expect to burn there's a wall
+
+## Chapter 11: Player Expectations
+[10:49] the player might expect to not be able to move  past it if you want to meet players expectations   you'll want to make sure your game art works with  your game design and not against it saying that
+[10:58] from what i've seen you can't subvert a player's  expectations to create some interesting moments   it's up to you how you manage the players  expectations but if something doesn't align with
+[11:06] what might be expected just be wary that this  could cause unintended consequences confusion   or frustration on the player's part the last but  certainly not least important point to talk about
+[11:16] with clarity is consistency basically if you set  rules or expectations with your art do you keep   the rules you've established or do you break them  breaking them can cause player frustration whether
+
+## Chapter 12: Consistency Is Key
+[11:26] that's intentional or not notice in jump king how  every area you can jump on is strongly highlighted   jump king is a hard game but it's not unfair if  you jumped on a platform and fell through the
+[11:37] player's expectation would be broken and it would  feel unfair and the same goes for your overall   art direction if you establish design rules for  your entire game maybe it has a limited palette
+[11:47] character in the enemies are outlined to stand  out if you're not consistent with the art rules   you're setting up and you're just constantly  changing them it can make the game feel
+[11:54] less cohesive overall remember you're not just  designing a single scene everything in your game   should fit together to create one immersive world  unless of course your objective is the opposite
+[12:02] to help you think about clarity and how you  achieve it in your game it's quite simple first   just list the aspects of your game design and rank  them in a hierarchy of importance to the player
+
+## Chapter 13: How To Achieve Clarity
+[12:11] maybe the player's position is the most important  so the player character should stand out the most   and the ui should stand out so we know the status  of the player and then maybe the enemy position if
+[12:20] we have to avoid it for example the pickups and  then the background obviously it's up to you to   decide how much each ranked aspect stands out from  one another and what methods of contrast you use
+[12:31] to achieve that visually but either way you should  consider the consistency of your choices and to be   consistent with your choices throughout the rest  of your game art all you have to do is write down
+[12:40] the components of the style you have established  and follow that as a rule set obviously there   are exceptions and there may be times where you  want to divert from that rule set the messenger
+[12:49] for example which moves from the 8-bit art style  to the 16-bit art style as the character moves   forward in time during the game pretty sweet right  but this is an intentional change of art direction
+[12:58] that fits with the game's design and story it's  not just a random moment of deviation so remember   having a clear set of visual rules to follow is  crucial for cohesive art direction throughout your
+[13:07] whole game here's some more examples using the  games you suggested in the community blasphemous   remember we've seen how the environment had  details left out which helped the atmosphere but
+
+## Chapter 14: Game Examples Of Clarity
+[13:15] it also helps the clarity in that the play area  is clearly defined and there's nothing distracting   you from the main area of action it's obviously  going to be important that the player stands out
+[13:24] so you know where they are at all times so notice  how the player character has a high value range   compared to the backgrounds and a highly saturated  red in their palette which helps them stand out
+[13:34] from the lower saturated surrounding colours  in hollow knight the characters are outlined   they're made up of simple shapes with low detail  which helps make them stand out against the highly
+[13:42] detailed backgrounds the player the enemies in the  ui have a higher value range than the background   so they stand out which makes sense because the  player should know where their character is at all
+[13:51] times now we have celeste a precision platforming  game which uses contrast expertly the mid-ground   area you can jump on is clearly defined this area  stands out from the background due to the contrast
+[14:01] and value and the saturated colours the background  is still detailed but it doesn't overburden the   play area it has a lower colour and value range  notice how the pickup is big and glowing with
+[14:11] a saturated green colour unique to the rest of  the palette must be quite an important element   to the game design and the dangers stand out from  the flat areas so the players know exactly what
+[14:19] to avoid the platforms are flat the spikes are  sharp and the pits are bottomless if you fall on   the spikes or down the pit you have to restart  so the visual elements of celeste's art meet
+[14:29] the player's expectations i think the main point  with clarity is that it's important to consider   the player's experience when designing your game  art using contrast and consistency effectively
+[14:38] can make their experience more enjoyable  or frustrating if the opposite is your goal
+
+## Chapter 15: Theme
+[14:44] the final element of game art is theme i think  considering the theme of your game is important   because it's part of the reason why the player  might check out and play your game and why they
+[14:52] might initially be interested in it like if i see  a medieval fantasy themed game i'm probably going   to check it out because i like that but i'm not  too keen on space themed games so that might be
+[15:01] omething i avoid everyone has their preferences  when it comes to theme and you don't always need   to have a strong theme because that's also a theme  it's the minimal theme this game is one of my
+[15:10] favorite indie games that has a minimalistic theme  the art is great in terms of clarity the animation   music sound effects and polish do a lot of heavy  lifting and bring a nice experience overall
+[15:20] you don't have to go with any of the predefined  obvious themes either because guess what   weird is also a theme it's just abstract when you  first look at p1 select for example you might be
+[15:30] thinking what is going on here but don't let it  fool you it's a fantastic game with really clever
+[15:37] game design it's up to you what theme you go for  if you even go for a theme if it's intentional   or not intentional theme choice can help make  your game more appealing to certain audiences
+[15:46] now some things to keep in mind obviously if you  pick a really abstract theme it may be really hard   to gain interest if nobody can tell what's going  on but on the flip side if it's so abstract and
+
+## Chapter 16: Consider This When Choosing A Theme
+[15:55] weird that could be the main reason people check  out your game because it's so different from   what's already out there on the market post void  had this effect on me for example i checked it
+[16:03] out i played it and i love it the reason i checked  it out is because it looks more abstract than the   games i'm used to and on the other side of the  scale if you pick a really common theme it may
+[16:12] be easier to gain initial interest because people  are already familiar with the subjects and they   might be a fan of them but if it's too generic it  might be harder to stand out because your game is
+[16:20] competing with all the other games in that theme  so maybe a balance would work well regardless when   it comes to theme i think it's always important to  choose something that interests you because you're
+[16:30] the one that has to work on it and something that  you're passionate about will always be better   than something that you don't really care about  this gdc talk by george fan does a great job of
+[16:38] showing you how to choose your theme so if you're  stuck i'd highly recommend checking that out   so hopefully now you have a good idea of what  i call the game art act and the three elements
+
+## Chapter 17: Bringing It All Together
+[16:48] atmosphere clarity and theme you can think about  these elements of game art as a pie chart or   a venn diagram there's a lot of overlap between  these elements and how much focus you put into
+[16:57] each one is completely up to you maybe you think  there are more elements that i haven't considered   which is completely fine i'm obviously still  learning too so if you've got anything to add
+[17:05] make sure you share your insights in the comments  below and i don't want to overwhelm you either   you can get stuck in analysis paralysis if you're  constantly thinking about how your game works so i
+[17:13] think it's best just to crack on with what you're  comfortable with but seeing that how do you put   that all into practice obviously everyone works  differently but i'm going to show you how i do it
+
+## Chapter 18: Making Game Art
+[17:22] the first thing you need is an idea in my last art  video we'd looked at concept art where we generate   an idea and bring it to life check that out if  you're struggling to come up with an idea yourself
+[17:31] my game is a hardcore precision platformer where  you have to get to the top inspired by jump   king and getting over it it follows the story of  lumber my little dwarf character in the starting
+[17:40] area of the game is the woods where he lives or  used to live before his house was set on fire
+[17:46] next i like to establish the art direction if you  don't have a set style you're working already you   might want to do some analysis so you can see here  my reference board where i've gathered a bunch of
+
+## Chapter 19: Referencing
+[17:54] games with styles that i really like basically  just look at them break them down and write some   notes and figure out what i like and what i can  use for my game jump king here with the heavy
+[18:02] atmosphere backgrounds super high detailed with a  simple character this game jackax is kind of cool   too it's got really nice patterns and clear and  simple shapes this game called nightmare in the
+[18:11] dark is really cool but it helped me learn that  i do want to avoid making the backgrounds a bit   too complex but i think it distracts from the  platforms a bit too much which for my game is
+[18:18] not going to work nuclear throne has this really  nice cartoony style the simple shapes and limited   colors for characters and backgrounds really helps  make the character stand out and makes the stages
+[18:27] really unique after doing that and gathering some  solid references and textures that you see here i   made some notes of what i like and what i wanted  to use so i came up with this art direction the
+
+## Chapter 20: Art Direction
+[18:36] backgrounds will be split into a background  mid-ground and foreground there'll be no   outlines anywhere but they'll be highly detailed  for atmosphere and immersion the fall background
+[18:44] will have the lowest value range because it's the  least important the mid ground and platforming   area will have the highest value range because  obviously the platforms are an important element
+[18:53] and i'll have a foreground layer to our depth  for the atmosphere it'll just be one simple   value not very detailed so it doesn't distract  from the main play area the character lumber is
+[19:02] the most important so it's going to be outlined  as well as being very simple in detail to stand   out from that high detail background to start  creating the mock-up i start with a value roof
+
+## Chapter 21: Value First
+[19:12] simply following my art direction plan thinking of  the shapes and value contrast i took a screenshot   of the prototype level of my game and took that in  eclipse studio paint so that i could draw my level
+[19:22] design on top of it after i'm happy with the rough  values i then moved on to the colour roof this is   the starting area of the game and where lumber  lives so i really want the mood to be warm and
+
+## Chapter 22: Colour Choices
+[19:30] homely so for this i'm using complementary colors  red and green and testing out different variations   to see what kind of feeling i get from them once  i've got something i'm happy with i then move on
+[19:40] to the shapes and as i love the organic shapes of  jump king i decided to go more in that direction   as it's slightly more realistic and immersive for  the atmosphere and i'll also help the character
+
+## Chapter 23: Shapes
+[19:49] stand out as well the character uses simple shapes  but the background will be more complex organic
+[19:55] shapes once i figured all of that out it was just  time to tweak it and polish it until i finished so   for the theme it's obviously a fantasy woodland  with giant trees and dwarfs and a fairy in there
+
+## Chapter 24: Polishing
+[20:05] for the atmosphere i've used warm complementary  colours to make it look homely and inviting   and for the clarity we have an outlined simple  character to stand out against the high detailed
+[20:15] complex organic shapes i've clearly defined the  platform so the player knows exactly where they   can jump onto and the fairy collectible has a high  value and color contrast against the background
+[20:26] so what do you think how does this game mockup  make you feel do you think i've hit all the   elements and do you think it hits the atmosphere  that i'm going for and if you like the look of it
+
+## Chapter 25: Challenge Time
+[20:33] you can wish list the game now on steam i don't  have a release date or anything and everything   on there is placeholder but we'll get to that  eventually in a future video but until then
+[20:41] i've got a challenge for you create a game art  mockup if you're not working on a game already   i want you to create a singular level or screen  for a platforming game just have one character
+[20:51] one enemy and one item or pickup and try and  think about the game art act while you're doing   this what atmosphere are you trying to get across  how will you define clarity with your contrast in
+[21:00] your consistency and will there be a set theme or  perhaps a minimal or abstract look it's completely   up to you and feel free to work in any style you  want 2d pixel 3d just whatever floats your boat if
+[21:10] you share your finished entries on the discord  i'll share some in an upcoming video just like   i did with this challenge in this concept or  video i challenged you to come up with an idea
+
+## Chapter 26: Awesome Community Work
+[21:18] and bring it to life with some concept art let's  take a look bess took this little scissor rod   idea and turned it into a full model and i  designed and modeled their own character too
+[21:28] super cool lean post turned this sad looking  tree stump into a mini world inspired by   european castles and for vane made a nature spirit  inspired by ukrainian mythology bbs created this
+[21:39] mushroom-inspired game idea and lassi creates  a micro metroid-vanias for characters mcfluffy
+[21:45] created an unusual and charming shadow-like  character check out this ghost by just typical   me so nice green created this incredible mermaid  character with sketches references and a custom
+[21:56] palette and how about a dinosaur with a hat we got  some full scenes too well created this beautifully
+[22:01] lit statue in a lake and beetroot pole created a  full concept scene with excellent idea generation
+[22:07] referencing and exploration throughout the  whole process and last but certainly not least   aliokus created this incredible cave ruins artwork  i was super impressed with this and the thumbnail
+[22:18] designs each composition looks like it could  be turned into a final piece if you like this   video or found it helpful make sure you leave  a like and don't forget to subscribe to follow
+[22:26] me on my art and game dev journey thanks for  watching everyone i'll see you in the next video

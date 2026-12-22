@@ -1,0 +1,259 @@
+Title: Math for Game Programmers: Juicing Your Cameras With Math
+Playlist index: 20
+URL: https://www.youtube.com/watch?v=tu-Qe66AvtY
+Segments: 237
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Camera math overview
+[0:01] [Music]
+[0:05] okay I'm up next I'm gonna be talking about some camera math a little bit so
+[0:13] I'm titling this talk juicing your cameras with math and I've got some demos and I have a bajillion hotkeys
+[0:21] here so I need my cheat sheet here okay so we're gonna be talking about a couple things today one of them is the
+[0:30] ubiquitous camera shake we're going to talk about good ways of doing it bad ways of doing it things to never do differences in 2d and 3d and that sort
+[0:38] of thing we're gonna compare different kinds of shakes translational versus rotational shake we'll talk about whether you're using randomness or some
+[0:46] sort of coherent noise and we'll talk about what that means and the difference is like I said some 2d 3d distinctions we also talked a little bit about
+[0:55] smoothed camera motion right so here in this example the camera is kind of lazily following the player we'll talk about some of the specific maths behind
+[1:03] that and different ways to tweak it for a circumstantial benefit I'll mention parametric motion but I'm going to refer
+[1:11] you to a different talk since we have so little time in general with this talk I'm gonna be trying to go very quickly and give you like a shotgun smattering
+[1:20] of little seeds with just enough math and intuition for you to go off and do it yourself and I forgot to mention
+[1:26] before but there are some questions about with Kyllo slides we're gonna post all the slides for all the talks today
+[1:34] at essential math comm so I'll say that a couple times throughout the day but that's where all the slides are for this
+[1:42] and the previous 16 years of the math and physics tutorials of GDC I'll talk about some different kinds of averaging
+[1:51] in terms of this smooth motion including ace asymmetric asymptotic averaging just
+[1:59] because that sounds fun we'll talk about framing things and points of interest and points of focus and how do you manage different things like that and
+[2:08] how you sort of make everything feel soft and not too overt and then lastly my favorite talk topic
+[2:16] here is we're gonna talk about this what I call a Voronoi split-screen technique has anyone seen or played Lego Star Wars
+[2:24] multiplayer so it does this really cool thing with splitting the screen we're gonna look into how that works we're gonna look at how to do it we're gonna
+[2:32] get a couple different ways of doing it and then how to merge and feather those things too and then we're gonna sort of end with a tease in a challenge
+[2:40] okay so juice is the new black has anyone ever seen the art of screen shake or juice juice it or lose it talks on
+
+## Chapter 2: Implementing camera shake
+[2:50] YouTube so that's your homework is go watch those talks they're super short they're awesome you can see just in this example alone on both of them there's
+[2:58] like all kinds of crazy ass screen shake going on and that's one of the things that's been really happening a lot both in India and Triple A is finding ways to
+[3:07] add juiciness and crunchiness right to our games so that things feel solid and there are a lot of different components that go into that not the least of which
+[3:15] is audio and cetera but camera shake is one of those big things but as we start using these tools it's very easy to
+[3:23] misuse them right and make bad things happen so camera shake is a lot like salt right with none of it it's not very
+[3:32] interesting if you land really hard on the ground it doesn't feel hard if the camera doesn't do anything but if you do too much of it then it's just nodding
+[3:39] right so we want to have just right amount so my suggestion for handling
+[3:46] camera shake in general in your games if you're gonna do this is to have a separate variable internally which I'll call trauma right and anytime something
+[3:54] happens to you you'll add some trauma like wow that was really hard hit I'll add 0.5 trauma so I'm at 50% trauma or
+[4:02] maybe some small stress would add 10 or 20% and then it's constantly going down over time at some linear fixed rate so
+[4:10] every frame trauma - equals something that's time-based but the important part here is that first of all camera shake
+[4:18] is not going to be linearly proportional to trauma it's going to be trauma squared or trauma cubed which in the 0 to 1 range actually means it's going to be
+[4:26] curve that makes it go downward right it's like the beginning of a parabola so I want to talk about why this feels
+[4:33] right and so let me start by showing one of the demos here so these are a couple of quick little simple demos I hacked
+[4:41] together just to demonstrate these sorts of things okay so if you look on the left of the screen there's sort of a bar
+[4:49] of trauma and if I give a lot of trauma that's the orange bar right the amber bar and it just is constantly going down
+[4:56] over time and if I give myself like a little trauma three times boom boom boom it's additive and you'll notice that -
+[5:04] the next next to it and I'll hold it steady here for a second is the amount of camera shake which is the blue bar and so that's not linear right and so as
+[5:13] this goes up we get an exponential amount of screen shake for trauma there
+[5:20] are a couple reasons why this feels good first of all it's actually somewhat realistic if we think of a camera that's Jocelyn has to sort of reach stabilize
+[5:28] itself it's much like a spring and damper system right we're like the shocks on your car so it's like going to wobble back and forth and then kind of
+[5:37] converge back to nothing so that feels correct it's also nice because I can really feel the difference between if you can see the screen shake this is a
+[5:45] minor trauma and a moderate trauma right and a major trauma and it also means
+[5:52] that if I have several minor traumas in a row boom boom boom they have a more than linear effect on each other so it feels really significant of love wow I'm
+[6:00] really getting my ass kicked so it feels right because it's similar to real physics and it feels good because we can
+[6:09] really perceive the difference between escalating perceptions if we instead had
+[6:15] linear trauma like this where I just have them matched to each other you can
+[6:22] see that the heavy one shakes for a long time and then it seems to sort of stop very suddenly right and also the
+[6:29] difference between a moderate trauma and a heavy trauma doesn't feel that much different whereas when it's nonlinear we
+[6:38] can really feel a difference alright so there's also different kinds of camera shape right there's rotational
+[6:44] and translational by that I mean if I shake the screen here this is merely
+[6:53] translational see all I'm doing is jittering the camera around left and right up and down but whereas this is merely rotational trauma right
+[7:00] rotational shake which doesn't feel as good I would say but it's kind of interesting it keeps the player in focus and I would
+[7:09] say in this case the translational the moving side to side feels better but the combination of them it feels really good right especially if I've got a lot of
+[7:17] them feels pretty intense so the combination of both translational and rotational camera shake is generally
+[7:26] desirable but what if we're doing something in 3d so let's look at a 3d comparison so if I have a simple 3d game
+
+## Chapter 3: 2D vs 3D camera shake
+[7:36] and I can look around and it's this is first-person and if I do the same thing here I'm going to set a constant level
+[7:45] of trauma this is translational only meaning I'm just moving the camera back
+[7:53] and forth you can see and now it makes sense because of perspective the islands in the distance don't seem to move very
+[8:00] much right and in fact if I'm very close to the ground here this is moving quite spastically so that actually doesn't feel nearly as good whereas if I turn on
+[8:09] only rotational then it actually feels much better even if it's subtle so it turns out ironically that in 3d
+[8:17] rotational feels much better than translational and 2d translational feels better there's another big problem
+[8:24] though and this is a reason why we actually want to avoid ever using translational camera shake in 3d is
+[8:32] because it can put camera inside a wall you can see here I know if it's coming through on the on the monitor but half
+[8:39] of the frames here I'll make it extreme you know half of the frames the camera is actually getting displaced into the wall right and then we have all kinds of
+[8:48] problems that happen and if you've ever worked on a camera system in an engine you know half of the and your work is spent trying to keep it the damn thing out of the walls right so
+[8:56] that's one of the things we don't want to do if we turn off the translational and we just do rotational that our position is never changed so we don't
+[9:03] have to suffer from that so not only does that feel better sorry if I make anyone puke in this talk
+[9:10] yeah so actually in 3d ironically the rules are somewhat different that we don't want to use translational because
+[9:17] it feels weird and it could be very bad right whereas rotational actually feels
+[9:22] even nicer camera shaking vr so the
+[9:30] rules of VR are try to avoid force motion if you have to do force motion try to make it be slow if it has to be fast try to make it be predictable
+[9:39] camera shake is none of those things so
+[9:42] don't do this okay so how does this look
+
+## Chapter 4: Shake in VR and code
+[9:54] in code well it's pretty trivial we want to just get some random varying amount say from negative one to one and then
+[10:03] we'll say that in 2d for just messing with an angle right like this let's say we want to be willing to go up to ten
+[10:10] degrees and so we would say the amount of shake which is from zero to one times the 10 degrees so maybe moderate shake would only be up
+[10:18] to 5 degrees plus or minus right so this random negative 1 to 1 and we'll do that for an x and y offset as well so this is
+[10:26] the translational part as the x and y and then a rotational part on top of that that's it pretty simple and then we
+[10:33] take our camera and we add both the shake angle and the shake offset to our
+[10:40] camera and note that what we don't want to do is ruin our camera we don't actually want to move the camera we just want to sort of displace it from where
+[10:48] it is so it tends to be better to have the base camera remain pure and have a shaky camera that we're like taking
+[10:55] every frame clean from scratch take the base camera plus noise on top of it or plus shake in 3d this looks the same
+[11:03] obviously in 3d we have orientations that are more calm then these Euler angles or Tait Bryan angles of Yacht Patrol but actually that
+[11:11] turns out feeling really good maybe unsurprisingly to do your shake in 3d a rotational shake in Euler angles
+[11:20] partly because we're used to in shooters having the mouse control directly relate to these right if I move my mouse left
+[11:27] and right it's a yaw if I move it up and down it's a pitch and so I can tweak these how much y'all shake I want and how much pitch shake and how much roll
+[11:36] shake I want individually and that's actually the perfect way to tweak it and then we'll also do our translational the
+[11:44] same way there is a better way to do this and we'll show why and if you've ever heard me talk before I'm a big fan
+[11:52] of Perlin noise and so I'm gonna suggest we use something like Perlin noise or some smooth fractal noise instead of
+[11:59] just this random why do I think that so
+
+## Chapter 5: Perlin noise for motion
+[12:07] if I go back to this demo let me give some examples of why perla noises
+[12:15] superior so again here's my screen shake right and that's a fairly severe trauma there are a couple things that are
+[12:22] problematic first of all let's say I'm let me get to get some things moving so you can see what's happening so if I'm moving around
+[12:30] and I jump through the air and I'm falling in slow motion and I turn on the trauma that's what I would expect to see
+[12:38] in slow motion right and then when I hit the ground I read traumatize so if I'm
+[12:45] using just random this is what I get I'm hopping around I'm in slow motion
+[12:53] and I make noise and because it's random every frame it's effectively an infinite frequency regardless of how slow the
+[13:01] time is right and so if I have something that's more of an equation then I can execute that equation slower and now it
+[13:08] really feels like the camera is jerking around in real time so that's one significant advantage that
+[13:16] Perlin noise has excuse me
+[13:24] so another thing is that it just feels better and I don't know if you can be convinced of that with just a simple
+[13:30] test but if I do Perlin noise it feels
+[13:39] like it's coherent right that the camera is actually moving from left to right it's not just teleporting to a random place every frame and so it feels much
+[13:48] like a camera would actually feel it's also frame rate independent it does time scaling and generally feels great it
+[13:58] works automatically in slow motion if you're just passing down at current time or a delta time it just works it also has an adjustable frequency which is
+[14:06] really interesting if I again do my Perlin noise here if I slow it down
+[14:18] mm-hmm there we go so I can actually have and I'll just sustain the noise
+[14:25] here this is with the noise slowed down considerably and if I do this slow enough it can actually feel like say a
+[14:34] handheld camera effect all right so there's a lot of other uses for this other than just like spasming the screen
+[14:41] it's also more easily reproducible because it's just a function that you're plugging time into it's not something
+[14:49] that's random and you'll notice if you're gonna do this you'll generally want to make sure you're not using the same Perlin noise for all of them otherwise we're always gonna go down
+[14:56] when we go left and we're always gonna pitch when we off so those need to be different I always just do this by staggering the seeds the random seeds
+[15:04] into the noise function alright so a couple takeaways from that section camera shake is not proportional to
+[15:12] trauma and I would like to keep them separate and I like to have camera shake be exponential in 2d we like both translational and rotational and 3d we
+[15:20] want to avoid translational and shred very carefully in VR also prefer some
+[15:28] sort of noise formula to just random and by the way you want Perlin noise in your and in your math toolkit mentally anyway
+[15:35] because it's badass alright so next I'm gonna talk quickly about smooth motion and I'm gonna start hurrying through some of this so in this
+
+## Chapter 6: Asymptotic smoothing
+[15:43] case here I just have the camera locked to the players position so if I go down the player just kind of goes wherever he wants and the camera follows and if i
+[15:52] teleport back up to the top it just teleports right what I might want motion that's following the player more lazily
+[16:02] right and player motion can often be erratic or jerky especially if we have something like stairs where we're gonna
+[16:09] climb up and pop right so the camera feels really bad won't do that so one of the things we can do is turn on
+[16:15] asymptotic smoothness moving and I'll explain what that means in a second but basically this is the slow version of
+[16:23] that and this is where the camera just kind of lazily meanders its way eventually towards wherever the player is and so there's very little impact
+[16:32] from any high-frequency actions that the player takes right so as I'm falling down steps or climbing up steps you can
+[16:40] see the camera's not jerking it's totally fine with that I can of course do that on a tighter basis so it
+[16:45] converges more quickly like this mm-hmm or even quicker still and this is what
+[16:53] it turned up if you turn it up so fast that it converges almost instantly then it starts feeling like it's just
+[16:59] snapping all right so there's a really nice some really nice ways of doing this
+[17:08] using cubic splines and curves and that sort of thing there's a talk from this
+[17:14] tutorial from 2012 about interpolations and splines that I highly recommend if you want to take that approach but if you just want something working and
+[17:23] actually this works out quite well you can use this asymptotic averaging so from that talk they through this formula up on the screen and I want to talk
+[17:30] about that so the formulas X plus equals target minus x times 10% or I rewrote it
+[17:40] a different way this 90 times X plus 10 % times target what does that mean same thing just written twice on the
+[17:48] left I would express it as each frame we take a 90/10 blend of ourselves and of what we'd like to be or on the right
+[17:56] it's maybe more than two ative to say each frame we get 10% closer to our target okay so let's say we have blue
+[18:05] and then I average in green and this is a 50% asymptotic average and then I take whatever that is and I average in yellow
+[18:12] so now as I average in another color the all the previous colors get diminished in their effect right and so the latest
+[18:19] thing has the most importance so each color sort of pushes the rest of them down and so it's asymptotic in the sense
+[18:27] that I'm never quite reaching my goal if I had say a position or something else
+[18:34] that's following this then it's going to feel asymptotic right and if you think about it is if I take move half the
+[18:41] distance between here in the chair and then I move half the distance between here in the chair and half the distance and half the distance I'll never reach the chair but I'll effectively reach it
+[18:50] in a kind of a nice smooth landing infinitely smooth actually so how fast that works on the weight I recommend
+[18:57] toying around with these types of weights for 1% new and 99% old is that really slow one I had 10% is reasonably
+[19:07] fast and 50% every frame where each frame my clothes has to have the distance is quite fast so and it's
+[19:16] called asymptotic because it's never quite arrives but there's nothing that says much like Kyle was saying in terms of we want to take start with something
+[19:25] realistic but then tweak it for feel that we have to treat horizontal and vertical motion the same so for example we could say that there's a rule that
+[19:34] it's going to follow me left and right but it's only going to follow me vertically once I actually land on something so now the camera doesn't
+[19:41] follow me when I jump it only follows me when I'm landing and so as I'm going across this the camera doesn't perturb
+[19:49] at all as I go across those jumps I could also make it more lazy going up
+[19:58] than it is going down and I can make any sort of hybrid mix of those things as I want right so I could say the camera is going to quickly converge on me when
+[20:06] it's coming up to me or perhaps that the camera it's most important for it to converge follow me very quickly when I'm
+[20:13] going down and it will do that immediately as soon as I'm falling downward it has a tight ass mitotic average so really try to hold on to me
+[20:24] so we don't have to treat upward and downward movement the same we don't have to treat horizontal vertical movement the same if we're using a spec Tata carriages or anything else we can tweak
+[20:32] each of those for those cases and that's where we start really getting the feel for this plus those weights can be non-constant one last fix this doesn't
+[20:42] time scale well it's also a frame rate dependent we can hacker on it by multiplying by time scale so effectively
+[20:49] if we're gonna be moving 0.1 every frame this would be more like moving point one
+[20:56] of the way every second and we're just moving a fraction event this is actually a linear approximation which is much like it's going to have a little bit of
+[21:05] air to it much like a numerical integration will have air to it when you're in a jumping curve when you're sort of accumulating your movement from
+[21:13] frame to frame but it's quite good enough okay so we've got now this other toolkit is just move yourself a little
+
+## Chapter 7: Framing and focus
+[21:21] bit closer towards the thing you want to reframe okay so in terms of framing and
+[21:29] attention I'm going to talk about this briefly I'm not going to go into it too much in the demo because I want to get
+[21:36] to the Voronoi regions stuff so what's at the epicenter of our attention generally the player right that may not always be what we're looking at at this
+[21:44] on the screen but it's always going to be present and it's important for us to know where the player is so it's at least worth saying that you never want
+[21:52] to not be able to see the player right at least if you're controlling her so there might be different things we
+[22:02] want the camera to look at and highlight and I'll call points of focus there those things that demand high attention
+[22:10] right so a primary point for point of focus like the player should never ever go out of view all right unless perhaps
+[22:17] during a cutscene or something like that which is not what we're talking about a secondary but still important import a point of focus like say the enemy that
+[22:25] I'm locked on to shouldn't go out of the screen if possible right if I can frame both me and my target let's do that
+[22:34] but given if push comes to shove keep me on screen if you have to kick him off screen we might also have points of
+[22:42] interest and this is where we start getting some really nice subtlety that we can put into the system and those are things where we'd like them to be in the screen if possible but we don't want to
+[22:50] upset anyone and so that can cause a little bias that we can put in to make
+[22:57] the camera kind of focus slightly to the left so that we can bring something into view right if we have some piece of
+[23:06] treasure that's just off screen if we could have the camera just kind of dip down a little bit to show you oh by the way there's some treasure here and we
+[23:14] can pull you your attention towards something that's on screen just by directing the camera towards it subtly or just allow you to see something that
+[23:22] you might not have seen if you just ran past it and that's really really interesting from a game design standpoint because without the player even knowing what you're doing you can
+[23:30] easily draw our attention to enemies on the screen or loot right if you come in the room the camera can sort of go to the right and they'll pick the right
+[23:39] fork right it's kind of like a magician's force you can also highlight buttons levers secret doors I mean how
+[23:47] cool is that that you're walking down the hall and the camera just kind of does something you're like whoa what was that I felt something there's something here so it can be quite subtle if you
+[23:55] want to be traps you can give just the subtlest hint of oh wait there's something here to look for or even explicit markers left by a level designer they say this is there's a
+[24:03] statue in the middle and I want the players to take notice of it or even a procedural generation system could identify something as this is an
+[24:11] important bottleneck or this is an important piece of metadata like the the center of the org base and I want to make sure
+[24:18] that the player sort of catches it the important thing here is to feather these influences and so by feathering I mean
+[24:27] if I'm walking along and I don't have a demo to show this but if I'm walking along and then suddenly the camera goes down and then it comes back up it feels
+[24:35] very heavy-handed and it feels jerky right so generally we want to say well for everything that we kind of would like to show which are these points of
+[24:43] interest how close are they to us we have some threshold right and we say hey if it's more than 10 tiles away I'm not
+[24:52] interested in it that's like too far off screen but we might have some inner threshold like five tiles away to say well hey we're we're getting interested
+[25:00] in there and so between five and ten tiles away we're going to sort of smoothly ramp up our level of interest in that thing so something is you know
+[25:08] say 9 tiles away it might have be only 20% interesting to us and if we have
+[25:16] each point of interest has its own sense of importance then we can just simply multiply its closeness by its importance
+[25:23] to get a sense of weight and then we can add up all the points of interest and do a weighted average divided by the total sum of the weights to sort of see where
+[25:33] we want to be pulled in aggregate okay the big problem here is when we have
+
+## Chapter 8: Voronoi split-screen
+[25:41] multiple primary focus points right and gauntlet is a typical example this where we've got four players and we have to have them all on the screen and it's
+[25:49] co-op so how do we handle that there's some really bad ways one we could say the screen can't advance so the player
+[25:57] the warrior who's often getting a drink is keeping everyone back the screen can't move we could say the players can move off screen that's a terrible idea right because then you don't know where
+[26:05] you are we could say plays could die if they're forced off screen that can be kind of dickish but in a in a competitive game maybe that could be
+[26:14] cool a strategic thing we could teleport you back up to the group which is probably what we'd do if you'd we killed you all so we could have you drag the screen so the player that's pushing on
+[26:22] the edge of the screen would sort of drag the other player with him we can try to zoom out to encompass any everyone but all of these things have
+[26:29] flaws and they're all intrusive into our gameplay lastly we could split the screen right which is actually the only thing we can do frankly that isn't an intrusive
+[26:37] method let's split screen sucks because we're sharing the screen real estate
+[26:45] right and what's really sucky about that is in a co-op game 95% of time all the players are together and now we're
+[26:52] paying for 75% squeals screen real estate waste so what can be done about that so we have this lastly this Voronoi
+[27:02] split screen cameras and I'm going to go probably two minutes long I apologize and the idea is like this Star Wars
+[27:10] thing we can split the screen but only when necessary so the way that looks is
+[27:18] let's say I have a player here and the player can move around this world and then I add another player into it and
+[27:27] the player can move around the world right and that's no problem but if I actually look at the the way this would
+[27:35] look in the dynamic split-screen is that the player is when they're together are going to share a screen like this and as I move apart from the player it's going
+[27:43] to split the screen dynamically and the orientation of the split is always oriented so that as I go towards the player as I go towards the split I know
+[27:51] I'm going towards the other player alright so how does that work so we effectively figure out a screen
+[28:00] size directive how big is a the view area that we want at the zoom depth that our artists want they'll yell at us if we zoom out and we figure out if we can
+[28:08] fit in it great if we can't comfortably fit in it no problem we're going to split the screen and so we can figure out a halfway point along the line
+[28:15] between us and make it perpendicular to that point so here's the line between us and then we make perpendicular to it and
+[28:23] that's going to be the splitting edge and then we can effectively move the screens apart from each other
+[28:30] and so now we have player a gets his own screen that's kind of more centered around him and player B gets his own
+[28:37] screen and they're just shoved away from each other and then we Composite those two screens using a stencil and into one screen so we can
+[28:46] sort of see each other across the split but you'll notice a and B are not centered in their regions which is kind of annoying so we could then do something where we recenter the players
+[28:53] in their regions and then your direction towards the edge is still the direction towards the other player and it's really
+[29:03] important that we have feathering when we make these transitions between the split screen and the regular screen because actually this is what it looks
+[29:10] like here's me with the split screens and as soon as I come within range it's going to make this awful snap right
+[29:18] because it's going from a camera that's centered around the both of us to Tusa cameras that are centered around each of us so if I instead again use feathering
+[29:25] to sort of start easing so each view starts merging towards the combined view so that once they get close enough then
+[29:33] they're going to be the same they can line up this is actually quite easy to do and I recommend that you grab the
+[29:41] slides later and I have some instructions in here on how to do them but effectively you're gonna break the world into these Voronoi regions and
+[29:48] then you're gonna constrain that to the local area around the player the players which is this neighborhood down here in
+[29:55] the left and then you're going to use that as sort of the relative Division of the screen above so if we're really far
+[30:02] apart in the world then in the map above we're gonna be using that same shape that was cutting below and then lastly
+[30:10] you can do this and I'm not sure if other games other than Lego Star Wars have done this but so far I haven't seen
+[30:18] any games do this where you have three or more players so it actually works quite brilliantly you can just move towards the screen and then these two
+[30:27] players are sharing a screen and these two players can move towards each other and they're sharing a screen and if we
+[30:37] do something like this the screens will kind of divide and
+[30:44] balance Howard they need to and you'll notice as a runs across the world and he runs past B he joins with B and
+[30:52] separates from B he joins with D and separates from D he joins with seen separates from C all right so that's all
+[31:01] the time I have the slides do have the full information about how to create construct these regions and it's the same technique where you're just stitching together four different points
+[31:10] of view based on your relationship to each other in the world and that becomes your screen relative to each other all
+[31:18] right thank you very much
+[31:20] [Applause]

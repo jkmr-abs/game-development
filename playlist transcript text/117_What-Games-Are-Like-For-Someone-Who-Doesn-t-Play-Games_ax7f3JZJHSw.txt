@@ -1,0 +1,190 @@
+Title: What Games Are Like For Someone Who Doesn't Play Games
+Playlist index: 117
+URL: https://www.youtube.com/watch?v=ax7f3JZJHSw
+Segments: 154
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: The experiment begins
+[0:03] Last year, the lady I live with, also known as my wife, asked if she could try out one of the games I’d been playing.
+[0:09] She described it as the one with the cute little ghost guy, and after scrolling through my entire library, I realized she was talking about Hollow Knight.
+[0:17] Given the fact that her experience with videogames at that point consisted of the occasional race in Mario Kart and a smattering of Crash Bandicoot levels from when she was a kid, I knew with fair confidence that her playing Hollow Knight would go terribly.
+[0:28] So, obviously I booted it up and set her into the world of Hallownest.
+[0:33] As she played, every moment, regardless of how seemingly insignificant, had a strange sort of intensity.
+[0:39] For example, in the tutorial there are a set of platforms that the player needs to jump across.
+[0:45] The only penalty for falling is a little bit of time, and on my first playthrough I breezed past it and immediately forgot about it. For her, it was intense beyond belief.
+[0:53] She wasn’t sure what the penalty for falling would be, and she didn’t have a full grasp on how to adjust her jump height and distance.
+[1:00] Each successful jump felt like a triumph, and after landing, she’d look out at the next platform, searching for the nerve to jump again.
+[1:07] Watching her work through this early section got me thinking a lot about the language of
+[1:14] video games, and just how much a person’s level of video game literacy affects their experience with any given title.
+[1:20] I can’t really think of a time in my life where I wasn’t interested in games, and because of that, there are certain aspects about them that are almost instinctual to
+
+## Chapter 2: Understanding game language
+[1:28] me now, and that is because a lot of games use the same ideas and vocabulary in order to get information across to players as quickly as possible.
+[1:35] It’s why the color red is almost always associated with health, why the A button or its equivalent is typically the command to jump , and why platformers, more often than not, move from left to right.
+[1:46] At this point, I’ve played enough games where after five minutes of playing one, I almost always know what to expect, no matter the kind of game, but that inherent understanding
+[1:55] of how games work and what to expect from them doesn’t exist for the lady I live with because she hasn’t spent the time learning those things.
+[2:03] This made me wonder how people learn the basics of video games, so I decided to run an informal
+[2:09] experiment where I’d have her play a handful of titles and see how she approached figuring each of them out in the hopes of getting a better understanding of how people learn the language of video games.
+[2:18] In an effort to not influence how she approached any given title, I didn’t give her any advice or instructions; I just watched, silently judging.
+[2:26] I had her play through the early sections of 9 games: Super Mario Brothers, Shovel Knight, Celeste, Portal, DOOM, Skyrim, The Last of Us, Uncharted 2, and so that I could really test the strength of our marriage, Dark Souls.
+[2:38] I picked these titles because a) I felt they would be a solid sampling of three major types of games that being 2D platformers, 3D platformers, and first-person shooters/adventures, while
+[2:49] also offering a diverse spread of genres and gameplay mechanics and b) I like them. This is how it went.
+
+## Chapter 3: Controller navigation hurdles
+[3:01] Just kidding, we’re still good.
+[3:07] With each game, I noticed that there were a vast amount of seemingly basic functions and mechanics that she either didn’t fully grasp or know existed.
+[3:15] This first came up with Mario 1-1.
+[3:17] She figured out the jump easily enough, but never realized she had the ability to dash, making her time with the level painfully hard to watch.
+[3:24] There are no in-game instructions on how to dash or do anything else really, so players will only learn about it if they read the instruction manual, figure it out through experimentation, or have another person tell them how it works.
+[3:35] As she didn’t even know it was something she could do, she never figured it out.
+[3:38] For me it has become second nature to try to sprint in games, whether or not I know its an option.
+[3:43] I just assume it will be and guess it is probably the B button or its equivalent, but I only make that assumption because of years of being conditioned to make it.
+[3:51] Figuring out the controls for all of the games, whether they were explicitly explained or implicitly taught through level design, was a challenge for her.
+[3:58] Part of this stems from her not being all that comfortable with a controller.
+[4:02] Anytime a game asked for her to press a certain button, she’d look down at it to search for that button. One of the most instances of this came up while playing The Last of Us.
+[4:11] Early on there is a prompt on the screen to press L3, which she could not find on the controller as there is no button labeled L3.
+[4:17] She noticed it was shaped like a circle, so she guessed it might be one of the joysticks.
+[4:21] However, she didn’t know that it meant to press down on it, so she just sort of moved back and forth until eventually figuring it out.
+[4:28] I’ve certainly played games that do a better job of illustrating how L3 and R3 work, but it is interesting that there is pretty much a hidden button on most controllers that new players will have no reason to know exists.
+[4:38] I know that figuring out a game’s controls sounds easy, but she essentially had to not only memorize which buttons did what, but also which buttons were where, adding another layer of things to keep track of and making the process a little bit more overwhelming.
+
+## Chapter 4: Information overload
+[4:51] She typically faired better with games that didn’t give too much information to remember.
+[4:56] With Dark Souls, reading 15 or so messages laying out the controls, she mentioned that it was way too much to remember in such a short span of time.
+[5:03] A lot of the things she learned, most notably the lock-on feature, she forgot by the time they would actually be useful.
+[5:09] On the other side of things, with Shovel Knight she struggled to get through a few of the early sections because she didn’t understand the full scope of her abilities or how to
+[5:16] use them, but once she did start to figure them out through pressing every button she could, she ended up remembering them better because she witnessed first hand how useful
+[5:24] they could be.
+[5:30] Most of the games I had her play were with a controller, but I did want her to have some experience with a mouse and keyboard, so I had her try a few games with a first-person perspective.
+
+## Chapter 5: Keyboard vs controller
+[5:38] I figured Portal would be the best place to start as it doesn’t call for quick reflexes, and it gives players time to figure things out.
+[5:44] Using the keyboard actually proved to be easier for her than the controller as she uses a keyboard every day and knows where everything is.
+[5:50] However, if you’ve been paying attention to the footage, you’ve probably noticed that she isn’t looking around at all, and that is because she didn’t realize she was supposed to use the mouse.
+[6:09] In fairness, the instructions at the start explain how to move and how to pick things up, but they do assume that players will just know to use the mouse to look around.
+[6:17] As she doesn’t spend her free time watching me play games on PC: why would she?
+[6:22] I know that a lot of these little issues she ran into in regards to controls and mechanics all seem easy to overcome, and in some ways they are, but they do still act as small barriers to entry for new players.
+[6:34] Even when games have detailed explanations for things, it isn’t uncommon for people to skip over it accidentally or on purpose because they don’t feel like reading a bunch of stuff when they just want to beat the shit out of something.
+[6:46] A lot of titles seem to assume that players will have at least some familiarity with controls, so some of the more simple explanations are kind of just left out.
+[6:54] And I think the way most people end up learning this basic things that they won’t figure out with out searching on their own is through other people.
+
+## Chapter 6: Learning through others
+[7:01] For example, I don’t remember how I learned to sprint in Super Mario Brothers, but there
+[7:07] is a pretty decent chance that my brother told me how to do it, and that one of his friends had told him and so on and so on.
+[7:14] Furthermore, the only reason I understand half of the things I do in Dark Souls is because I’ve scoured wikis and message boards on how to git gud.
+[7:22] Video games are best when they are a communal experience, and a big part of that stems from the sharing of knowledge.
+[7:29] Obviously, someone being a backseat gamer can get annoying if they explain how to do everything, but getting assistance when it’s needed most can make a game far more enjoyable.
+[7:37] It bridges the gap between what games expect players to already know and what they actually know.
+[7:42] Most of the frustration that the lady I live with had while playing boiled down to not being able to figure things out that she didn’t know existed, which is something that would have been solved had I not just been a silent observer.
+[7:52] Given that I was though, she found herself continuing to have problems, and one of those is summed up best by her most frequently asked question:
+[8:01] When it came to the 2D platformers, navigating wasn’t especially difficult for her.
+
+## Chapter 7: Navigating 2D and 3D
+[8:07] Because the options were limited, it was pretty easy for here to figure out that she needed to go right and sometimes up.
+[8:12] Celeste and Shovel Knight do have a few optional rooms players can go in, but for the most part, whenever she entered one, she could tell it wasn’t the path she wanted to take.
+[8:20] Although Shovel Knight does have a side room in the tutorial that heads to the right and seems like the main path despite not being it, and there was a fair amount of disappointment she realized she did all that work for nothing.
+[8:29] Lady Buten: "Are you fucking kidding me?!" However, for all of the 3D games, navigating proved far more difficult.
+[8:37] She spent a lot of time wrestling with the camera in third person games, and she wasn’t all that great at moving and looking around at the same time in first person ones.
+[8:45] Due to her not moving the camera around a ton, she didn’t always get a great sense of her surroundings, so she struggled with figuring out where she was and where to go.
+[8:54] Like, in Skyrim she missed the jump from the tower to the house during the tutorial, and it took awhile for her to realize that she had fallen back to the spot where she started.
+[9:02] Also, because she wasn’t good at focusing her camera, she didn’t realize she was supposed to be following Hadvar, so she was sort of just strolling along, trying to get out of the city in her own way.
+[9:11] Once she did follow him and got into a building, she was more interested in picking up everything she saw instead of moving forward, which actually is fair and how most people I know play Skyrim.
+[9:21] Either way, she wasn’t fully sure where to go.
+
+## Chapter 8: Missing on-screen clues
+[9:23] Interestingly, after she finished the tutorial, I brought up the footage and showed her the compass at the top of the screen, and she said that she hadn’t noticed while playing as she was mostly just focused on what was directly in front of her.
+[9:34] The same thing happened with Doom’s compass and even the health bars of enemies and Bosses in Dark Souls.
+[9:39] She typically noticed waypoints on the screen when they showed up, but as she didn’t know what they were for, so she just sort of ignored them.
+[9:54] Another thing that confused her was when progression in a level wasn’t entirely linear, Like with Dark Souls, she got confused when level looped back around on itself, and she made the assumption that she had messed up and gone the wrong way.
+[10:06] Most of the games she had played before Dark Souls had typical progression, so finding herself back near where she started felt odd.
+[10:12] Even the 3D games that seem like they’d be more straightforward had a few things that ended up being a confusing for her..
+[10:17] For example, with Uncharted 2, what a player can climb is indicated by being colored yellow, but that wasn’t obvious to her, so she constantly tried to climb on things that just looked like something she could climb.
+[10:27] She constantly questioned why she was taking the longer, more roundabout path, when there were perfectly good handholds right above. A similar issue with signalling happened with The Last of Us as well.
+[10:36] There is a part where the player has to run through the city to escape, and a gas station explodes causing street lamps and other things to block the road ahead.
+[10:43] My wife noticed a little gap on the sidewalk that was untouched by fire, so she kept trying to run through that, but every time she did, the infected came and killed her.
+
+## Chapter 9: Realistic design barriers
+[10:51] This made her think that the issue wasn’t with it being the wrong way to go, but rather with just not being fast enough, so she kept trying that same path over and over before finally finding the right way.
+[11:01] With game design, there is often a battle between having a level look realistic and making it easy to navigate.
+[11:07] In this example, Naughty Dog tried to make the city feel more natural by not having every path be physically blocked off, and while more experienced players would most likely
+[11:15] see the explosion and assume they should go a different way, the game falls short on helping players who don’t understand what they are supposed to.
+[11:23] By having the signal be the explosion, but the consequence be an attack by the infected, she got the wrong idea of what she needed to do.
+[11:28] And this sort of thing ended up happening to her a fair amount throughout this process, even with things that had nothing to do with where to go.
+[11:35] Sometimes she interpreted the information the game was giving her in the wrong way, and she found herself...
+[11:44] The idea that some games teach players how to play simply through gameplay and level design is a pretty common talking point in the video game community.
+[11:51] I am a firm believer that a lot of titles do this well, and watching her play reaffirmed that thought.
+
+## Chapter 10: Learning through gameplay
+[11:56] For example, with DOOM, her initial instinct was to stay as far away from enemies as possible because she didn’t feel all that comfortable with the controls of a first-person shooter.
+[12:04] However, once she came across enemies who threw fireballs at her from a distance that did way more damage than anything she could do from the same range, she started to realize
+[12:11] that her best bet was to get close to enemies and either beat the crap out of them or use the shotgun.
+[12:16] Ultimately, DOOM is meant to be played this way; the glory kill system and the handful of weapons that are powerful at close range are included to push a fast-paced action-packed
+[12:25] fighting style, and having one of the first rooms be extremely difficult to beat without playing this way, sets the expectation for the rest of the game.
+[12:32] It took her a fair bit of banging her head against the wall to get past this room, but once she did, she was better at the core mechanics of the game than when she started.
+[12:41] What I found even more interesting than when she learned the right lessons of how to play a game through gameplay was when she learned the wrong ones. The first instance of this that I noticed happened while playing Mario 1-1.
+[12:50] At the beginning of the level there is a question mark box with a Mushroom in it. She had some familiarity with the Mario franchise so she knew that mushrooms were good to get.
+
+## Chapter 11: Learning the wrong lessons
+[12:58] However, after hitting the box, she jumped into a different block, causing the mushroom to change directions and go off the left side of the screen, out of reach.
+[13:06] She didn’t register that she had caused the mushroom to change directions, leading her to the assumption that mushrooms would always end up going to the left.
+[13:13] When she got to another block that she suspected held a mushroom, she hit it and immediately moved to the left to grab it before it went off screen, and...well.
+[13:23] This was a far less intrusive lesson to get wrong than the ones that came up while she played Celeste and Shovel Knight.
+[13:29] The tutorial of Celeste is a pretty simple stage that ends with the player learning how to dash, which is arguably the most important and useful mechanic in the game.
+[13:37] The lady I live with interpreted the prompt to mean that the only way to dash was by doing it at an upward angle, pretty much crippling her ability to do screens effectively until
+[13:45] after 15 minutes or so when she is accidentally dashed horizontally and realized her moveset was wider than she thought.. With Shovel Knight early on she died from hitting this bubble.
+[13:54] A bag of gold popped out and hovered near it.
+[13:56] On her next time through, she jumped on the bubble and the bag at the same time, and assumed that both things had damaged her, causing her to think that the bags of gold were an enemy of some sort.
+[14:05] So when she came across them after, she would either try to attack them or just actively avoid them.
+[14:10] As she wasn’t paying terribly close attention to the HUD, she never realized what they actually did.
+
+## Chapter 12: Real world logic vs game logic
+[14:14] I'm not saying that these things are the faults of the game developers, but it is interesting how easily information on screen can be misunderstood.
+[14:21] These sort of things can happen to players of all skill levels, but given her lack of experience, she didn’t have much else to go on to challenge the lessons she thought she had learned.
+[14:30] I found the disconnect between how she thought games worked and how they actually worked to be pretty interesting, and as I focused more on those differences, I started to notice a sort of trend with every title she played.
+[14:41] That being: When most people talk about what any video game is like, there is often a greater focus
+[14:50] on the general actions players can do rather than the limitations that make it possible for the game to function.
+[14:55] For example, Mass Effect could be described as a roleplaying game where, among other things, players get the opportunity to talk to and form relationships with various characters across the universe.
+[15:04] People who play a lot of games, will most likely go in understanding that this actually means players will be able to form relationships with a predetermined cast of characters by choosing responses from a set of limited dialogue options.
+[15:16] As it turns out, this formula makes for a really great series, but there is a gap between what a game sounds like and what it actually looks like.
+[15:24] And I think for people who don’t end up playing a lot of games but have to suffer through listening to their friends or partners talk about them, they get a warped perception
+[15:32] about what players can do in a title because they don’t understand or know the systems that games use in order to give these grand sounding experiences.
+[15:40] Where I know to apply this sort of video game logic to any title I play, I found that the lady I live with was more likely to apply real world logic.
+
+## Chapter 13: Game limitations and frustration
+[15:47] Like, in the DOOM tutorial there is a Gore Nest that the player needs to destroy.
+[15:51] A waypoint marker shows up on it, which when I first played I knew meant I needed to go up to it, and most likely hit a button prompt.
+[15:58] When my wife played, she didn’t know what the marker meant so her initial instinct wasn’t to walk right up to it.
+[16:03] Instead, she noticed while messing around that the red barrels exploded, so she had the idea to try to push one of the barrels towards the Nest to blow it up, and this is
+[16:10] objectively more interesting than just pressing a button to destroy it, but of course, it didn’t work.
+[16:16] Throughout the various games she played, a pretty common question she asked was “Why can’t I do it this way?” And my response was “because?”
+[16:23] The deeper answer is that limations exist in games because there are only so many potential inputs a title can have, meaning there are a finite number of ways a player can interact with things.
+[16:33] Also, if developers tried to program in every possible way a player might think about interacting with something, games would just never come out. I am used to these limitations.
+[16:42] I actually appreciate them in a lot of instances. However for her, she got frustrated when the ideas she came up with didn’t work.
+[16:49] Like while scaling the train in Uncharted 2, she reached a point where she wanted to swing from a pipe and through a window, so when she found out she had to follow the predetermined
+[16:57] path that didn’t take much more than pressing left, she felt disappointed because, yeah, her idea was way cooler.
+[17:02] In Skyrim, as Alduin began attacking the city, she found a spot in a house and figured she’d just wait it out until he left.
+[17:09] But due to the scripted nature of this part of the game, that plan didn’t work, forcing her to follow the path the game wanted her to follow.
+[17:16] In turn, this took away all of the tension of this section because she knew she could take as long as she wanted and nothing bad would happen.
+[17:28] Her expectations for what she thought she could do in each game were always different than the reality of it, and I think as she realized that games were more simple than she had first assumed, some of the intrigue about them faded.
+
+## Chapter 14: The reward of overcoming struggle
+[17:44] For the lady I live, the thing she hated more than anything else about this experiment was having to replay sections of a level over and over again after dying.
+[17:51] Had I not told her to keep trying on a handful of the games, she would have stopped far sooner because it was understandably frustrating.
+[17:58] With that said, when she did stick with games that frustrated her and ended up beating the parts that she struggled with, it was exhilarating for her.
+[18:05] I think this tradeoff of dealing with frustration so that the excitement of beating something is all that much sweeter, is one that people who play a lot of games not only understand, but look for.
+[18:15] However, trying to pitch to her that she should spend her free time doing something that actively frustrates her so that the few moments where she succeeds feel glorious is a bit of a hard pitch.
+[18:25] This little test has me questioning how I became interested in video games in the first place. I don’t remember how they became such a big part of life.
+[18:31] I don’t know how I got to the point where I could look at a compass at the top of a screen and know what to expect from every marker without looking them up; I don’t
+[18:38] know how I first learned about stamina bars and the various ways to make sure I don’t run out of energy; I don’t know how I became, I guess, fluent in the language of video games.
+[18:48] I am just glad that I learned the basics when I was young enough to not care about spending hours on one level.
+
+## Chapter 15: Conclusion
+[18:53] For a better understanding of how inexperienced players approach video games, I’d need to run a much wider and more complex study that is tests in a more robust way than just sitting
+[19:01] down to watch my wife play video games a few times, but it was interesting to me to compare how wildly different my approach to games is to her.s And while I definitely don’t
+[19:10] have enough definitive information to make any sort of legitimate conclusion about how inexperienced players approach games, I do want to say this: In a similar way to how
+[19:18] it is harder to learn a language as an adult, it’s harder to get into video games after a lifetime of not playing them, and that seems to have less to do with interest and more to do with struggling to get over the barriers that exist for new players.
+[19:30] If you don’t know how to read, why would you pick up a book?
+[19:33] What I’m getting at is if someone you know who doesn’t play games expresses interest in trying one, don’t force them to run an experiment where you give no guidance and mostly just watch them struggle with something that they never learned how to do.
+[19:45] Teach them how to read instead.
+[19:48] (relationship banter)

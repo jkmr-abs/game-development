@@ -1,0 +1,75 @@
+Title: Painting with Krita - The Game Asset Workflow
+Playlist index: 56
+URL: https://www.youtube.com/watch?v=JCCWrLVu5VU
+Segments: 55
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction and brush setup
+[0:00] In the past 2 videos, we have taken a look at a wide variety of tools that Krita offers to make art.
+[0:06] This demonstration will show you how much you can really achieve with these, and how they can be combined to create appealing 2-D game assets.
+
+## Chapter 2: Concept and research phase
+[0:15] Before I started drawing this character, I modified one of the existing brushes to get a completely opaque tool, like Photoshop’s default round brush.
+[0:23] To create it, I selected the predefined pen-like tool and set the fade values to 1 in the brush tip category.
+[0:31] Then, I unchecked the “Enable Pen Settings” in the Opacity and Flow windows.
+[0:36] This kind of brush allows you to control the sharpness of your silhouettes really well.
+[0:44] Regardless of the software we are using, the design process is more or less always the same: we first have to think about what we are going to create, and then look for reference images to guide us while painting.
+[0:56] The character I’ve decided to create here is the hero of a game called Dungeon Master. He is a young and agile fighter, both pretty confident and mischievous.
+[1:06] Based on his personality, I imagined a character with a round and expressive face, with long hair and thin, fabric-made clothing.
+[1:15] He carries a short sword, which he sheathes behind his pants, under a cape.
+[1:20] Some marks on his face as well as a jewel embedded in his forehead indicate that he has magic abilities. Here are the references I chose.
+[1:28] As you can see, I took some notes on them. I carefully looked at and explored some of those pictures before drawing.
+[1:35] This kind of work allows us to enrich our mental library and our knowledge of different materials, shapes, etc.
+[1:42] Thanks to this initial work, I have an idea of the colors and clothing style I can go for. The next step is to sketch our asset.
+
+## Chapter 3: Sketching and refinement
+[1:47] In order to have a very responsive feel while drawing, I deactivate the stabilizer at that point in Krita.
+[1:53] We will have to ink our asset to clean it up later.
+[1:57] So I prefer to deactivate the option, get slightly messy lines, and enjoy a really fluid drawing feel while sketching.
+[2:05] Do not hesitate to use selections, as well as the free transform tool on top of the brush and the eraser.
+[2:11] Those tools allow you to quickly modify the proportions of your sprites or to move bits around. You can hold the V key down and click and drag to move your selection around.
+[2:21] Finally, you can duplicate a selection using the Ctrl J key combination. Don’t stop with the first sketch.
+[2:30] A good designer will at least duplicate his drawing a few times to create a few variations. Making multiple sketches forces us to stimulate our imagination.
+[2:39] Our first idea will likely be a bit cliché, or simply very far from what we can achieve with some more work.
+[2:46] Think about it: we always have to warm up before we can really stress our muscles.
+[2:50] Well, it’s kind of the same with our brain: our imagination needs some time to warm up and express itself fully.
+[2:58] The next step is not the funniest, but it’s important nonetheless: inking. Inking doesn’t consist of simply going over the outline of our character.
+
+## Chapter 4: Inking the character
+[3:08] It is not only about cleaning up the drawing. It affects the direction that the final asset will take.
+[3:14] The thickness of our stroke can influence the personality of our character. Also, our sketches are often messy.
+[3:21] Because of that, we have to choose where and how to draw our outlines exactly. Should we put our strokes towards the center of the shapes, thus make them thinner?
+[3:31] Or on the outside instead? Taking the right decisions requires a bit of thinking.
+[3:38] You can trace the contours of your sprites all at once, on a single layer. That is how comic artists and Mangakas proceed.
+[3:46] In order to keep an optimal control on my sprites, I generally trace each part on a separate layer.
+[3:53] This approach allows me to animate the character later thanks to the cutout technique. My character also has to work without contours.
+[4:00] Thus, the silhouette of each body part has to be precise, as there won’t be any strokes on top of it to hide the imperfections.
+[4:10] Once I have drawn each shape in black, here’s how I fill them: I check that the alpha lock mode is inactive, and that the fill tool is set up to expand the fill.
+
+## Chapter 5: Base coloring techniques
+[4:20] I also activate the option to only affect the selected layer. Then, I pick each layer using the R key, and click in the middle of the shape to fill it.
+[4:30] Once I took care of all of the layers, I activates the alpha lock mode, and I go back to each and every body part to fill it with the color I want.
+[4:40] That way I can give each part a base color.
+
+## Chapter 6: Lighting and rendering
+[4:45] Once we got past that repetitive step, we can move onto the best part of the job: painting in itself.
+[4:51] In order to establish my color palette, I use the hue shifting technique in combination with local colors, which we talked about in the tutorials dedicated to colors.
+[5:01] Before we brush in the shadows, we are going to choose the direction of our direct light.
+[5:06] In many 2-D games, the convention is to have a light that comes from the top, and a bit from the left.
+[5:12] This invites the viewer’s eyes to move from top to bottom and from left to right, thus to look at a character’s face first, for example.
+[5:20] You can represent the direction of the light on your canvas using an arrow to avoid forgetting it. An explanation of light and shadows is beyond the scope of this tutorial.
+[5:30] However, because we are using a direct light here, we can keep in mind that the shadows will always appear on the sides that are opposite to our light.
+[5:39] When I make small characters for a game, as many 2-D game artists, I mostly focus on this simple principle to work efficiently.
+[5:47] I treat every part of my character like a unique volume, and a simple volume.
+[5:51] An arm is a sort of cylinder, the head a beveled cube, etc. because I have drawn lots of those shapes in the past, I can paint shadows at a satisfying pace.
+[6:03] In general, I start by blocking in shadows using a single shadow tone on each of my layers with the preserve alpha mode on.
+[6:11] I then go back to each body part to add transition colors and improve the character’s rendering, until it’s done.
+
+## Chapter 7: Workflow recap and conclusion
+[6:21] Creating a game asset from start to finish is a pretty straightforward process. It’s almost always the same. We start with a sketch, which we ink.
+[6:30] We then block colors in, followed by shadows and lights… And we take the time to slowly refine everything until we are done.
+[6:38] That’s it for today! Please don’t hesitate to like the video and to become a subscriber! This channel is kept alive by your support.
+[6:47] Do you have questions, critiques or suggestions? Tell me in the comments below… or on social networks!
+[6:54] I want to thank you kindly for watching.
+[6:57] ♥ Be creative, have fun… until next time! ♥

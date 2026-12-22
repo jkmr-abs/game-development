@@ -1,0 +1,200 @@
+Title: Godot as an Open Ecosystem – Juan Linietsky (GDC 2023)
+Playlist index: 47
+URL: https://www.youtube.com/watch?v=XduuHNOGGqI
+Segments: 188
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Intro
+[0:00] hi everyone ah
+[0:04] [Applause]
+[0:08] so I'm sorry I'm recording for a flu so I'm a bit tired but I will do my best um
+[0:14] so I won't discuss so much about state of Godot this time because uh there was way too much about it and they got it
+[0:23] for Relief uh I will cover some of it but I wanted to given that this is a bit more of a business event talk about Godot as an
+[0:31] openness as an open ecosystem in the game industry so okay we first we'll still talk about
+
+## Chapter 2: State of Godot
+[0:39] data of God okay so uh it keeps growing a lot keeps growing
+[0:46] very very strongly we have some like interesting numbers which don't mean don't mean a lot in context but uh when
+[0:53] you look at the amount of of community everywhere it's oh yeah all right so when you look at the amount of
+[1:01] community uh it is growing very quickly it's catching up to the other images in community very quickly it's already like half the size of unreal and like one
+[1:09] one-third the size of unity while two years ago it was just a fraction of that so it's it's catching up very very strongly
+[1:18] um we you know already that goes for result it's been almost four years of development like really hard work
+[1:24] largely right of the whole code base uh we did a lot of engine modernization a lot of code was very very old like from
+[1:31] the 2000s uh it was got very popular but the code base was very old so we had to rewrite a lot for code 4. uh there was a
+[1:41] very very deep engine modernization that keeps going uh this is just the beginning unfortunately uh and well here we are a GBC no
+[1:49] vacation yet so after after GDC maybe it's going to be a good time to rest of it you can see in the whole Trend how
+[1:56] has been growing it's pretty crazy uh Godot 4 is that Peak that you have seen from the previous weeks so it keeps
+[2:04] going up really really strongly um uh the Google contributors are really the best you have to know that gold 4
+[2:13] was made by more than a thousand people contributing donating their free time to the project uh around 800 pull requests
+[2:20] a month uh so you know Remy has been doing an incredible job so please uploads for him uh
+[2:29] [Applause]
+[2:33] so a lot is like eighth place in OSS ranking which I don't know exactly what it does but mishu's popularity of Open Source projects uh but we've been trying
+[2:42] to like research this and it looks like a lot is like the biggest open source project when it comes to individual contributors like not companies
+[2:49] contributing to it they're actual people uh in that sense it's one of just one of the biggest open source projects you're going to be finding
+[2:57] so um what else so well you know the 4X is still far
+[3:06] from dawn we know that some things are incomplete uh we know that opengl is not finished it's okay for today still
+[3:13] missing things for 3D HTML5 export is still a pain because we may Godot four heavily multi-threaded but browsers
+[3:21] don't like that so we probably need to make a version of 4.1 that is not multi-threader like in go.3 it's for it
+[3:29] to work properly on on the browsers uh we need that many areas still need a lot of work on performance we know
+[3:36] rendering physics uh scripting but many of those areas need more work and performance so all that is going to happen this year and we know that many
+[3:43] areas need more polish like asset import or exports uh and all the Dil editor shaders editor in general the thing is
+[3:51] that we really wanted to finish something that have pretty much everything there even if it was not like polished and perfect and optimized uh
+[3:59] because this is the platform upon which we will work and improve it during this year and the next so there is a lot to
+[4:07] do in the maximum releases and the priority the the main focus of God of four for now and probably one or two years going to be all these kind of
+[4:14] things just what we have now make it really really good uh let's see some things some things are coming because like people wants to make
+[4:22] new stuff so some contributors still will be working on new stuff even though the focus of the project will be performance usability and stability so
+[4:31] uh we know that we will probably be working on raytri uh this is something that uh will be announced when we have a
+[4:40] bit more certainty but there's a interested companies in making this happen um we know for example that we need to
+[4:48] finish C sharp support and include it in the main editor so we finally have one editor that supports everything uh we are going to be working on asset
+[4:56] store that's something that's a priority of the foundation that now that we have finally a foundation we can do this kind of things uh we know that we're going to
+[5:04] be improving performance and adding lots of threadings and swarms and things to just improve the performance of the games uh we know that terrain is one of
+[5:12] the most requested features right now and whether it's building or an add-on eventually that may happen there's many contributors working on things like this
+[5:21] so maybe one is going to be integrated we will have to see as streaming is very demanding because we know that large scenes can't be
+[5:29] opened without that and we keep working on multiplayer multiplayer4 is amazing uh courtesy of Fabio and the networking
+[5:37] team uh so the idea is that we're going to continue working on this
+[5:43] [Applause]
+[5:48] so that was it for the state of Godot I think we'll be covering this more more in the coming months so I wanted to discuss some numbers that can be very
+[5:56] interesting that you probably haven't seen so how is Godot exactly in the gaming industry right now right this is
+[6:04] not information that is so easy to access so we're going to be sharing so right now let's discuss team because it's the platform with the least Roblox
+[6:12] uh Roblox roadblocks sorry my pronunciation sucks so the thing is that uh consoles is a bit difficult because
+[6:21] uh like kind of hit and miss right now another platforms are supported there's no official middleware uh that's
+[6:28] hopefully going to change uh like uh with companies like W4 working on like proper official middleware support for
+[6:36] Godot that hopefully will happen this year uh but uh I think mobile is a bit difficult because one of the problems we
+[6:43] have right now with mobile is that many people want to do mobile games but if you want to monetize or the things you still need access to sdks like admob
+[6:51] Firebase and different things and those companies don't support yet but that's also going to change uh in large part
+[7:00] thanks to companies like Ram attack who's working on better integration of sdks to go dot uh so all that kind of things that are limitations of ODOT
+[7:08] because it's open source the good thing is that an ecosystem is building to handle this kind of things around it uh so that
+[7:17] that's probably going to be interesting so you can see here probably this is the amount of Games published with Godot
+[7:24] versus unreal and unity uh you can see that but it is still very tiny but if you compare the growth of code
+[7:31] versus uh the other engines Godot is growing at around 60 to 80 percent every year this means that take the amount of
+[7:39] games coverage to steam uh take 60 percent at it and that's what you get next year so that means that growth is
+[7:47] growing very very very strongly right now like the numbers appear small but the growth is enormous like if you compare to Unity or unreal they are
+[7:54] probably growing at five percent or something like that so this is this is quite interesting because if you extrapolate uh you will see that around
+[8:03] if we just can't keep this amount of growth like 50 percent year over year ago and fifty percent is conservative
+[8:09] because we are growing stronger uh in 2028 glory is going to be like at the same numbers as unity in Games published
+[8:17] to steam which is quite amazing it shows you how fast it's growing basically um so
+[8:25] radius that is going to be in the same world Park as the other engines in few years if this continues it is very strong upwards growing trend is is
+[8:32] continuing they're just the same as it has been the past five years duplicating the next year but we have to be realistic uh because it's not done even
+[8:41] playing field as I was discussing before Godot is like an open source project there are things that to grow further to grow to bigger
+[8:49] companies these things are a bit difficult because it's an open source project it's not going to look like support to other companies it's not
+[8:57] going to do console support it's not going to the mobile is the case so we really need an ecosystem for weather to
+[9:04] grow what what is it what I mean with it so Google needs to mature more as a project like we know that it's growing
+[9:11] very strongly but we we know it needs to Major we need we need to improve a lot of things on it like a lot of things are still very mature as I said it needs to
+[9:20] support consoles it needs to support popular mobile is the case uh we need like for larger companies the need for they need customer success they need
+[9:27] Enterprise Services uh and in General Corporate adoption is a blocker because of the skin this kind of thing so color
+[9:35] still needs to growth in in those kind of areas so the idea is that Godot shouldn't just
+
+## Chapter 3: Godot as an Open Ecosystem
+[9:42] be an open source project I think the open Super spirit is probably the the core of that but God needs to be an open
+[9:48] ecosystem that's I think the key here if you have been like me in the 90s uh I
+[9:57] don't know maybe many of you are this young but if you have followed the the growth of Linux in the 90s it's a very
+[10:04] very similar situation people love Linux they wanted to use Linux they had it at home but then when they had to like do stuff with servers and things like that
+[10:13] uh nobody used Linux you had to use Solaris you have to use ice you have to use different things like Linus wasn't the go-to thing or you use Windows
+[10:22] server and that kind of things because Linux was like Harvest tool there was no companies behind and things like that but then like an ecosystem built around
+[10:30] Linux you know if you look if you look at corporate at Enterprise nowadays there's so much build up on Linux you have seen like companies like red hot or
+[10:38] susus where he did this providing everything that companies needed but then you have lots of things nowadays you see like all databases online
+[10:46] services cloud services there's so much based on on things like Linux nowadays so Linux is a pure open so project that
+[10:53] like nobody owns but there's a whole ecosystem built upon it like Linux didn't have to do everything I mean it
+[11:02] just have to be what it is and then the ecosystem builds upon it why is this important like why do you
+[11:09] want to build an ecosystem the reality is that if you look at most of the large games right now you probably have been
+[11:16] on the GDC chauffeur many of you uh you're noticing that like games are becoming platforms you know like your platforms where you make the games you
+[11:24] publish the game like many things are happening in there if you look at things like Roblox or if you look at things like online services like so many things
+[11:32] are now becoming like Platforms in the in the games like or or you just make a multiplayer game and you just I don't know you are successful with it and you
+[11:41] have Revenue over here so the idea is that games are becoming platforms you know that that's the that's the main the main thing and the problem is if you build up on a
+[11:50] proprietary platform like a closed platform the problem is that you're playing a disadvantage because the one who owns the platform can decide what to
+[11:57] do with it and the main problem here is that if you are familiar with developing a game engine you know if you if you have
+[12:05] been doing technology for a while you will realize something that is very interesting which is that making technology making game technology is
+[12:12] extremely expensive it's super difficult the hardware gets more complex every year yeah if you see in the gpus that
+[12:19] come out every every year that they have like AI they have a they have like tensor stuff they have dlss they have uh
+[12:27] like super super complex to develop nowadays uh if you look at the the current like Global illumination techniques they're super complex on
+[12:34] what's going on now is that you look at the big studios that used to make the big games uh they used to make their own engines and they are now dropping everything and going to commercial
+[12:43] engines like unreal things like that because it's too expensive to create technology uh so this is a problem
+[12:50] because uh technology is too expensive to create but also the problem is that the very companies that create their technology if you do you need to Unreal
+[12:58] the others for them it's also very expensive to create this technology it's not that they make a lot of money out of it so this company these companies
+[13:06] actually make revenue from services on top of the game engines they make and the technology they make uh so what's the problem here if you have services
+[13:13] that are built on top of a game engine uh the problem is that they also are competing with you the ones who make the
+[13:21] game names because they make technology and they make platforms that they make their money on Services added over game engines so if you're going to make
+[13:28] something that is built over over a game engine and you're going to be going to sell it like what's the problem if you use a proprietary profile they can't really out compete you they will do it
+[13:37] because they need to be profitable selling services not the game engine is not profitable so
+[13:44] the key here is what happens if Godot is an open ecosystem like nobody owns Godot and I think this is important because
+[13:52] just just to give you a uh like when when we open source in 2014. we had investors that approached us before and
+[14:01] were like hey we would like to invest into like making adults something like unity and things like that and at the time uh I think the the investment in
+[14:10] the community wasn't very keen on investing in something that was open source right so they wanted to control
+[14:17] the platform they wanted to even if you think if you look at things like git love as an example or qt or a lot of the
+[14:24] open source is still like commercial opens or were they actually own the thing if you want to contribute you have to sign a configurable contribute
+[14:31] license agreement so you can commit code to them so they are open source but like they still own the thing and the reality
+[14:40] is that uh if because I was born like and raised in the 90s and I saw what happened with Linux and many other
+[14:47] Technologies are the the reality is that to me uh if the platforms are completely open and nobody owns them then this is a
+[14:55] lot more powerful as a market opportunity for everybody because that means the platform is completely open nobody owns the platform and then everybody can build up on the platform
+[15:03] and then everybody like um can share their success with each other if you look nowadays at the Enterprise uh
+[15:09] enterprise software like it builds up an open source open source source software everywhere like you see all using the
+[15:16] open platforms like they make new new uh new Services based on open stuff all the time so the industry has grown enormously and it would be like
+[15:25] ridiculous to think that nowadays if you're working on Enterprise you're not going to build up an open source uh so the thing is if we had make other
+[15:32] something closed or open source bot owned by the company or something like that the reality is that it would never have grown as much as it did because the
+[15:41] reality is that Godot is growing because everybody who works on it feels part of it you know nobody everybody who contributes to it benefits the same
+[15:49] there's not one company benefiting them or from it so the idea is that because already something that nobody really owns uh
+[15:58] it has the opportunity to become like an open ecosystem just like Linux did back back in the day and Commercial providers and Community can exist on collaborating
+[16:06] Harmony like building up on it and doing whatever you want So if we do this everybody wins as an example here you can see there's the beginning of this
+[16:15] beginning to happening like this the rest of the four games the company we created with Remy there but there's also like pineapple works there's some attack
+[16:22] because of foundation is now the actual owner of the trademarks and developed repositories and everything but the real the real power that the Google
+[16:31] Foundation has is that it is trusted by those who use Godot if the foundation were to do something that like makes this trust be broken then somebody will
+[16:40] just Fork the project because there are so many contributors to like thousands of people like there's no company that can now like control it or entity that
+[16:49] can control it so the mosa color Foundation can do is probably like organize it and help it growth and this is the the main reason that it was
+[16:57] created do so so why does this work exactly I think this is something that I just explained
+[17:05] just to make it a bit more more clear like as I said game technology is extremely expensive to develop can you imagine somebody nowadays creating an
+[17:14] operating system from scratch like doing Linux again like nobody would ever think about something like that right so game engines are also extremely complex it's
+[17:23] very difficult for somebody to use to create one uh my experience doing adult for so long is that maybe you can create a renderer maybe you can create a
+[17:31] physics engine but like 98 of the work is usability related like making it easy to use making it sure that everybody
+[17:39] uses it and and feels like they are using something that was designed for them because it's just if you just throw them the features it's it's going to be
+[17:47] very annoying to to use so game technology as I said is a very expensive to develop if you look at
+[17:54] proprietary by versus open source the cost of the core engine for something open source is very low because everybody works on it versus proprietary
+[18:03] like Unity unreal there's one company working on it and they have to wear all the development costs and what's happening now you know that Unity is an
+[18:11] open company you probably have seen uh their the reports now that you are a public company and it's very interesting because they have like a 1 billion in
+[18:20] income which is absolutely crazy but they have like 1 billion in spending so they are actually not making money it's very ridiculous but and the problem that
+[18:29] they have now is that most of the costs for developing something like that is so expensive is actually research and development so companies like this are
+[18:37] forced to either diversify to have more income or cut on research and development and make the product worse and this is a very difficult situation
+[18:45] if you are working on a profit or game engine right now so the thing is that once you have some something that the base platform like you want to have
+[18:52] customer success what does customer success mean like helping others make uh games or platforms successfully like you
+[19:00] can do like training you can do support you can do all kinds of things are helping others like if you are the owner of the company and you make this yeah
+[19:08] this is a monopoly right so so you're the only one who's going to make profit of it but if it's open source like there's lots of companies that conduct
+[19:16] our customer success so if you recall what at the slide I showed before like red hat did customer success suicide customer success and there were many
+[19:23] other companies so this was allowing to grow the ecosystem and the community so then you have products and services Revenue that was the thing that what I
+[19:31] was saying before if you own the game engine you can like make profit of the like you're in line in priority for the profit of the brokes and services so if
+[19:40] somebody else comes and does something cool you're like oh well I'm going to make a first party and I just thanks for the idea by the way like you remember
+[19:48] things like pubg and things like that so the the idea is that if you make some things uh so something successful the the proprietary company making the
+[19:57] technology like I'm easily out compete you but if it's something based on open source you're totally safe because you know that everybody is building you are
+[20:05] at much compete in equal terms with every other company in the same ecosystem you don't have the risk of the company owning the ecosystem to
+[20:14] out-compete you so the thing here is that also the profitability is very high because you can focus entirely on your products and services and the company is
+[20:22] making technology like in the proprietary way they have to spend so much in research and development that they are not really very profit so I think it's a great opportunity as I
+[20:31] was saying to build and create an ecosystem up on open source uh on something like that so how do we make
+[20:38] this work why is this important so I think it's very important here if you're building a platform based on a game engine
+[20:46] if you want to work on Godot or any other open circum engine I think you really have to build up on Godot not really just I made my service and it
+[20:55] works in all these platforms okay because that's okay but that means that your service is very limited because the user still needs to adapt the engine to
+[21:03] the service but if you're building up on Godot that means that you can make something a lot more coherent that just works you know you don't have to work there you don't have to work on
+[21:12] integration like just a very simple example everybody is offering online services right now yeah and they offer online services for Unity unreal maybe
+[21:20] Godot that's okay you're selling this but what's the problem the user has to integrate to those online services and that has a lot of effort because it's
+[21:28] not that just work things you have to integrate like with all their older server infrastructure or the analytics infrastructure lots of things that have
+[21:36] to be integrated for it but if you just build directly on Godot everything can just work you make a game and you put it online or you whatever it just works you
+[21:44] don't have to worry about any kind of integration so this is something that if you look at other examples in the in the past in the open so you got things you
+[21:52] gotta think of things like for example Ruby on Rails right as an example it was built upon Ruby and it made Ruby very successful why because of the level of
+[22:01] integration all the services with forward just I don't know scaffolding services that integrated to python or to Pearl or to whatever but then came
+[22:09] rubbing on Rails and it was so well integrated that everybody switched to it because it was so good you know that's one example but you can see kubernetes
+[22:16] working on Linux you have before maybe something like AWS or services that will selling you virtualization and then yeah
+[22:24] okay you have to like make your thing and put it in the virtualization yeah it works with any operating system that's right but then kubernetes and kubernetes
+[22:31] is very Linux focused and it just works and it solves all the problem because it's totally integrated with the platform right you have more examples
+[22:39] like node.js which integrates with V8 you have flutter within integration with dart all very like successes because the integration is so deep with all the
+[22:47] platform and ecosystem that the ease of use is so good that for user it's a no-brainer it's just just worse I don't have to think about how my language or
+[22:55] platform integrates with this service and this kind of thing so my suggestion here is don't think of service and say oh we also plan to
+[23:04] support Godot with our service if you want to make a service you really want to just build up on Godot and just forget about everything
+[23:12] else but Mars is your service okay the users are somewhere else but if your service is good your users are going to come to your service that's the thing it
+[23:19] happened before with many many other examples if you look back in the open source ecosystem so just trust about building your service on open platforms
+[23:27] not really just build your service and then integrate with the platform that's bad usability so
+[23:36] the idea is that we need to start thinking the game industry as an as an open ecosystem the game industry has been far too detached
+[23:44] from the rest of the software world if you look enterprise Enterprise is now an open ecosystem everybody uses open open source they mix and match open source
+[23:53] they build up on open source the game is something that for some reason was very isolated from the rest of the software industry but now you can see with things
+[24:02] like a lot that that there was not really any real reason for that to happen so the idea is that Google can
+[24:09] spear hit this but eventually others will come you will be able to use things like baby or 3de and other engines you can leverage this Platforms in the
+[24:17] future and just like build an open sourcing in the game industry as an open ecosystem so we will learn own it and we
+[24:25] will all benefit from it I think that should be a learning to learn from Enterprise if we are working on on gaming and that should be it thank you
+[24:34] [Applause]

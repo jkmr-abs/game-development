@@ -1,0 +1,89 @@
+Title: Can MIDJOURNEY make a UI kit for game?
+Playlist index: 60
+URL: https://www.youtube.com/watch?v=SgCDX1-FOuc
+Segments: 67
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Preparing the UI image
+[0:00] today let's try and see if we can feed me Journey with the UI element we created in the previous video and see if
+[0:08] it can come up with the UI kit a whole kit colors buttons Styles pop-ups tooltips I am eager to try myself and
+[0:17] see if this can save me some time so let's begin first thing that we need to do save this image as a PNG I already
+[0:24] did it and what we need to do now is feed the image to the machine clicking and dragging it into me Journeys feed
+[0:32] you've uploaded an image to me Journey now the machine has this information okay now let's try to make a UI kit out
+
+## Chapter 2: Initial UI kit attempts
+[0:41] of this button so let's hit imagine prompt click and drag the image into the text box and it will paste the URL of
+[0:50] the image and now let's say game UI hit with colorful buttons tooltips pop-ups
+[0:57] aspect ratio of three by two let's see enter and see what it does from a glance it doesn't look so bad this one looks pretty similar
+[1:05] as well as this one it looks very nice I mean as a standalone UI element this would be amazing but what we're trying
+[1:14] to do here is we are trying to get a UI kit and you know what let's ask me journey to have a UI kit so game UI kit
+[1:23] spreadsheets and this is what it did it's a very cool UI kit elements without too much detail but as it seems it still
+[1:32] can have some kind of potential elements and information let's try again with our image so imagine prompt let's drag this
+[1:40] here but this time let's ride the prompt before the URL and see if it understands the command better okay so if I had to
+
+## Chapter 3: Refining kit elements
+[1:49] rate this second iteration and the first one definitely the second one suits
+[1:56] better first of all it has most of the elements of the UI button that we've added thick golden frame and a glowing
+[2:05] green elements especially this here if we look at this side by side this thing here can definitely be part of the UI
+[2:14] kit especially this one they look very very similar this Frame here looks great in terms of a potential suit for pop-up
+[2:22] or tool tip it's very nice I'm impressed to be honest let's try and be more
+[2:29] specific and actually ask for a tooltip holy this looks amazing and in
+[2:36] comparison to the button look at this especially these two they look like they are exactly from the same environment
+[2:45] this easily can be a button for this pop-up doesn't matter where I can imagine this button sit perfectly in
+[2:54] whatever scenario we put it so now let's try to make something with tooltips okay so it seems that me Journey can't really
+
+## Chapter 4: Iterating on buttons
+[3:03] distinguish between pop-up and a tools tip and the difference between them because these are pop-ups but it had
+[3:11] another round of interpretation of the button elements again it did amazing job right everything has these green tints
+[3:20] golden frames shiny elements definitely something we can take as a base for
+[3:28] building a whole UI kit just from these few iterations it's crazy okay now let's
+[3:34] try to make buttons just bunch of buttons based on the UI element that we did okay now I must say I'm not
+[3:43] impressed at all with the buttons that it generated this other stuff they just crap it makes me think me Journey
+[3:51] doesn't understand what UI buttons actually mean I mean it must think of them as buttons of shirt or something
+[4:01] because they really look like shirt buttons so let's try write it differently imagine prompt game UI call
+
+## Chapter 5: Expanding design variations
+[4:10] to action elements variant of colors and shapes based on with aspect ratio of
+[4:20] three by two much better look at this first of all we have a variation of
+[4:27] shapes colors forms layouts variations of almost everything yes it's not glossy
+[4:33] and it lacks these glowing elements but as a base for ideation process it's great I mean the circle buttons can
+[4:41] easily be navigational buttons these buttons here representation of a confirmation and of course it also gave
+[4:48] us some kind of texts and here as well this fainted grayish text representation of a possible scale for the fonts that
+[4:57] we can use in our game or application and it's really great The Prompt call to action is actually perceived better than
+[5:05] just buttons by me Journey so let's try and do another pass on this and generate
+[5:12] something even better so okay I wouldn't say this is the best UI
+
+## Chapter 6: Advanced style generation
+[5:20] kit I saw in my life but it definitely very vibrant very colorful with bunch of
+[5:27] elements a lot of things to take as reference and refine them this here even
+[5:33] made this nice Arrow now let's try to give it some freedom and say imagine
+[5:40] game UI background based on and let's have this button as a reference with
+[5:47] aspect ratio of three by two don't forget to like the video and consider subscribing to the channel in case you still haven't there's a bunch of
+[5:55] interesting content and upcoming content as well very nice try me Journey again pop-up elements button Source or a
+[6:04] variation of it at least some kind of navigational indications great stuff I mean it really took it and it broke it
+[6:12] apart and understood what elements it consists of and try to replicate it in a bunch of different ways and I must say
+[6:20] this is a win an idea came to mind to try some other prompts game UI graphic
+[6:30] elements with call to action buttons on a Game
+[6:38] background you know what let's even make it more specific a game for children
+[6:45] with fantasy theme based on our button with aspect ratio of three by two okay I
+[6:56] must say this so far is the best variation that I've got from me journey in terms of buttons shapes
+[7:04] interpretations of the source image it has everything that I would need for
+[7:11] initial design pass and now let's try the same prompt but with reversed aspect ratio so two by three really nice
+
+## Chapter 7: Mastering vertical layouts
+[7:19] rhyming journey I mean even from UI perspective it looks even better than the previous iteration but what it did
+[7:26] it also cut those images so let's try to add the word vertical to our prompt so
+[7:34] maybe because I'm basing the image of a horizontal reference it actually cannot do the vertical approach but let's give
+[7:42] it a try this is an absolute success from how I see it I mean first of all we
+[7:49] need to add the word vertical if we want to have a vertical app design and also
+[7:56] look at this I mean it did everything that I asked for it has a lot more buttons than what we had previously
+[8:03] secondary primary titles backgrounds the frame of the pop-ups I mean this can
+[8:10] easily be represented as a pop-up with just some kind of hint to the frame to hold the scene together amazing okay so
+
+## Chapter 8: Final tips and conclusion
+[8:18] what we have learned today if it's a vertical app then do yourself a favor and write vertical game UI whatever you
+[8:26] want to add next the second thing that we learned is that you definitely can base your UI on something in a working
+[8:34] environment in the day-to-day it is absolutely a must-have I mean in terms of minutes you will be able to make
+[8:41] yourself a UI kit base at least and then design on it and it really takes you so little time it's amazing if this is the
+[8:50] first video you'll see on the channel do yourself a favor check the rest of the videos as well okay enough bye to the next time

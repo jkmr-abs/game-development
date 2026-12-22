@@ -1,0 +1,95 @@
+Title: What Makes A Game Fun - 3 Tips To Make A Fun Game
+Playlist index: 6
+URL: https://www.youtube.com/watch?v=z-wJNIOZcnU
+Segments: 79
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: The difficulty of defining fun
+[0:00] how do you design fun what makes a game fun we're going to talk about that and
+[0:03] so much more with you guys Tim Russert
+[0:14] here from gaming of underground helping you build finish and launch better games today we're talking about fun more
+[0:20] specifically how do you make a game fun what makes an indie game fun I think there are a lot of things that kind of
+[0:30] incorporated into all this there are a lot of important points to remember and I first I would just say that not every game has to be fun I think every game
+[0:38] has to be entertaining I think it has to really capture an attention and get the
+[0:45] player to play through the experience fun is generally the way that we do that right it's generally how we make it
+[0:53] happen and defining what fun is can be complicated because there are so many different games that are fun for so many
+[1:02] different reasons so how do you say this makes a game fun this doesn't because there is so many different you know ways
+[1:10] to get there so I think we're going to talk in general abstraction terms today we're going to talk about some of the things that I've learned some of the
+[1:17] stuff that I think I picked up over the years talking a lot of smart people way smarter than I am about how to design
+[1:24] games and all that stuff so number one I would say games train people to master
+
+## Chapter 2: Overcoming challenges
+[1:32] mechanics and overcome challenges this is one of the things that I love about games because they allow you to say okay
+[1:41] here's a problem I have to solve this problem or I can't move forward and then once I solved the problem I get to move
+[1:47] past it and I feel good about myself and this I think is a core component of fun
+[1:55] it's the the goal the obstruction and the bridge fun comes in with the bridge you've got a goal you've got something
+[2:04] preventing you from getting to that goal and then the point of the game is for the player to build a bridge across
+[2:12] passive action to the goal now it's it's important to note that like how games
+[2:19] work it's not always a hundred percent straight forward it's not always like how do we define this and that's why prototyping is so important that's why
+[2:27] play testing is so important you want to throw a bunch of stuff out there see what works see what sticks have other people get your input because then you
+[2:35] can kind of find fun right rather than design fun finding fun is always a lot easier than designing it because if you
+[2:43] just want to think it up in your head as Chris DeLeon would say your brain is a horrible emulator so like I think you
+[2:51] finding it is a lot easier and that's generally what I do because I'll build a bunch of mechanics that I think are interesting and then I'll have somebody
+[3:00] play through it and the objective that I haven't played through is learning how to use the mechanics in certain ways and they have to overcome a goal if a game
+[3:08] is too hard it's not fun and if a game is too easy it's not fun because the player needs to feel that there's some obstruction that there's something that
+[3:16] they have to overcome to get there and I would keep that in mind when you're designing your game like if if if all
+[3:24] you have to like I see these games a lot where all you do is just tap right just tap tap tap tap tap that I can't if I
+[3:31] can play your game without focusing on it it doesn't really it doesn't make sense in a way so you've got to keep in mind there's got to be some obstruction
+[3:40] there's got to be something preventing the player from getting to their objective and they have to build the bridge they have to figure out how to cross that chasm if you will remember
+
+## Chapter 3: The importance of progression
+[3:48] too is progression this is something that life doesn't give us unfortunately because let's say you're fresh out of college you get a job opportunity you
+[3:57] don't know if that's going to level you up you don't know if you should quit college drop out of college start a company you don't know if you should go work for your mom and dad or whatever
+[4:05] whatever it is you don't know the right path and you don't know if that path will help you progress right if there was a giant if you made a decision and
+[4:14] all of a sudden a giant LevelUp screen appeared right in your face that can be just fine right like life would be yay yay we leveled up so you
+[4:23] knew you were on the right path gamezone where our life doesn't work that way games do though and that's what make games satisfying because we feel like
+[4:31] okay yesterday we were in level two now around level three we feel like we've made progress and there's a very clear
+[4:38] way for us to look at our progress a lot of times bad games aren't necessarily
+[4:47] bad games they just have a bad way of indicating progress there was a mine as
+[4:55] it mine like where you amazed okay clicking mine maze
+[5:03] where you you go through and you got to find a way to exit right the thing about mazes like especially first-person mazes right but top-down ones are cool but
+[5:11] like if you've ever played like a first-person maze game like a real maze those games are ridiculous because you
+[5:20] don't know if you're making progress or not you have no idea and especially if they have like you know you can't tell where you are you can't tell if you're
+[5:27] forward or backward ubers been a long night you can't tell what's going on or
+[5:35] what's happening you can get discouraged the player can get discouraged right because like it's is this thing that like you don't know if you're making
+[5:43] progress so indicating progress is really important a lot of games do this a lot of ways sometimes you have like a an XP
+[5:50] bar sometimes you have levels sometimes you have you know enemies are getting stronger or your weapons are getting
+[5:57] stronger or you get to choose your skills and like RPGs however your game progresses it needs some sort of progression because if you don't
+[6:04] progress the player it's going to feel like you're doing the same thing over again so there has to be some sort of progression that's number two on the fun
+[6:11] list number three I think is wonder wonder is really important in fun
+
+## Chapter 4: Creating a sense of wonder
+[6:18] because if you know everything that's going to happen if you're a hundred percent sure and how everything is going to work and how it's going to go there's
+[6:27] no sense of wonder and if there's no sense of wonder there's almost no point to play the game right like you know exactly how it's going to lay out how things are going to work how the story's
+[6:35] gonna unfold and this is one of the reasons why a lot of story games don't have a lot of replayability because there isn't a
+[6:42] sense of wonder they're very linear and story based there's no reason to play them again and there's no sense of
+[6:50] wonder left there whereas procedural games like FTL or Binding of Isaac stuff like that there's a lot of replayability
+[6:58] there because there's constantly the sense of wonder what's going to happen next what's going to happen when I go through this room what's going to be in here what kind of enemies are going to
+[7:06] attack me like there's there's a constant sense of wonder and your brain is constantly working on like what's going to happen and be prepared for the
+[7:13] challenges so you got to keep that in mind there's always should be a sense of wonder I'm a big fan of like twists in
+[7:20] movies or twists and storylines and I love that so much because especially like the the movies that do
+[7:28] well or the stories that do it well like and I don't want spoilers but halo uh if you don't want to spoil it for Halo one
+[7:36] leave the video now but essentially when you're playing through the game you're like okay the flood or the the what the
+[7:45] Covenant why am i bad with names today what the hell the Covenant is the main enemy right you're fighting these aliens these are bad guys you go into the ring world they think it's important you got
+[7:53] to like take it over because they're trying to take it over but no there's another enemy deep dark beyond there and they are taking over bodies of the
+[8:01] Covenant they are going to like it's an enemy that's not advertised anywhere you didn't know they existed like whoa who is this enemy and then on top of that
+[8:08] whoa this ring not only is it amazing not only is it like worshipped by these aliens but not only are they trying to
+[8:16] activate it because they believe it's a god they believe it's some kind of supernatural power these aliens but you know that when they activated it's going
+[8:23] to wipe out all sentient life in in the galaxy including you so you got to stop them from doing that and that's like a
+[8:30] it's a crazy twist the crazy riots what Bungie is so great it like that kind of stuff I mean they kind of failed us anyone but it got better over time
+[8:38] but the point is there was a constant sense of wonder in halo there was this
+[8:46] ring world that we never seen before these aliens these new aliens that come different objectives from different groups you didn't know what was going to
+[8:54] happen it was crazy and halo kept my sense of wonder going that's one of the reasons why that game was a major
+[9:01] inspiration for me starting to make games because the sense of wonder was still massive and so that's the third point and I would just leave you on that
+[9:09] point so just a recap overcoming a challenge is a big part of fun
+
+## Chapter 5: Conclusion
+[9:16] progression is a big part of fun and a sense of wonder is a big part of fun so if you do all three of those things I really don't know how you would end up
+[9:24] with a bad game you know those things are hard to nail on their own so if you do all three of them you get a great title on your hands if you have any
+[9:33] ideas on what makes a game fun or you want to add something to this leave a comment below cuz I love to hear from you guys it's always a discussion not a dictation but once again I'm Tim ricke
+[9:42] and I'll see you guys next time
+[9:44] [Music]
+[9:52] [Applause]
+[9:52] [Music]
+[10:03] you

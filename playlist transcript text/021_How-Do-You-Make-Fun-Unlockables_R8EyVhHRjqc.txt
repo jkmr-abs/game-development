@@ -1,0 +1,226 @@
+Title: How Do You Make Fun Unlockables?
+Playlist index: 21
+URL: https://www.youtube.com/watch?v=R8EyVhHRjqc
+Segments: 190
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction to unlocks
+[0:13] Unlocks are dead-simple systems. Do thing, get thing. Easy. How complicated can they be?
+[0:19] Well, they aren’t complicated exactly, but they are complex.
+[0:24] On the surface it’s a simple system, but unlocks can hide design complexity and a game’s unlock system can be used by its designers to help meet dozens of different goals.
+[0:34] Game designers use unlocks to help shape how a player experiences a game and reward them for the time they spend.
+[0:40] Let’s go over what things an unlock system can do for a game, what combinations of unlocks and prizes work, and how to design a stop sign… that’s fun!
+[0:49] I bet you’ve got a million game ideas floating around in your head as we speak. But they’re locked away.
+[0:57] No one else can collaborate with you on them in real-time if they’re stuck in your head, and even worse, you could just forget them forever!
+[1:04] You gotta get ‘em out of there! With today’s episode sponsor, Milanote! Milanote is an online tool that helps you organize and share your ideas.
+
+## Chapter 2: Milanote sponsorship
+[1:13] Mood boards, storyboards, notes, game proposals - Milanote lets you work on all of that in one place and share with everyone else on your team.
+[1:22] The interface is super slick, with intuitive drag-and-drop tools on a freeform canvas that lets your designers, developers, visual artists, project managers, and everyone else on your team create boards to help brainstorm and visualize your project.
+[1:35] They’ve got great built-in templates made specifically for game designers, too! They’re doing a giveaway for Design Doc viewers right now.
+[1:43] Sign up for free by clicking the link in the description, and three lucky winners will be randomly selected to upgrade to Milanote PRO subscriptions for free.
+[1:51] Let Milanote help you organize what you’re dreaming about. Thanks, Milanote!
+
+## Chapter 3: Why games use unlocks
+[1:58] If we want to start to tackle unlock systems, I see two big questions that we need to talk about: the WHY and the HOW.
+[2:05] Let’s start with the WHY. WHY do games use unlock systems? Well, there are a lot of reasons. The first is the most basic.
+[2:13] Unlocks are a quick and easy way to inject a sense of direction and sequence to a game. First, do this tutorial, then you unlock the main mode.
+[2:21] First, do level 3, then we’ll unlock 4. First, get used to this weapon, then you can use the better version.
+[2:29] Games like Mini Motorways will unlock a new map once you’ve delivered a number of passengers on one of the earlier maps.
+[2:35] The passenger gathering threshold isn’t set very high.
+[2:39] The goal isn’t to keep you OUT of Dar es Salaam for very long, but the threshold stands in the way just enough to make you play certain maps before other ones.
+[2:47] Guaranteeing that a player does one thing before they do something else is the absolute most basic role of an unlock. But don’t sell unlocks short.
+[2:56] They can do a lot more than just sequencing. Unlocks are also good at easing a new player into the depth of a game.
+
+## Chapter 4: Easing players into complexity
+[3:02] Laying out all of the options a player will eventually have at the start can be overwhelming, especially when a new player doesn’t have the context to understand the options they’re being given.
+[3:12] WarioWare: Get It Together took the series’ frantic micro-game formula and added complexity to it with its cast of 20 playable characters, each with their own unique moveset.
+[3:21] Depending on who you’re playing as, your character might be able to fly around freely, or fire off projectiles, or teleport, or they can’t stop moving.
+[3:31] Some can’t even move at all.
+[3:33] Every character plays so differently to each other, and combine that with how you’re switching between several of them, plus the already-frenetic pace of the micro-games and
+[3:41] the short timeframe you get to learn and perform the tasks you need to do, that new players can easily become overwhelmed by the options.
+[3:49] To fix it, Get It Together carefully adds its characters one at a time through its short campaign.
+[3:55] Every stage introduces a new character with a quick tutorial and forces the player to learn by putting them in your character pool alongside other characters of your choice.
+[4:04] By the end of the campaign, you’ll have access to everyone and some understanding of what everyone can do, and that’s when the game can truly begin.
+[4:13] You can shoot for high scores in previous stages with your preferred characters, or go full-frenzy by playing with the entire pool of characters all at once.
+[4:22] Get It Together’s unlock system structure smoothly guides new players through what would otherwise be a dizzying array of options.
+
+## Chapter 5: Difficulty gating
+[4:31] Unlocks can be used to gate off modes that would be inappropriate for new players to stumble into. The Devil May Cry series hides increasing difficulty modes as major unlockable rewards.
+[4:40] For most players, the default difficulty is already fairly challenging, but for each difficulty you clear you unlock the next one higher.
+[4:48] The changes can get pretty complex, too.
+[4:51] Enemies are more aggressive and get tougher to take down, sure, but bosses get new moves too, and the margin for error gets smaller and smaller.
+[4:59] Keep beating the difficulties and you’ll unlock some fun ones like ‘Heaven or Hell’, where everything dies in one hit, including yourself.
+[5:06] There’s also ‘Hell and Hell’, where enemies take hits as normal but YOU still die if someone breathes on you wrong.
+[5:13] The unlockable difficulties serve as an achievable but difficult goal to strive for, a reward for long-time players to keep playing through the game, and an inherent skill check to keep
+[5:23] out players who are not ready for the challenge that waits for them inside. Unlockables can impersonate other kinds of progression systems, too.
+
+## Chapter 6: Progression and rewards
+[5:31] Many games use things like skill trees and leveling, but unlock systems can provide the same sense of progress and change through the course of a game.
+[5:38] If you have enough small, unlockable prizes, that set can be the carrot on a stick that helps string a player along through a game’s content.
+[5:46] Psychonauts 2 has a host of abilities to use both in and out of combat, and hides a collection of upgrades behind its unlockable system.
+[5:53] The upgrades aren’t required to get through the game.
+[5:55] The system doesn’t serve to block you out from levels or content, but the upgrades do give players an edge and can make things just a tad more fun.
+[6:02] To unlock these abilities, you have to rank up and earn skill points to spend.
+[6:06] Skill points are earned just through playing the game normally, exploring levels and finding collectibles.
+[6:12] Figments, Mental Nuggets, Emotional Baggage, Psi Cards and Psi Challenge Markers will all rank you up once you find enough of them.
+[6:19] You spend the points on just what unlockable skills you want, and get a little reward of your choosing for seeing more of the game.
+[6:25] The unlock system gives you an incentive to go out of the main path a little and explore the nooks and crannies of a game chock full of the little details that shouldn’t go unnoticed.
+[6:36] Developers also use unlocks to give concrete goals to a player.
+[6:40] Plenty of people create their own goals in-game, but having some ready-made goals provided by the developers is great for keeping people interested, and the right unlocks can give players goals for both the short term and the long term.
+
+## Chapter 7: Goals and rewards
+[6:52] Unlocks can help point out what’s possible and suggest how high the skill ladder can go.
+[6:56] If someone sees that there’s a prize if they beat the game in a few hours, that implies that you CAN beat the game in a few hours, and then the question is just how to do it.
+[7:05] If there’s an achievement for Rocket Jumping, players might have to go look up what that even means, where they might never have stumbled on it otherwise.
+[7:12] Players may take a second look at a game’s combo system, how to optimize movement, or other systems in a game that might lie a little bit under the surface.
+[7:20] Without that goal, it might be easy for players to assume a game’s skill ceiling is lower than it actually is.
+[7:27] In fact, if you create an interesting enough goal you might not even NEED a prize that’s worth much in-game.
+[7:32] A little nod might be enough, like a star in your save file in Mario 3D World or a crown in Kingdom Hearts 2.
+[7:40] The process of unlocking can be its own reward, and the proof that you’ve done something either hard to do or that not many others have done can be their own inherent ‘prize’.
+[7:50] Lots of people love achievement hunting just because PSN or Xbox Live list the unlocks as ultra-rare.
+[7:56] OK, so that’s a lot of the WHY, now let’s get into the HOW. HOW do you go about making a satisfying unlock?
+
+## Chapter 8: Designing satisfying unlocks
+[8:04] Each individual unlock is made up of two parts: the Criteria, which is what you have to do to get the prize, and the Prize, which is a prize.
+[8:13] You can make a good unlock with just about any Criteria you can think up, but what makes for a great unlock is how you harmonize the criteria with the prize.
+[8:21] But how do you know what prizes should go with what criteria?
+[8:24] This isn’t the only way to create an unlock, but if you want a rubric that can help put some guardrails in place when you’re thinking about unlock criteria, we’ll have to break it down a little more.
+[8:35] Most criteria fall in a couple of schools: Accumulate, where you just gather a bunch of stuff and eventually unlock something, or Achieve, where you do one cool thing and get your prize.
+[8:46] Those two styles can make the satisfaction of winning the same prize feel very different.
+[8:51] Some combos will make getting the prize at the end feel especially satisfying, and some will just be nice little bonuses you earn along the way.
+[8:58] But not all combos work well together. Let’s start by talking about Accumulate.
+
+## Chapter 9: Accumulation systems
+[9:04] Accumulate-type criteria are where you gather up something over time to eventually unlock your prize.
+[9:09] It could be that you collected 100 red somethings, racked up a bunch of time in-game, played enough matches, or you earned a lot of money.
+[9:17] It’s easy to think up and implement this type of unlock criteria, so it’s no wonder that they’re extremely popular to sprinkle in all over the place.
+[9:26] Easier ‘accumulate’ criteria tend to pair well with prizes that unlock more content.
+[9:31] Putting a big chunk of the game you don’t actually want players to miss out on behind an unlock with a criteria that most players will find easy enough to perform is an OK combination.
+[9:40] Streets of Rage 4 has a short and sweet campaign full of replayability, thanks to its unique characters, a high skill ceiling, and a scoring and leveling style system used in its set of unlocks.
+[9:51] At the end of a stage, your score goes into filling up a meter. Once the meter reaches a threshold, you’ll unlock a new legacy character.
+[9:59] Unlocking new characters is as simple as just playing the game.
+[10:02] Skilled players will get through the system faster by scoring more points through combo streaks, but everyone will eventually be able to unlock the entire roster.
+[10:10] Streets of Rage 4 also does another good thing that might feel obvious, but it’s important for accumulate criteria.
+[10:17] It’s a good idea to spread the rewards out over multiple tiers.
+[10:21] Small rewards unlocked along the way help encourage players to continue better than saving the entire prize for the end.
+[10:27] Think of how weird it would seem if you unlocked every character at once only at the very end of the road instead of multiple new characters along the way.
+[10:35] That’s also part of why battle passes are really effective for getting players to keep playing a game.
+[10:40] Fall Guys and Rocket League among others use their battle pass system to evenly spread out little unlockable items as prizes for playing.
+[10:49] Accumulate-type unlocks are very easy to create, but they’re also very easy to make grindy and unpleasant.
+[10:55] Sonic Mega Collection’s method of unlocking games falls into two pitfalls at once.
+[11:01] There are several games in the collection that are prizes to unlock, like Ristar, Flicky, and Sonic 3 and Knuckles, but the game doesn’t tell you how to get them.
+[11:09] That’s not a problem by itself.
+[11:12] If you don’t want to spell out exactly what a player needs to do, that can make it more surprising once a reward does pop.
+[11:18] But if you do that, a player needs to reasonably be able to get the reward naturally.
+[11:23] To get the extra games in the collection, you have to boot up specific other games either 20 or 30 separate times.
+[11:30] It doesn’t sound like all that much, but it actually takes a ton of time for each one.
+[11:34] It’s not hard to do, but it’s not that likely that anyone is going to stumble on them naturally.
+[11:40] More likely they’re going to see the question marks on the menu, have no clue how to unlock them, look up the secret criteria online, and spend a boring hour grinding booting up a game over and over.
+[11:51] That’s what I did. It sucked. You aren’t getting better at a game, or finding a secret in it.
+[11:57] It’s not even just booting up a game 5 times, which a person could easily do naturally.
+[12:02] The grind to unlock the extra games in Sonic Mega Collection isn’t satisfying, and makes for a worse unlocking experience.
+[12:09] It’s so easy to create little unlockable prizes and little criteria for unlocking them, that their sheer number can become overwhelming.
+
+## Chapter 10: Using in-game currency
+[12:18] If you have a lot of goals you want to add and don’t want to pair up a specific item for a specific unlock, you can add an intermediate step.
+[12:25] In-game currencies work as a central point to help simplify an unlock system.
+[12:29] If you earn money that you can spend on prizes instead of earning the prizes directly, you don’t have to worry so much about matching the right prize with the right criteria, plus players can spend their money on the prizes they most want to have.
+[12:42] Super Monkey Ball: Banana Mania keeps the majority of its unlockable content in an in-game store where players can spend points they’ve earned through playing various game modes and earning achievements.
+[12:52] Most of the unlocks are cosmetic with extra characters, skins, costume pieces, and a whole lot of filters for the game’s photo mode.
+[12:59] There are also more expensive options that hold more modes, reverse versions of stages, deluxe stages, and more.
+[13:06] You can even buy a jump button!
+[13:08] It breaks most of the stages, but as an unlockable option it’s great!
+[13:13] The store system helps make sense of the huge amount of unlocks, gives players a lot to work towards over time, and helps players unlock exactly what catches their eye.
+[13:22] Let’s look at the other side. Unlocks that make you achieve something are a different animal.
+
+## Chapter 11: Achievement based unlocks
+[13:27] This is the set of unlocks where you have to complete a single, self-contained task and then you’re done.
+[13:32] It could be as simple as beating a level, or fly through these arches once, or choose some specific dialogue options.
+[13:40] Achieve criteria can be a great place to put bonus sections of a game. Super Mario World’s unlockable secret stages are one of its most memorable features.
+[13:49] In tons of the game’s levels, there are hidden exits that lead you to a secret Star Road, full of gimmicky and unique stages to play.
+[13:56] Get through the Star Road and you get access to the Special World with even MORE crazy gimmicks that put a new creative spin on the usual Mario level design.
+[14:05] Completing each stage in the Special World would even give you extra visual changes that persisted through the rest of the game, like how these Koopas would wear strange Mario masks.
+[14:14] The secret exits aren’t THAT easy to find, but they’re easy enough that most players will stumble onto one by exploring just a little.
+[14:21] Once a player finds one of the doors and enters the Star Road, they’ll be on the lookout for more hidden doors for the rest of the game, and there are plenty to find, even in the Star Road itself.
+[14:32] The hidden-but-not-too-hidden nature of the doors and the unique persistent prizes made Super Mario World feel like it was hiding something worth finding around every corner.
+[14:42] There’s a funny thing that happens as an achieve criteria gets more and more difficult. Look at superboss rewards.
+
+## Chapter 12: Rewards for super bosses
+[14:50] Your reward for beating Ruby Weapon, the most powerful boss in Final Fantasy 7, is the Desert Rose, which can be traded for a gold chocobo.
+[14:59] Gold Chocobos let you into the area that holds the ultimate materia, Knights of the Round. But Ruby Weapon is the toughest boss in the entire game.
+[15:07] There’s nothing left to beat that you couldn’t beat WITHOUT the Knights of the Round. Or you got Knights of the Round yourself by getting your own Gold Chocobo.
+[15:14] Either way, the prize for beating the game’s toughest challenge is theoretically cool, but practically useless. It’s like winning the key to a lock you had to break on your way in.
+[15:24] For the most difficult achieve criteria, it might help to think of the prize as a certificate, not a coupon.
+[15:30] Those little nods I mentioned earlier work as prizes here.
+[15:33] Kingdom Hearts 2 has bronze, silver, and gold crown rewards for completing three special
+[15:39] end game tasks - beating every Data Organization boss, completing every special mushroom heartless minigame, and defeating the “Lingering Will” superboss.
+[15:49] In Breath of the Wild, completing every shrine in the base game gives you the Tunic of the Wild, which looks like the classic series outfit.
+[15:57] What do you get In Final Fantasy VIII if you beat Omega Weapon? Proof of Omega. This tutorial option line.
+[16:04] You did it…okay maybe these rewards should be a little cooler than that.
+
+## Chapter 13: Cheat codes as rewards
+[16:10] Powerful but normal items might not be a great idea, but there are other worthwhile things that affect gameplay that you can lock behind the most difficult Achieve criteria.
+[16:19] Difficult achieve unlocks are a perfect place for cheat codes and other game-breaking things.
+[16:24] The kinds of players that are able to complete more difficult achieve-type criteria are the people who know the game the best.
+[16:30] At this point, they can likely do anything the game throws their way, so giving them cheat codes won’t break the experience for them.
+[16:37] Adding a little expectations-breaking fun through infinite health, or big-head mode, or some other bonus that would otherwise break a game fits well.
+[16:46] Look at Goldeneye. The top rewards involve beating levels extremely quickly.
+[16:50] The prizes you get for them are things like unlocking the golden gun that insta-kills in one shot, 2x rocket launchers you can use in levels that really don’t need rocket
+[16:59] launchers, slow animations for NPCs, or DK mode, where characters have huge heads and arms.
+[17:07] They totally break the game balance, but the people getting these cheats have already proven themselves experts at it.
+[17:12] They’ve wrung a lot of enjoyment out of it already, there’s not much else for them to do, so making the game a quasi-parody of itself with weird cheats helps wring out a little more fun.
+[17:23] OK, that’s a lot to take in, but if you want to see how small tweaks can make big differences in how an unlock system feels, take a look at the entire Super Smash Bros.
+
+## Chapter 14: Smash Bros unlock case study
+[17:34] series.
+[17:35] It started with fun unlockables, and game to game made small but significant changes to how its prizes and criteria were combined.
+[17:43] Not all of the changes worked out. Smash 64 doesn’t have a ton of things to unlock.
+[17:48] There are only four characters, one stage, some item setting options, and a sound test. But it makes up for quantity with the unusually prominent role they play.
+[17:58] First, the game makes it immediately clear that there are secrets to discover. The intro cutscene, the first thing a player sees, highlights and hypes up the secret characters.
+[18:07] The sizzle reel shows mysterious silhouettes, and the characters are fuzzed out on the character select screen.
+[18:12] The criteria to unlock each character is pretty straightforward: Beat the single-player mode once, beat it once but kinda fast, beat the game on normal or higher without using a continue, and complete the target bonus stage with each of the starting characters.
+[18:27] The goal of these unlocks isn’t to keep the characters away from the player. It’s to reward them for playing the game. However, each character is a double-unlock.
+[18:36] Once you satisfy the basic criteria, there’s a music stinger, a warning screen, and then you play a one-on-one match against the CPU.
+[18:43] Win, and you unlock the character. For a new player, the extra match raises the stakes, and you get to see exactly what you’re fighting for.
+[18:51] The item options, sound test and stage unlocks are more accumulative, requiring you to play 100 VS. mode matches and beat the single-player modes with all the characters.
+[19:02] Even though the game doesn’t have a ton of unlocks, they’re spread out in a way where a new player will find them more evenly throughout the early stages of the game.
+[19:09] In an era without as much internet access, there was mystery in the system, even if there wasn’t all that much to unlock.
+[19:17] Smash 64 was the seed from which the series’ unlock approach sprouted.
+[19:22] Super Smash Bros Melee expanded every aspect of the first game, and its approach to unlockables was no exception.
+[19:28] Melee has 11 unlockable characters, 11 stages, a few extra game modes, and an avalanche of trophies.
+[19:36] With more unlockables, the criteria for each one could become more complicated. Most of the modes have at least a few unlocks tied to them.
+[19:44] Some characters are unlocked by playing through the new adventure mode or tied to completing specific event mode matches.
+[19:50] Some are entirely accumulative, unlocking when you’ve racked up 20 hours of playtime or by just trying out all the starting characters.
+[19:57] Like Smash 64, you don’t know when something new will pop up, and again with the new characters, you’ll have to conquer them once to claim them for yourself.
+[20:05] The higher bar for a lot of the unlocks does risk keeping players from accomplishing them, so there’s also a safety valve.
+[20:12] There are multiple ways to unlock characters, and the backup criteria is something accumulative, where you simply play enough matches in versus.
+[20:20] Sooner or later, everyone gets a chance to get everything. Super Smash Bros Brawl has yet even MORE things to unlock.
+[20:28] Everything from before, but more characters, more stages, trophies, stickers, and even music tracks.
+[20:35] The approach is the same, but there’s a new secondary way to unlock characters centered around the new Subspace Emissary single-player mode.
+[20:43] There’s even a new challenge mode with a grid of minor unlockables listing their criteria.
+[20:48] Plus, if you find something in there you really want but don’t want to bother working for, you can just force-unlock the prize immediately. With a hammer.
+[20:56] There’s so much to unlock that the game really can play around with the variety of criteria, and players will almost constantly find something new they’ve just unlocked.
+[21:06] After Brawl, Smash Bros for 3DS and Wii U took a slight step back from unlockable stages and characters.
+[21:13] Extra side content like trophies and music were largely unchanged, and hey, there was even more of it! But the main unlockable content was toned down significantly.
+[21:22] Most of the game’s large roster is available at the start, and in contrast with the previous game, there just isn’t that much left to unlock.
+[21:30] It’s not a major problem, but it’s a touch underwhelming. Instead, there’s an entirely new set of things to unlock. Custom Moves!
+[21:38] There are 376 custom moves to unlock by random chance through playing the single-player modes.
+[21:44] You can barely influence what character’s custom moves you want to get, and the system allows you to get repeats.
+[21:50] If you’re looking for a specific character’s custom move, you have to keep playing with them over and over to increase your chances and then just hope the game randomly rewards you.
+[22:00] It’s a gacha-influenced system and the lack of control you have over the outcome makes it a far less satisfying one to use.
+[22:07] And custom moves are massively unbalanced anyway, largely banned from tournaments and unusable in online public matches, so maybe you’re better off not trying.
+[22:17] And now we’re up to the present. Smash Bros Ultimate. They got rid of the custom moves! That’s a good start.
+[22:25] Ultimate starts with the 8 original characters from 64 and hides the other 63 characters as unlockables.
+[22:31] The characters are given out at regular intervals through playing the single player modes or basically any kind of match, and with such a large roster you’re unlocking new things constantly.
+[22:42] The sheer number of them and regularity at which you’re getting a new character can make them feel a little less special.
+[22:48] It’s back to the problem of not feeling like you as a player are doing anything specific to get rewarded with this character. It’s a minor flaw, but you can feel it.
+[22:57] Smash Ultimate may not have the most rewarding unlocks, but the speed and randomness without repeats at least give the game an exciting first impression.
+[23:06] Boy, that’s a lot of stuff.
+
+## Chapter 15: Conclusion
+[23:10] Stop me if you’ve heard this before, but this is scratching the surface of what unlock systems can do.
+[23:15] Head to the comments and let’s talk about some of your favorite unlocks, especially satisfying accomplishments and really cool prizes.
+[23:23] Unlocks aren’t complicated, but the complexity of what they can bring to a game is immense, and pairing the right unlock criteria with the right sort of prize can be the difference between something satisfying or a weird grind.
+[23:38] *chill vibes outro from Bayonetta 2*

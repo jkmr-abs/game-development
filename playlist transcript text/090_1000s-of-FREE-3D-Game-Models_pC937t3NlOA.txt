@@ -1,0 +1,96 @@
+Title: 1000s of FREE 3D Game Models!
+Playlist index: 90
+URL: https://www.youtube.com/watch?v=pC937t3NlOA
+Segments: 74
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction to Quaternius
+[0:00] hello ladies and gentlemen it's Mike here at game from scratcher today I'm going to show you where you can get thousands of free game ready models a lot of them animated and rigged and
+[0:08] ready to go and your first guest might be you mean asset Jesus Kenny well yeah you can go to Kenny and L and get a ton of assets which by the way it's Kenny
+[0:17] k-e-n-n-e-y dot NL but no we're not talking about him today we're talking about his evil cousin quaternius and quaternius is available at quaternius q
+[0:27] u a t e r n i u s.com by the way there's nothing about them that's evil it just made sense to say it at the time and as
+[0:35] you can see here he has a ton of low polygon packs available across a wide variety of genres from animated mechs to
+[0:42] spaceships to sci-fi building kits two medieval Villages and more so we're gonna take a look at some of these today we'll start off with uh say the Ultimate
+[0:50] Building pack and then we'll look at a couple of others like for example the um I don't know which one are we gonna pull down we'll grab this one here the
+[0:58] tune shooter kit it's one of the newer ones here released in December 2022 we've released this these things for years all kinds of things in the packs you want to go ahead and grab them
+[1:06] they're available up on Google Drive so what you want to do is open up the Google Drive just come to this folder right here and click download this will
+
+## Chapter 2: Downloading assets
+[1:13] generate a zip file of the contents and download it to your machine it can take a little bit of time for Google Drive to do this I don't know why maybe Google
+[1:21] just doesn't have good servers I don't know but yep there it goes now it's going to go ahead and download none of these things are really huge between like 20 and 100 megabytes in size so
+[1:30] with that downloaded let's go take a look at what we got so we're gonna head on over here to our downloads folder right there there is a ZIP file that it
+
+## Chapter 3: Exploring character models
+[1:37] generated just go ahead and extract that guy out one of the really nice things about all of quaternius's packs is they have a number of different file formats
+[1:45] in them uh at least generally they do so let's go see what we got for character so here you can see you've got blender fbx gltf and obj formats here by the way
+[1:54] if anything is going to be animated you're not going to want to use the obj that's gen tends to be a static so here we've got a three different soldiers
+[2:01] going on here I'm gonna open up the um uh which one did I pick the character Soldier so here you can see the
+[2:08] character in action as I mentioned earlier on fully rigged so we got a ton of different weapons on this guy so let's go ahead and check out one of the
+[2:15] animations so let's do idle shooting and play boom boom boom obviously you would hide the weapons you're not using
+[2:23] in your game logic so if you don't need the sword you would hide the sword um or of course if you're not using this in a game you can just go in here and
+[2:31] basically hide all of the weapons that he doesn't need like so so if you want to just have the gun you could just leave it to just a particular gun but you can see how game ready these things
+[2:39] actually are because he's got a ton of different weapons up and going they can all be configured on and off so you're looking at about 10 or 15 different
+[2:46] weapons this guy is rigged to use a ton of different animations here as well so see his death animation in action and let's check out that animation go ahead
+[2:54] and play that boom so that is just one of the characters in this pack a ton of different packs and again there are building packs sci-fi mods or the kit
+[3:03] packs Etc I'm also going to show you you a top tip while I'm here one thing you may have noticed here is when I opened this asset up I got his UI and this is
+
+## Chapter 4: Blender UI tips
+[3:11] one of those things I've hated about blender since day one you probably don't like it as well when you're opening up a blend file so any blend file so let's
+[3:18] open up this enemy blend right here what you can do is come in here and click this little gear and turn off load UI then you're going to get the the well
+[3:26] the low the UI is already loaded but if that was fresh uh you would have just gotten a standard stock UI now the problem is when you open up a blender
+[3:33] asset by double clicking it it doesn't you get the option of turning that option off so if you don't want someone's weird UI layout automatically
+[3:41] loaded what you can do is go into edit preferences and then go on down to a system oh no sorry not system save and load and turn this guy right there off
+[3:50] so turn that off and then uh quit like so and now when I grab one of these characters grab the Hazmat
+[3:58] character I will get the default blender Loadout which is so much nicer in my opinion so a little top tip if you're a blender user and you hate that default
+[4:06] Behavior Uh that is um how you can turn that off so a little bit of a side track here but you can see another one of the characters again a number of different weapons defined for
+[4:15] this guy like I literally over a dozen different weapons a ton of different animations available for each one they're all game ready as you saw from
+[4:23] the uh the directory here available in not only blender also fbx which is going to be ready to go in like Unity or Unreal Engine immediately gltf which
+[4:31] should play incredibly well with the Godot game engine uh and other like online engines such as play canvas and obj which is kind of a universal but
+[4:39] static file format so you can use it guys just about wherever you want you also have a number of environments here so blend settings here let's see what
+
+## Chapter 5: Environment models
+[4:47] we've got going on um tank all right let's open up tank let's see what tank looks like
+[4:55] and look don't don't there you go little tank it's actually kind of cute so that's the kind of stuff
+[5:03] you're getting in these packs and you're getting them in a plethora of formats which I very much appreciate so that is one of the assets let's go take a look at another one that they've got here
+[5:12] something a little bit different so let's do uh uh this is the one I showed from this the the thumbnail so I'm not gonna do it by the way this is a nice
+[5:19] pack one of the things I would like if I could give feedback to uh quit turning us about these packs is he never has the overarching model from what I've seen so
+[5:26] this demo level all put together I'd love to see that included in the scene as well instead of all the the modules and stuff that go together to create this let's go ahead and check out uh
+[5:35] spaceships are pretty straightforward uh let's go check out medieval village all right so go ahead again we'll download it uh once again same processes come on in
+[5:43] here and get Google to do a download of it we'll create a zip and bring the file down if you want to support him by the way on patreon uh he's obviously there
+
+## Chapter 6: Patreon and tutorials
+[5:52] and what you can do is basically click here and do the one dollar for all the files in one zip file uh so if you don't want to download everything individually
+[6:00] from uh you know you know Google Drive you can actually grab it this way through supporting them in Patron by the way he also has a number of different
+[6:08] tutorials here which are sweet he's actually I forget whose style he took away here this kind of single image layout um but you're gonna like it so if you
+[6:16] want to do a run animation he actually walks you through the process of creating an animation very simple uh in uh blender and there are a number of
+[6:25] these little quick and dirty uh tutorials here here's how you can easily create hair in just like these animated gif kind of formats so uh some nice
+[6:33] little quick tip tutorials also available on the site cortarnius.com all right so let's go see what that other pack looked like so head on over here
+[6:40] and back to to my downloads folder so medieval village pack let's go ahead and we'll extract that one out
+[6:49] all right there you go and generally again multiple different formats so let's look at the building side of things oh one question you should probably be asking and you should always
+
+## Chapter 7: Licensing and usage
+[6:56] ask is what about the license and the license is cc0 universal which is a very very liberal in what it allows you to do
+[7:05] all right so let's go to buildings so here you see it's got a blender fbx format and obj let's go check one in blender so we've got the in the blacksmith and so on let's open up the
+[7:13] blacksmith see what that looks like so this is kind of the medieval village pack and again just straight out ready to go which is uh very cool so if you're
+[7:22] trying to create a game environment you can easily do so rid these models easy and ready to go so let's pull another one in for example file in oh sorry file
+[7:32] um I'll append it and let's grab the mill all right yeah Mill
+[7:39] object bring those guys in move that over so you can see you could quickly create a
+[7:47] medieval village get it up and going good quality assets they're um kind of in the style of cinti uh and you could probably mix and match these
+[7:55] in with cinti paid assets without too much work now there is a kind of a variety of content across the site so
+[8:01] ome of these other assets are uh a much different style the newer stuff is a little bit more consistent in the cartoony style and then we've got some
+[8:10] like the stylized nature package a little bit different in the go these guys are a bit more on the cinti side of the character style
+[8:18] um this is a little bit on the different side it's actually probably one of my favorite artistically uh but there's a pretty good consistency of style across
+[8:27] them but as you can see over the years I actually think he's improved his art capabilities too and some of the early stuff is like really low polygon uh so
+[8:36] you're gonna find probably you're gonna prefer the later stuffing here but some of the isometric stuff from early on is still quite useful so if you're looking to create a low polygon games definitely
+[8:44] one of those websites you want to be aware of well available aware of quaternius.com is the place to be again
+
+## Chapter 8: Conclusion and resources
+[8:53] all three cc0 assets so if you don't know Creative Commons is a very liberal license that allows you to use them in commercial games uh he didn't even do an
+[9:02] attribution version so you don't even have to put aim in the credits or anything like that very generous in that regard so if you do like what he does do be sure to check out his uh Patron to
+[9:11] help support him so again probably well I imagine there's yeah there's there's well over a thousand Assets in this bundle across the board and it does keep
+[9:19] adding more so you're going to want to keep an eye on that so if you're looking for low poly 3D models quaternions is another one to check out and of course uh there is still old asset Jesus out
+[9:28] there not calling you old Kenny uh but I figured I should mention you as well uh Kenny uh which you probably already know of as well and quaternius both uh doing
+[9:37] a yeoman effort at bringing the world of game development to more and more people and when you're just starting out and you need assets it's wonderful it's more encouraging in your game if your game
+[9:46] looks kind of good and these are all game ready and ready to go which is somewhat invaluable so if you're looking for a game development assets hopefully this video helped you let me know what
+[9:53] you think comments down below talk to you all later goodbye

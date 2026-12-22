@@ -1,0 +1,80 @@
+Title: Open World Witch Academy RPG | Devlog #1
+Playlist index: 94
+URL: https://www.youtube.com/watch?v=MVeQgozUYWo
+Segments: 60
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction to glimmerwick
+[0:00] welcome to the first ever songs of glimmer Wick devlog I'm Danny webon founder of eade Studios we're a small
+[0:08] team making games with a focus on setting exploring the oceans of non-combat game design in this series
+[0:15] we're going to show off stuff about the game cover what we've been working on talk about our production challenges and occasionally talk a bit of design
+
+## Chapter 2: Game overview and core loops
+[0:24] philosophy songs of glimmer Wick is an open world Woodland fantasy Adventure game where the magic of the world is music so you'll gather spells that you
+[0:33] cast by playing short
+[0:37] [Applause]
+[0:45] [Music]
+[0:48] songs you can improve your Mastery of spells by improving your score in a guitar Heroes rhythm game there's a farming Sim component where you can
+[0:57] build out a garden in a non- tedious way way using your music magic the farming isn't just a Skinner box though it's
+[1:04] definitely a hefty auxiliary Loop that serves the real meat and potatoes of the game which is this absolutely sprawling Adventure RPG seriously this game is
+[1:13] turning out to be epic the world feels huge there are so many characters memorable quests setpiece moments and
+[1:22] Visually distinct areas honestly I can't believe how big this is turning out to be it is way way bigger than our last
+[1:30] title East Shade speaking of East Shade East Shade is our Studio's last title which was a firstperson open World adventure where you play as a traveling
+
+## Chapter 3: Studio history and philosophy
+[1:38] artist it came out in 2019 and was sort of a mid-tier Indie hit selling over a qu million units and grossing over $3
+[1:46] million worldwide so this game is being funded off of the revenue of that game and while this new one looks quite different we're keeping a lot of the
+[1:54] same design philosophies with the nonviolent game loops and a focus on setting and and also having a lively fully voice acted world uh filled with
+[2:03] characters and small
+[2:05] [Music]
+[2:07] stories while that is beautiful to know would you mind doing it
+[2:13] elsewhere some of us are trying to sleep so the team building this game is
+
+## Chapter 4: The team and voice acting
+[2:20] myself programmer Tech artist bit of design and a smattering of other stuff my wife Jacqueline who was the lead
+[2:27] artist and lead designer she Drew just about everything you see and the whole highle design and world are hers she actually came up with the initial pitch
+[2:36] for the game back in 2016 when farming Sims were basically still Uncharted Territory very different landscape now
+[2:44] obviously then we have another full-time programmer Jenny from England who is doing most of the coding these days we've got an animator masaki from Japan
+[2:52] who is doing the Lion Share of the animations and finally we have our composer Phoenix who did the amazing e shade soundtrack by the end of
+[3:00] production that list will probably be longer especially once we get to voice acting where the credits will absolutely explode the game will be entirely voice
+[3:08] acted we think it adds so much life and variety to the world and it's another thing I think we're good at I think we're good at casting and and organizing
+[3:15] it and we've got the budget to do it um and I think it helps set our games apart as well if you happen to be a professional voice actor uh feel free to
+[3:24] give me a follow on Twitter at eade or the games Twitter at glimmer Wick and the end of production we will do an open
+[3:32] audition just like we did for East Shade probably not super useful to hit me up right now uh because we we tend to get
+[3:39] so many auditions that I don't really keep a running list during development because voice acting locks in the script
+[3:45] we wait till the very very end of production I want to talk about the
+
+## Chapter 5: Questing as the backbone
+[3:54] questing for a minute because I really feel like it's the strong suit of our studio at least one of the strong suits and kind of the backbone of this game
+[4:02] whereas in a lot of simulation style games where the quests feel strapped on to give goals the simulation Loops in our game it's the other way around the
+[4:11] stories and characters are the stars and a lot of the game's auxiliary Loops like farming potion brewing moth racing yes that's right I said moth racing are
+[4:20] things you do to progress the quest lines it's much more like a traditional RPG in that sense we try to make all the
+[4:28] quests memorable whether that's through character development novel narrative predicaments setpiece moments or novel things we ask the player to do we put a
+[4:36] lot of our production muscle into the quests and I think if you like adventure games in general this game is totally going to be your jam if you happen to
+[4:44] have played e shade and like the questing in that I think this game's quests are even
+[4:55] [Music]
+
+## Chapter 6: Non-tedious farming mechanics
+[4:57] stronger I mentioned the G gardening SL farming in glimmer Wick is non- tedious so here's what I feel like is the
+[5:04] gameplay balance in most farming Sims you're doing a lot of daily tasks like watering crops one at a time chopping
+[5:12] trees one at a time laying plots harvesting and reeding it's sort of a Mindless maybe therapeutic ritual that
+[5:20] you continue to do every day and it commands a lot of your game time every day eventually after putting tons and tons of hours maybe you get into some
+[5:29] automation that frees up some time and that's cool and all but we're using our farming game Loop in a different way like I said in the intro our games are
+[5:38] focused on setting above all so we've changed that balance significantly where the vast majority of your time is spent
+[5:45] exploring and questing right from the start of the game you can use your music spells to enchant your tools and they do
+[5:52] a lot of this work for you as long as you have enough Mana you can cue them all up and watch them go or even just run off and leave your little buddies to
+[6:00] do their work and speaking of exploring did I mention this world is freaking sprawling so given so much less time is
+[6:09] devoted to farming it frees the player's Focus for the adventure aspects of the world now freeing the player to Adventure doesn't just magically mean
+[6:17] they'll have more Grand adventuring we've got to do the work and you know work that much harder to make sure the world is actually filled with grand
+[6:26] Adventures fortunately I feel like that's just our Forte as a studio for instance here's a derelict Gondola I
+[6:33] fixed and it's taking me up into the mountains to search for a fabled place called The Temple of
+[6:43] Silence okay that is all for this Dev blog folks thanks so much for watching hey if anyone has any questions for me
+
+## Chapter 7: Community call to action
+[6:50] about our game about game development about starting an indie Studio or anything like that feel free to ask in the comments and next video I'd like to
+[6:59] have a community questions section at the end and of course if you dig this kind of video please don't forget to like And subscribe and hit the Bell icon
+[7:07] if you want to be notified when we drop a new one and hey if you are digging the game you're seeing here you're thinking hey this game looks pretty cool I think
+[7:14] I'd like to play it oh boy howdy would I be excited if you headed over to steam and gave us a wish list I'll leave a link to the game in the description you
+[7:23] can also just search songs of glimmer Wick um on Steam and you should be able to find it that way pretty easily all right we'll keep chugging on this
+[7:31] game and see you next video Maybe

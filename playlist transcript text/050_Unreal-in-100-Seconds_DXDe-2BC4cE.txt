@@ -1,0 +1,43 @@
+Title: Unreal in 100 Seconds
+Playlist index: 50
+URL: https://www.youtube.com/watch?v=DXDe-2BC4cE
+Segments: 23
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction to Unreal
+[0:00] Unreal Engine a suite of developer tools for building world-class interactive 3D experiences it was created by Tim
+[0:07] Sweeney at epic games in 1995 is written in C plus and was originally designed for first person 3D shooter games today
+[0:14] it's used to build AAA games like fortnite for visual effects and TV shows like the Mandalorian VR simulation and medicine and aviation in addition to
+[0:22] Independent games by developers like you at its core the engine provides a standard architecture for implementing highly complex requirements like 3D
+
+## Chapter 2: Core engine features
+[0:30] rendering physics animation Ray tracing and a lot more all this magic is accessible via its visual editor where you can easily create levels and fill
+[0:38] them with 3D objects called actors than to make a game interactive it provides a visual scripting language called blueprint where you can program game
+[0:45] logic without ever writing your own C plus code when your creation is complete unreal can package it for desktop mobile and virtually any game console or VR
+[0:54] platform to build the next AAA billion dollar game franchise right now download the epic games launcher install on real engine and create a new project first go
+
+## Chapter 3: Setting up a project
+[1:02] down to the content drawer which is where all the game assets are saved from here we can right click to create a new level then from the top nav bar add our
+[1:09] first actor to it like a shape that the player can collide with it's currently invisible but we can change the view mode to wireframe to view its geometry
+[1:16] and notice how it's been added to the outliner here which is a hierarchy of your game objects if we select the cube we can now modify its properties its
+[1:24] physical shape is defined by a mesh which we can modify in isolation by clicking it to make it look cool though we need to apply a different material to the mesh we could create a new material
+
+## Chapter 4: Lighting and materials
+[1:32] from scratch or use one from the built-in starter content looks cool but now we need some lighting we could add a light actor or better yet use the
+[1:40] environment light mixer to quickly add lights and atmosphere to the level now we need to create some land let's go into landscape mode choose a material
+
+## Chapter 5: Landscape and physics
+[1:47] like Moss or gravel then create it we now have a flat surface to walk on and we can sculpt it into mountains and valleys with the brush tool now go back
+[1:55] to selection mode select the cube and tick the box to simulate physics when you click play you should now see the cube roll down the hill but a game needs
+
+## Chapter 6: Game logic with Blueprints
+[2:03] a controllable player so let's add a character actor to the scene and now it's time to do some actual programming with blueprints create a Gamo blueprint to define the rules and scoring system
+[2:12] of your game then another blueprint for the character then give the character a brain with a controller blueprint if we open that blueprint we can start coding
+[2:19] game logic here in the event graph begin play runs when the level first loads while tick runs on every frame now there are tons of built-in functions that you
+[2:27] can run in response to these events like print string we can execute this function on every frame by connecting it to the tick event and now when we run
+[2:34] the game It Won't Stop Printing hello world with blueprints you connect events nodes functions and variables together to create interactive game elements this
+
+## Chapter 7: Wrapping up
+[2:42] has been Unreal Engine in 100 seconds hit the like button and let me know if you want to see a full unreal tutorial in the comments thanks for watching and
+[2:50] I will see you in the next one

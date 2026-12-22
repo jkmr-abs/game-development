@@ -1,0 +1,82 @@
+Title: Educational Games: Crash Course Games #15
+Playlist index: 74
+URL: https://www.youtube.com/watch?v=ORSUg0C8qR8
+Segments: 62
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Learning through gaming
+[0:00] Hi, I'm André Meadows and this is Crash Course Games.
+[0:02] We've looked at many types of games in this series, from card games to board games to video games, and all of these games share one common characteristic: They require learning.
+[0:11] They teach us the rules of the game world, otherwise we wouldn't be able to play them. Even a simple game like Rock Paper Scissors requires the players to learn the rules to participate.
+[0:19] But players can also go beyond these basic rules by learning strategies and techniques to increase the likelihood of a win.
+[0:25] So this might mean figuring out which combination of buttons will produce Sub-Zero's Arctic Blast, or understanding the odds of getting dealt certain cards in a poker game, or how to grip and release a baseball to throw a curve.
+[0:35] But today we're going to focus on games designed to educate both within and outside the game's world. Educational games have been around for thousands of years.
+
+## Chapter 2: Defining educational games
+[0:43] They attempt to balance entertainment and fun with learning, and some have been more successful than others. So today we're going to focus on a few of the successes in educational gaming, and take a look at what exactly they're doing for us, and how.
+[0:53] [Theme Music]
+
+## Chapter 3: Chess and academic skill
+[1:02] An educational game is a game explicitly designed to teach its player a skill, like how to add fractions, structure a sentence, or fly an aeroplane.
+[1:10] And these games are designed with the intent to help players apply these concepts outside the gaming universe. For example, there's this educational game that's a descendant of the 6th century Indian game chaturanga.
+[1:20] This game spread to Persia in around 600 CE and was adopted by Muslims out of the Islamic conquest of Persia.
+[1:26] Eventually, through Moorish conquest of Spain, it spread into Europe and became known as the King's Game.
+[1:32] That's right, we're talking about chess, the world's most popular board game.
+[1:36] In 1750, Ben Franklin wrote that chess provided "several very valuable qualities of the mind... including foresight, circumspection, and caution." But what does chess teach us?
+[1:46] Well, when chess stormed Europe in around 1000 CE, it found its place as part of noble life.
+[1:51] The game was used to teach the art of war to young nobility as they believed chess stressed how war could be simplified to a series of direct choices.
+[1:57] Now, it's pretty difficult to prove that the rules of chess can teach us to be better generals, but a 2000 study on the effects of chess instruction found that there was a strong correlation between learning to play chess and academic achievement.
+[2:09] The researchers found that students who received chess instruction scored significantly higher on all measures of academic achievement, including math, spatial analysis, and non-verbal reasoning.
+[2:18] But not all educational games have to be so serious. With the arrival of video games, educational games gain a new platform to be engaging, but also fun.
+
+## Chapter 4: The Oregon Trail
+[2:27] Let's go to the Thought Bubble. In 1974, The Oregon Trail was released and it set out to teach children the rigors of the pioneer lifestyle.
+[2:34] It follows the journey of a wagon leader and his group of settlers as they leave Missouri to Oregon's Willamette Valley in 1848. But The Oregon Trail doesn't just teach players about actual life on the trail.
+[2:44] For instance, there is only a set amount of money and players are tasked with choosing the best combination of supplies before starting the journey, teaching players how to manage assets and balance resources.
+[2:54] These mechanics are also applied onto the trail too, like how players decide when to ration resources and trade. The game also teaches players how to predict the outcomes of their decisions.
+[3:03] For example, they have to choose wisely when to leave. Too early, and the oxen won't have food, but too late, and the party won't make it to Oregon before winter.
+[3:11] These choices teach players about short- and long-term consequences. Maybe Auntie May drowns because you're too cheap to pay for the ferry, and try fording the river instead.
+[3:19] Or you set a grueling travel pace, causing the health of your party to slowly deteriorate. The game even teaches some basic math components, like budgeting money and visualising abstract numbers like the depth and width of a river.
+[3:30] The Oregon Trail saw incredible success in schools in the 1970s and 80s, selling an estimated 65 million copies, and was even inducted into the World Video Game Hall of Fame in 2016.
+[3:41] Thanks, Thought Bubble! Now listen up, Gum Shoes. I know the widespread educational game is Where In The World Is Carmen Sandiego?.
+
+## Chapter 5: Carmen San Diego's impact
+[3:47] In this game, you track the whereabouts of a series of thieves, the last one being Carmen Sandiego. Players collect and solve clues about thefts in 30 countries before time runs out.
+[3:56] The game teaches people about geography, world cultures, astronomy, and history through problem solving.
+[4:01] The Carmen Sandiego software series was widely adopted in classrooms, reaching over 300,000 schools across the United States.
+[4:08] It has even been awarded over 90 educational and parent awards. Where In The World Is Carmen Sandiego? spawned a series of sequels. We had Where In Time Is Carmen Sandiego? in my school.
+[4:17] It also had books, tabletop games, an animated series.
+[4:20] And it also inspired an educational game show on PBS that ran for five seasons, attracting 5.5 million weekly viewers, winning its own fair share of awards, and giving us a catchy theme song from Rockapella.
+[4:31] [singing] Where in the world is Carmen Sandiego? And educational games have greatly helped those that have struggled with math.
+
+## Chapter 6: Math gaming classics
+[4:37] Two games stand out -- Math Blaster and my personal favourite, Number Munchers. The original Math Blaster came out in 1983, but it would be the remake in 1989 that was widely played in classrooms.
+[4:48] You see? Not all remakes are bad. The main hero, Blasternaut, and his robot buddy, Spot, had to save the universe by solving math problems, bringing them across multiple levels.
+[4:56] It was an exciting space adventure designed for players to practice simple math concepts through arcade-style play.
+[5:02] Number Munchers was released in 1986 to teach basic addition, subtraction, multiplication, and division. Players were presented with a grid of numbers and an objective to consume.
+[5:11] To advance, players had to eat the correct answers to the questions, like "divisible by 2" or "prime numbers", while dodging Troggles, which were troll-like characters that moved around the board changing numbers.
+[5:20] And if they hit you, they would make this sound like this. [makes weird noise] Players were given breaks in between levels with cutscenes, just like those seen in Pac-Man.
+[5:27] Games like these were popular in classrooms.
+[5:30] Eric Klopfer, author of Augmented Learning: Research and Design on Mobile Educational Games, said,
+[5:34] "These games were so successful because parents and teachers pushed for them because it was easy to see what students were learning, and that they were learning." "And students wanted them too because they were fun!" That brings us to the impact these games have on ourselves and our learning.
+
+## Chapter 7: The science of game learning
+[5:47] A 2014 study by University of Rochester Professor of Brain and Cognitive Sciences Daphne Bavelier found that action gamers excel at many tasks because they are better learners.
+[5:57] The researchers claimed and showed that playing action games expands our preparedness for performing daily tasks.
+[6:03] The study further found that when faced with a new perceptual learning task, action gamers performed the same as non-action gamers, but showed an accelerated learning curve.
+[6:11] The researchers tested players a few months later and found that action gamers still performed better than the control group.
+[6:17] So basically, the study argues that people who play games are able to learn new concepts more quickly.
+[6:22] And game-based learning also provides an educational environment much different from the rote memorisation common in classrooms.
+[6:28] According to Dr Susan Ambrose, Director of Carnegie Mellon's Eberly Centre for Teaching Excellence, educational games allow people to actually test the lessons they have learned, helping them retain the information as well as know how to use it in real life.
+[6:39] And Dr Ambrose's research also shows that good educational games allow learners to remain engaged with the material until it is mastered.
+[6:46] These games allow them to work through concepts and make mistakes in a risk-free setting. In other words, games provide excellent environments for learning because players don't have to worry about failing.
+[6:55] And these games do play a big part in our education system. In 2008, PEER Research Centre claimed that one-third of all American students have played an educational game as a school assignment.
+[7:04] So whether you're learning a strategy with chess and The Oregon Trail, munching numbers, or learning geography with Carmen Sandiego, educational games play an important role.
+[7:13] Moreso than most games, actually, because they so heavily influence what we learn and how we apply those skills in our real lives. And not only are you learning something, you're also having a good time.
+[7:21] Have you ever played two-player Donkey Kong Jr Math? It's actually more fun than you think. And by the size of the educational game catalogue on your smart phones, educational games are more prevalent than ever.
+[7:31] Now, if you'll excuse me, I gotta learn some geography because Mario is missing. Thanks for watching. See you next time.
+[7:37] Crash Course Games is filmed in the Chad and Stacey Emigholz Studio in Indianapolis, Indiana, and it's made with the help of all these nice people.
+[7:43] If you'd like to keep Crash Course free for everyone forever, you can support the series at Patreon, a crowdfunding platform that allows you to support the content you love.
+[7:50] Speaking of Patreon, we'd like to thank all our patrons in general, and we'd like to specifically thank our High Chancellor of Knowledge, Morgan Lizop, and our Vice Principal, Michael Hunt.
+[7:59] Thank you for your support.

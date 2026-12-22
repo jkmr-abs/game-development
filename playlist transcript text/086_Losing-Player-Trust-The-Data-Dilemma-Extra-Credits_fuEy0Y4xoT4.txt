@@ -1,0 +1,72 @@
+Title: Losing Player Trust - The Data Dilemma - Extra Credits
+Playlist index: 86
+URL: https://www.youtube.com/watch?v=fuEy0Y4xoT4
+Segments: 54
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: The limits of hard data
+[0:00] So much of today's gaming is driven by hard data, things that we developers can affix numbers to-- Sales, play length, review scores...
+[0:09] but in focusing on that hard data we have, at times, lost focus on all the things we can't track by absolute numerical metrics: Things like how much you trust or respect a company.
+[0:20] And, in the long run, that does matter. So, here's something that happens way too often in this industry.
+
+## Chapter 2: Risks of sequel over-reliance
+[0:32] Let's say a game comes out-- Let's call it Hecknomancer-- and it's great, and it sells really well. So, the company behind it will crank out a sequel.
+[0:41] Now, maybe Hecknomancer 2 isn't quite as good as the first one, but because it's a sequel to a successful game it will have a much bigger marketing budget this time.
+[0:50] And that, plus good residual word-of-mouth from the first game, will lead to it selling more copies than the original.
+[0:56] Now, the review scores for this inferior sequel will be a little bit lower, of course.
+[1:00] Maybe not as low as they should be, because the hype is real and reviewers are human beings, but lower all the same.
+[1:07] Hecknomancer 2's developers will see this dip in scores, and somebody on the team will no doubt bring it up to the rest: "Hey, those scores are looking worse than the last time."
+[1:17] but then, inevitably, this sort of internal criticism of the game will get shot down when somebody points to the sales numbers, because more people are buying this one.
+[1:26] They'll insist that the critics are just being elitist about it. "I mean clearly we're doing something right, because people are into this.
+[1:32] Look at those sales numbers!" And so, critique gets dismissed as people flocked to the stores.
+[1:38] Then Hecknomancer 3: Revelations comes along, with an even bigger marketing budget, because now the thing is a proper franchise.
+[1:45] And because Hecknomancer 2 was the game of the season last year even more people are gonna buy this one.
+[1:51] And once again those escalating sales numbers are pointed to as a defense against all internal critique, and the company plows forward.
+
+## Chapter 3: Impact of quality on sales
+[1:59] This is exactly how a great series gets driven into the ground.
+[2:03] Now obviously not all franchises are gonna see that sort of linear decline in quality. But in this scenario where review scores are slowly falling despite rising profits?
+[2:13] If you only look at the things that you have hard data for, skimming the surface level of that data rather than aggressively digging down into all of its root causes...
+[2:22] You won't see the real damage that diminishing quality is doing until it's too late. Because that slow deterioration in quality actually *is* having an impact on sales.
+[2:32] It's just buried and hard to see underneath all that other data.
+[2:36] Fans do fall out of love with a series once it starts to wear thin, and given enough time, the number of fans lost will simply outweigh what marketing money and name recognition can do.
+[2:48] This is where the idea of soft data comes in. You'll often hear that you can't objectively measure the quality of a game.
+
+## Chapter 4: Measuring soft data
+[2:55] And that's true, but we can measure something's relative quality. We do that all the time. Here - I'll show you.
+[3:01] Which is the better film: Mad Max: Fury Road, or The Emoji Movie? Now, I may not get a hundred percent agreement on the answer to that question, but I will get pretty clear data.
+[3:11] It's relative data, it doesn't give me a number representing the amount of quality each film contains, it just tells me how the two relate to each other. But that data is still valid.
+[3:21] The information it does convey is still helpful.
+[3:24] It still reflects the real world to the same degree that anything can, and if we ask that question again with another data point, like...
+[3:32] Which is better, Spider-Man Homecoming or Mad Max: Fury Road?
+[3:35] Which is better, Spider-Man Homecoming or the Emoji Movie, and so on then we can start building up an ordinal scale and that sort of relative, or positional scale, can give us data that is incredibly helpful for judging the actual quality of our games.
+[3:50] Heck, just do that scale for games in the Call of Duty series, or all of the Assassin's Creed games and I think you'll learn a lot.
+[3:57] While you're at it, throw Shadow of Mordor into that Assassin's Creed list as well, because there's (whispers) probably some very useful information to be gleaned from that comparison.
+
+## Chapter 5: Tracking player trust
+[4:06] But this goes beyond just rating how well liked games are. This extends to things like customer trust.
+[4:12] Trust is something that we basically never take measures of as an industry. But, we probably should, it's relevant to a lot of scenarios.
+[4:20] Like - here. Have you ever happened to see a company cram a bunch of particularly abusive micro transactions into a game you might otherwise love?
+[4:29] Take your time. I'm sure you can think of an example. Now, throwing those micro-transactions in almost certainly led to an increase in revenue.
+[4:36] Especially in the short term, and since all eyes are on that bottom line including them will be seen as the right decision. Even if players complain about it.
+[4:44] After all, the industry is all too aware of the fact - - that players will very often continue to purchase and play the games we gripe about.
+[4:52] Which... Fair, we do that.
+[4:54] But here's the problem: Looking at just those hard metrics and the bottom line, we basically have no way of actually telling what damage we might have just done.
+[5:04] I mean, maybe all of those complaints are just short-term griping from people who want everything for free! And in this case, players are generally fine with the microtransactions.
+[5:13] It could be, or, maybe putting those micro-transactions in the game actually *has* eroded your players' long-term trust.
+[5:20] And if so, that is a huge deal, even for the bottom line, because people might not immediately quit, or even change their playing patterns over one offense like this...
+[5:30] But there is a point past which, if trust dips low enough, players will just give up on a game or stop buying sequels, and stop giving you money.
+[5:39] And in either case, don't you want to at least know? You don't even have to get super sophisticated with it.
+[5:44] Imagine if, every three months, you gave your players a survey asking them to rate how much they trusted your company.
+[5:51] Or, arguably even better - imagine if we as an industry regularly asked players how much they trust a number of different game companies?
+[5:59] Just like that you would have a running timeline of your company's relative trust position.
+[6:04] It's not an absolute number, but it does show your place relative to the rest of the industry and gives you a sense of the long-term impact of some of your decisions.
+
+## Chapter 6: Balancing metrics
+[6:13] So, if your company takes a sudden nosedive on that chart, then you can review what you did last quarter and try to find the cause.
+[6:20] Or maybe some other company just shot up the chart all of a sudden... What did they do? Maybe you could take a closer look, crib some of their ideas.
+[6:28] When we talk about metrics and the use of metrics in this industry, it is important that we look at all the hard data we've been gathering - The things that are distinctly measurable with absolute non relative meaning.
+[6:39] But it's also important that we start finding better ways to gather some of that soft data, the things that we can't affix an absolute value to, but that still have very real meaning.
+[6:50] Because getting better at tracking that means happier customers, better long-term health for our companies - and hopefully, better games for everybody.
+[6:58] See you next week!

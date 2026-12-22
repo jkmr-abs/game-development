@@ -1,0 +1,92 @@
+Title: The Player Experience
+Playlist index: 83
+URL: https://www.youtube.com/watch?v=Fbxn0YEQ2o8
+Segments: 76
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Intro
+[0:00] [Music]
+[0:03] hi and welcome to experience points by university xp on experience points we explore different ways we can learn from games i'm your host dave ang from gamespace
+[0:12] learning by university xp find out more at university xp.com on today's episode we'll cover the player experience the player experience
+
+## Chapter 2: The Player Experience
+[0:20] is something that we all shoot for in game design that's because the player experience is what the player goes through when they play the game that experience
+[0:28] can be as simple as gamified mechanics and gamification a game space learning class a simulation or a serious game the
+[0:35] player experience dictates how your our creation our game is received by our users now player experience can be broken down
+[0:42] into six major areas which include motivation meaningful choices balance usability aesthetics and fun here's a review of
+[0:51] these six major areas of the player experience and what it's like to design for them when addressing motivation you have to ask the question
+[0:59] why is the player playing the game for an entertaining game it could be for the player to try something different to escape their everyday realities or to
+[1:07] satisfy their own curiosity for simulations serious games or games based learning that motivation will be different it could be playing as part of a class
+[1:16] work or another reason that isn't entirely clear yet no matter the application we can determine that their motivation is based on at least two different areas
+[1:24] those two areas include interest and a demonstration of competence interest is the factor that applies mostly to games for entertainment
+[1:32] that is because the player is interested in the game and wants to be part of the experience demonstration of competence is different when players demonstrate their
+[1:40] competence they are motivated to play and do well but they continue to play in order to improve this underlying motivation is important
+[1:48] for players to return progress and keep playing our games demonstration of competence gives the player the agency to continue to improve and get
+[1:56] better after the first play second play and subsequent plays this engagement demonstrates to themselves i can do this
+[2:04] i can win that demonstration of confidence and player motivation doesn't come without choice and not just any ordinary choice
+[2:12] meaningful choices are ways for players to demonstrate their confidence through what they choose to do those choices are broken down into three
+[2:20] different and distinct areas agency strategy and tactics agency is the ability for a player to make a choice if players do not have the ability
+[2:28] then they cannot make a choice in a situation or simulation plays out without any player input that isn't good for engagement so the availability and ability for players to
+[2:36] make choices is important the impact of those choices affects both a player's strategy and tactics strategy represents the player's overall
+[2:45] impact of their choices throughout the entire game and other opponents strategy represents a combination of a series of choices that affects
+[2:53] the game state tactics on the other hand represent a much smaller effect tactics are the results of choices that affect the game state or other players for a
+[3:01] limited duration often just one turn or less players must exercise their agency to make decisions regardless of their strategic or
+[3:09] tactical importance however the structure of those decisions is decided by the designer part of the impact of that structure comes from balanced design
+[3:18] balance is a tricky thing to design in games true balance is incredibly hard to achieve and is relatively unimportant if your goal is to maximize the player
+[3:26] experience though balance is important in maintaining a player's engagement with the game through the engagement curve the engagement curve balances periods of
+[3:34] high player intensity engagement with areas of lower engagement having a player engage constantly can be tiring on the other hand not letting them engage at all would be
+[3:43] boring that means that designers need to carefully balance both so that players can ideally engage in a state of flow flow state is the period when a player
+[3:51] is attempting a challenge at the height of their abilities they are competent in the activity but they are still challenged think about completing a speedrun of
+[4:00] your favorite platformer game like super mario brothers you know how to play the game you know what to expect from the game but you still need to concentrate on all
+[4:08] of the moves you need to make to play the game as fast as possible success through flow ends in periods of high intensity
+[4:16] celebration called fiero fiero is the universal cultural symbol for success and achievement in challenging and difficult scenarios
+[4:23] you've probably seen it before it's when we throw our hands up over our head in excitement this is an excellent outcome for players because they have invested in their
+[4:31] competency in order to earn a difficult reward the best games for balancing engagement are the ones that are described as easy to learn but hard to master they
+[4:40] introduce core mechanics and concepts that are easy for new players to learn and adapt to but the challenge becomes evident through play that play demonstrates just
+[4:48] how deep the game can be popular examples of this are go poker and chess players often spend their lives mastering these games
+[4:56] but they wouldn't have reached that point if the game was not playable that is where usability comes into the player experience usability addresses three questions for
+[5:05] the player that also affects their agency in making meaningful decisions those questions are what is happening in the game what is
+[5:13] happening to players and what actions can players take usability addresses core mechanics of the game those car mechanics focus on
+[5:21] what is happening in the game are points scored to win is it a race to the finish should players focus on their own success stopping others
+[5:29] or a combination of both what is happening to other players also affects the core mechanics of the game rolling right games are accessible for
+
+## Chapter 3: Mechanics
+[5:36] their high player accounts there are often no limits beyond components that would stop an unlimited number of people from playing
+[5:44] but in this style of game there is often no interaction between players think of bingo none of your actions affect my actions
+[5:50] and vice versa but there are other games like risk warhammer 40 000 and cosmic encounter where player interaction is critical
+[5:58] in these games everything that players can and will do is based on what other players do lastly the actions that players take affects the usability of the game
+[6:07] if i can only take actions that stop others then that game relies highly on contention if i can take actions that help me and stop others then i have more choices
+[6:15] if i can take actions that help me and only the players to my left and right i.e between two cities and seven wonders and my actions are even more informed
+[6:23] i must think about what i can do that puts me in the best position to win those usability choices are informed by the mechanics the designer has included
+[6:32] but often those mechanics are defined through both the rulebook and play designing in aesthetics goes a long way towards reinforcing the usability of the
+[6:40] game for players the five senses of sight sound touch taste and smell are what most people rely on to experience interpret
+[6:48] and make sense of the world many games will only use some of these senses but a more comprehensive approach i.e nectophobia demonstrates what games
+[6:56] are capable of demonstrating through sense digital games can also make use of interaction through features like haptics which provide physical feedback for the player
+[7:05] in the game environment tabletop games have yet to really advance in this area but they do communicate much through both style and
+
+## Chapter 4: Aesthetics
+[7:13] theme game style and theme promote and communicate something about the player experience beginning with the box's art much can be
+[7:21] gained by just reviewing the artistic choice from the box but more can be gained when aesthetics also inform player choice and style
+[7:29] this is evident in tabletop games like photosynthesis where shadows cast by trees prevent other trees from growing this is both a design and a stylistic
+[7:38] choice that is represented by actual taller tree pieces theme and mechanics the combination of motivation choice
+[7:45] balance usability and aesthetics will affect much of a user's play style but one of the strongest underlying motivations for the player experience
+[7:54] is fun fun is subjective in something that emerges from the player experience game designers cannot directly design for fun
+[8:01] rather the combination of the different elements that make up the player experience can set players up for a fun time but that fun is
+[8:09] never guaranteed this is all the more true with games based learning simulations and serious games where fun may not even be
+[8:17] the top design priority though educational applications of games here don't necessarily need to be fun they should remain engaging enough to
+[8:24] have players continue to play you can see this in classic game space learning designs like oregon trail and typing of the dead where fun comes
+[8:32] from the game design in addition to this players continue to engage in a way that helped them reach the game's intended learning outcomes
+[8:40] player experience can be a daunting task to design for but understanding motivation meaningful choice balance
+[8:47] usability and aesthetics goes a long way towards creating experiences where our players and students continue to engage that
+[8:54] engagement can earn them entertainment education or hopefully both i hope you found this episode useful if you'd like to learn more then a great place to start is with
+
+## Chapter 5: Conclusion
+[9:03] my free course on gamification you can sign up for it at universityxp.com gamification you can also get a full transcript of
+[9:10] this episode including links to references in the description or show notes thanks for joining me again i'm your host dave eng from gamespace learning by
+[9:18] university xp on experience points we explore different ways we can learn from games if you like this episode please consider commenting sharing
+[9:26] and subscribing subscribing is absolutely free and ensures you'll get the next episode of experience points delivered directly to you
+[9:34] i'd also love it if you took some time to rate the show i lived to lift others with learning so if you found this episode useful consider sharing it with someone who could
+[9:42] benefit also make sure to visit university xp online at university xp.com university xp is also on twitter at university underscore xp
+[9:50] and on facebook as university xp also feel free to email me anytime my email address is dave
+[9:56] universityxp.com game on

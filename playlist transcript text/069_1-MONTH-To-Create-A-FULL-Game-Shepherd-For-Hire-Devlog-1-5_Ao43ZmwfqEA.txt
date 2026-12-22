@@ -1,0 +1,103 @@
+Title: 1 MONTH To Create A FULL Game - Shepherd For Hire | Devlog #1/5
+Playlist index: 69
+URL: https://www.youtube.com/watch?v=Ao43ZmwfqEA
+Segments: 83
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Intro
+[0:00] so as you might have noticed I still haven't gone through the whole process of creating a game from start to finish and this will actually be my first real
+[0:08] task on this journey my challenge is to create a fully functional game in 1
+[0:14] [Music]
+[0:16] month hi everyone it's been one week into development the game's foundations are laid and I'm very excited to share my work with you if you haven't seen my
+[0:24] previous video make sure to watch it before it introduces this new series of devlogs setting up the scene and without further Ado let's roll back in time to
+[0:33] when it all started which is 1 week ago so every good game starts with a
+
+## Chapter 2: Day 1 - A Fresh Start
+[0:40] player right and in this game the player is a dog look at this good boy so I
+[0:47] started by animating the dog movement in the four directions and uh some things missing
+[0:54] here yeah that's much better now the shadow makes it feel much more Anchored In reality so after the movement I added a
+[1:03] simple Idol animation in the four directions a cutie little tail and after writing a quick movement script here we
+[1:10] go he seems so happy but there's something missing this is a Shepherd game right so we got to add sheep and
+[1:17] one sheep is probably not enough for our dog to feel Fully Alive I then decided to dive in my new a star path finding
+[1:25] asset documentation and yeah that was a lot to take in but I eventually wrapped my head around it so I implemented the flea
+[1:34] behavior on my sheep pressed play and yeah it's working it's working
+[1:41] yeah uh guys this was a very simple proof I had
+[1:48] to start thinking about sheep AI this is kind of like the Sheep's brain so I
+[1:55] started with a very simple AI the Sheep is constantly checking if his distance to the player is smaller
+[2:03] than a given threshold and if it is then he should better start running away so let's
+[2:10] test and yep then I'll stop before reaching the end of the map so let's make this AI slightly more complex how
+[2:18] could I reproduce the Sheep's hurting Behavior I started by implementing a simple aggregation Behavior so if the Sheep is not fleeing he will compute its
+[2:28] distance to the closest sheep and if this distance is bigger than a given threshold then he should be aggregating
+[2:35] towards this closest chap so let's add more sheep to test this behavior all right that's
+[2:45] enough okay let's test and yeah they seem to be running back towards the closest sheep they're
+[2:53] still fleeing but they seem kind of robotic just standing there and eating so I added a own behavior that would
+[3:00] trigger if they're not fleeing or aggregating and as you can see they're just picking a random Point around them
+[3:08] and going towards that point that makes it feel much more lively now and I think that wraps it up for day one I was
+[3:15] pretty happy with my first day I started with literally nothing and I now have this dog running around and bothering
+
+## Chapter 3: Day 2 - Frustration
+[3:24] sheep day two was all about refracturing but we'll get to that later I first started by adding simple obstacles and
+[3:32] adapting the pathf finding asset to take these obstacles in consideration and as you can see this worked out pretty well
+[3:39] the Sheep are effectively avoiding the obstacles they're not blindly running into them I was pretty happy with that now to the refactoring part so what is
+[3:48] refactoring it's a big word that means a lot of things you're basically taking a piece of code and doing modifications
+[3:56] inside it in order to make it cleaner or more scale ailable which means it will be easier later on to add some new
+[4:03] features for example and why is this frustrating well mainly because before and after refracturing the result in the game is exactly the same so as you can
+[4:13] guess it's not an easy task to show you the direct impact of what refracturing does on my game for example here it
+[4:20] allows me to easily change the Sheep AI parameters like for example the Sheep trigger flea distance and I can tune
+[4:29] this really high up or on the opposite I can tune this really low making the dog A Minor Threat to the Sheep but the main
+[4:37] outcome of this refactor is now the ability to add multiple flee targets to the sheep for example let's take a
+[4:44] random prop like this Carrow and we can add this to the flea Target list of my sheep and they will now behave with a
+[4:52] scarecrow the same way as they behave with the dog so day two was kind of frustrating because as I told you
+[4:59] refracturing doesn't change your game at all but it's something we developers do a lot if we want to make it on the long
+[5:07] run and being able to add a fleet Target that easily is a huge upgrade we will see that in future
+
+## Chapter 4: Day 3 - Barks & Bugs
+[5:16] days so I wanted to implement a bark that would scare the Sheep more than just the player movement but as you can
+[5:24] see this didn't really go quite as planned
+[5:30] okay so I fixed the bug and well this is starting to look like something and I
+[5:37] added some sound effects for my dog bar and of course sound effects for the
+[5:46] Sheep hey that's my studio name headphone users lower your
+[5:54] [Music]
+[5:56] volume okay that is way too saturated I'll fix that later first let's build a pen this pen will allow me to test the
+[6:04] game's feeling when I try to Le the Sheep In The Pen which is basically the game's objective all right I'm so
+[6:11] excited to try this now all this effort oh shut up you sheep all this effort to lead to this one moment okay this seems more complicated
+[6:20] than I predicted all right let's speed things up a
+[6:24] [Music]
+[6:28] bit
+[6:30] [Music]
+[6:43] all right there's a lot of work left so the first thing I did on day
+
+## Chapter 5: Day 4 - We Want Score
+[6:51] four was to create some invisible points in the pen and when the Sheep enter the pen they'll automatically go towards these points that that makes it much
+[7:00] easier to keep the Sheep inside the pen once they're in there I then started to work on the UI with a basic progression
+[7:07] bar that represents the amount of sheep that are left to be led in the pen and that surprisingly works out pretty well
+[7:15] so I kept working on the UI with a basic timer and there is a very handy animated clock in the mini fantasy asset packs I
+[7:23] could use that fits the job perfectly and again that worked out great
+
+## Chapter 6: Day 5 - Over Stimulation
+[7:34] day five was all about implementing the wolf and as you can see that didn't start really well he was
+[7:42] switching targets every frame so that led to a new kind of epileptic the wolf but after a few tweaks I was pretty
+[7:49] happy with the result the wolf acts Pretty Natural running around the herd and keeping a safe distance from the flock all right that's all nice and fun
+[7:58] but a wolf is here to eat sheep but just like every time I try to implement a new AI system this doesn't go as planned okay
+[8:07] let me explain you a few things here the number over the Sheep represents the amount of sheep in a radius around them
+[8:14] so that's kind of like their herd size and the Wolf will attack the Sheep only if they're isolated enough from their
+[8:21] herd so in this situation when the number over their head is less or equal than two
+[8:29] [Laughter]
+[8:32] okay so now that the wolf attacks let's make him eat the Sheep okay that's maybe a bit too much
+[8:40] look at this greedy the wolf so I made him take a break between two meals but something still bugs me out the attacks
+[8:49] feel shallow I need to add more juice so I started working on blood splatter particle
+[8:57] systems um blood splatter I said not fireworks and of course attack animations in four
+[9:06] directions and there we go that's exactly what was
+[9:14] missing of course I really enjoyed that day designing and implementing the wolf AI was overstimulating for my brain and
+[9:23] trying to make the attacks feel juicy was also very enjoyable at the end of the day I really felt like I accomplished something but I couldn't
+[9:31] call it a day without trying
+[9:34] [Applause]
+
+## Chapter 7: First Impressions
+[9:38] this if you enjoyed this first devlog hit the like button and make sure to subscribe to my channel if you don't want to miss the following devlogs
+[9:45] there's going to be one new devlog every week for a total of four or five devlogs and by the end of them if everything goes well you should be able to play the
+[9:52] game I'm very happy with my first development week starting from an empty project and slowly filling it with its protagonist is extremely satisfying I'm
+[10:00] having a lot of fun and I can't wait to keep building on it so see you next week and prepare to press
+[10:12] [Music]
+[10:19] play

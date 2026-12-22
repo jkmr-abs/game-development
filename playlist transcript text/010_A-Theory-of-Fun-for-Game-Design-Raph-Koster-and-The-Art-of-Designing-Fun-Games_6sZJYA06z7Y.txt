@@ -1,0 +1,67 @@
+Title: A Theory of Fun for Game Design | Raph Koster and The Art of Designing Fun Games
+Playlist index: 10
+URL: https://www.youtube.com/watch?v=6sZJYA06z7Y
+Segments: 49
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: The role of learning in fun
+[0:00] the responsive controls and precisely crafted levels of Mario the booming weaponry and sense of empowerment in Doom and the intricate systemic elements
+[0:07] at play in SimCity all might seem very different but they are united under a commonly understood purpose for games fun in his seminal book a theory of fun
+[0:16] Raph Koster argues that the fun of a game comes from its ability to provide us a rich possibility space for learning a space that grabs our attention
+[0:24] challenges us and reveals infinite depth for example tic-tac-toe as a simple game with a dominant solution is less fun
+[0:32] than goal a game with as many permutations as there are stars in the universe it's denser possibility space means we have much more to learn and
+[0:39] engage with cost to research that we are a pattern recognition species who thinks in cognitive chunks which means we can store an incredible array of patterns in
+[0:47] our head to bring to bear in games as he states games are concentrated chunks ready for our brains to chew on and are fundamentally about abstraction fun is
+[0:56] just the dopamine in our brains firing when it is presented with a new situation to learn from what the games teach us though chess teaches a strategy
+
+## Chapter 2: Classifying types of fun
+[1:03] and foresight civilization teaches us systemic analysis and resource management and a game like poker teaches us deception and reading people's lies
+[1:11] these are what he calls type 1 games games that are about thinking type 2 games are more about reflex based skills
+[1:17] so think of the precise inputs required in mario the combo memorization and execution in Street Fighter and the sharp reflexes you need in any shooter
+[1:25] he states fun is the feedback the brain gives us when we are absorbing patterns for learning purposes he concludes by claiming that an understanding of fun is
+[1:34] integral to our understanding of games as an art form and the games are fundamentally a creative art that gives us the ability to learn fun is about
+[1:43] learning then about learning new skills strategies and concepts in a confined domain that test us in a variety of cognitive and extra skills it seems so
+[1:51] simple but this is hardly the only conceptualization of fun we have had in our medium ever since a bug in the code of space invaders send aliens careening
+
+## Chapter 3: Flow and difficulty in design
+[1:59] faster towards us as we kill them we discovered the joy of difficulty escalation and this is now standard in every kind of game this maps onto a now
+[2:07] commonly understood phenomena flow theory which argues that a sense of engagement comes from having it that rises in proportion to our abilities from Mario to Tetris to doom
+[2:16] difficulty is ramped up over a game on both qualitative and quantitative grounds to keep us learning new things to provide a space for us to grow
+[2:24] continuously the host of conditions need to be met for this including having perceivable feedback for our actions clear goals and control over our
+[2:31] abilities games that have exceptional control allow us to feel fully agenting and then challenged over time puts us in this elusive flow state where time
+[2:40] itself washes away two other books Steve swings game feel and Michael sellers advance game design allow us to
+
+## Chapter 4: Applying design principles
+[2:47] better understand the differences between type 1 and 2 fun in game feel Swink argues that reflex based games need direct control polishing effects
+[2:55] and a mechanical context for example do not only has fluid controls but sound effects and music to amplify the frenzy and level design that incentivizes push
+[3:04] forward combat let's also not forget the importance of power-ups and scoring systems pioneered in pac-man and early arcade games which creates a context
+[3:12] that encourages the most fun type of clay combining these elements lets us examine why games are as engaging as they are Devil May Cry 3 has a variety
+[3:20] of versatile inputs that allow thrusts launches combos and weapon switching but also has a style meter that encourages creativity while SSX has a boost system
+[3:28] that encourages risky play all while layering in dynamic music to highlight the impact of your inputs in Michael
+[3:36] sellers work we get a better sense of how type 1 fun is crafted by creating systems and longer engagement loops games like civilization and SimCity
+
+## Chapter 5: Limitations of the fun theory
+[3:44] present resource optimization puzzles as you figure out how to build cities and conquer empires these are based on systemic devices called engines
+[3:51] economies and ecologies which are mechanisms to understand how resources interact with each other games of this ilk enable long-term strategic
+[3:58] decision-making extremely deep and dense possibility spaces for learning and allow for intentionality for planning with intent to affect change in a system
+[4:06] in chess much of the fun comes from plotting your moves between terms as you try to anticipate the state space as it evolves
+[4:16] so we seem to have a pretty robust understanding of what fun is and also how to apply it in game design but this does not mean there are not problems
+[4:23] with this pursuit in game formalism one criticism is that this idea of fun does not account for different aesthetics of play and different player preferences
+[4:30] surely all games are not about as something as reductive as fun what about the intense pacing of Uncharted but the narrative structure it presents looks
+[4:38] much like flow theory what about the meaningful mechanics of eco but it uses systems we need to learn to communicate its core rhetoric of empathy and love
+[4:45] however isn't the word fun becoming reductive at this point to broaden our understanding of fun nicole lazzaro presented her four keys of fun framework
+
+## Chapter 6: Broadening the definition of fun
+[4:54] which identifies different types of fun for different players there is hard fun which covers most of what we have been examining this video but there is also
+[5:02] people fun easy fun and serious fun people fun comes from the joy of interacting with others as we do in any number of cooperative games easy fun is
+[5:10] about novelty and curiosity whether it be when we explore new lands or walk through a beautifully rendered environments this broader understanding of fun does not need to conflict with
+[5:18] the idea of learning we learn to be with each other when we cooperate we learn about themes ideas and emotions as we explore the house in gone home we learn
+[5:26] about new ideas and concepts as we interface with the complexities of the witness' learning is happening no matter what type of fun is being invoked it is
+[5:33] built into all forms of play and storytelling the word fun is still reductive though it seems to conflict with serious inquiry with art with a
+[5:41] higher purpose and there are a whole host of aesthetics of play emotions and ideas that make no sense in light of our understanding of fun however this does
+[5:50] not mean that there is anything wrong with pursuing fun as a design goal games can be about fun it's a beautiful pursuit but they can also be about anything they want we shouldn't expect
+[5:59] all games to be fun but we shouldn't reject games because that's all they are as well regardless with all these
+[6:06] caveats in mind we still have a lot of work to do when it comes to our understanding of fun we have a sense it is about learning feedback feel and flow
+[6:13] but we need to be precise in how we articulate this and propose tools that allow us to measure it replicate it and if need be subvert it this is why we
+[6:21] need a theory of fun

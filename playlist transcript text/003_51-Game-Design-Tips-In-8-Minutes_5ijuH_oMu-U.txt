@@ -1,0 +1,105 @@
+Title: 51 Game Design Tips! (In 8 Minutes)
+Playlist index: 3
+URL: https://www.youtube.com/watch?v=5ijuH_oMu-U
+Segments: 61
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: Introduction to game tips
+[0:00] I have 51 game design tips and ideas for you from 51 games I've played I know know let's come down all of the games I'm about to show you are from Wow a
+[0:08] game gem and I hope that this video will be inspiring for everybody who's currently working on a game or looking for a game idea let's go a couple of
+
+## Chapter 2: Visual and environmental tips
+[0:16] simple tricks like a vignette and drop shadows for your sprites can make your game look a lot better although in this case it's cool that the style stays consistent even in the menu healing and
+[0:25] repairing your environment can be just as satisfying as tearing it down making a game where everything interacts with everything can use some very interesting
+
+## Chapter 3: Authentic game mechanics
+[0:33] results in this game here for example enemies are able to pick up objects and throw them at you and this hydraulic press is not only able to crush you but
+[0:41] it is also capable of crushing enemies that makes the entire game system pretty authentic and alive purposefully making something hard to control is an
+
+## Chapter 4: Control and design choices
+[0:49] interesting premise and especially in local multiplayer games it can lead to some very funny situations it feels surprisingly refreshing to walk around
+[0:57] in a game without being constrained by invisible walls grid-based can be a very good idea for puzzle games because it makes it easy to give the player
+[1:05] feedback on what's going on you can take activities that are already fun like coding and turn them into games to make them even more fun it is a good idea to
+
+## Chapter 5: Tutorial and mechanics tips
+[1:13] let players know what they are supposed to do and to be very clear about that if you have multiple playable characters in your game it can be very cool to give
+[1:21] them different abilities that synergize with each other in your tutorial allow players to make mistakes but make sure they know what to do after they've
+[1:29] screwed up this text box here doesn't explain to me how the mechanic in this room works it just tells me how to restart and I'll be able to figure the
+[1:35] rest out myself if you find a cool fun interesting mechanic then make sure the player has to use it quite frequently keep exploring the mechanic and maybe
+
+## Chapter 6: Mechanic depth and exploration
+[1:44] even bring it into your boss fight simple game ideas can be surprisingly fun when well executed if the controls feel tight if the sound effects are
+[1:52] rewarding if the balancing is on point it just feels nice don't be afraid to make an entirely abstract game because they can often allow you to come up with
+[2:00] very unique and interesting game systems making enemies fight amongst each other can create a really cool action-packed battlefield it might be rather to think
+
+## Chapter 7: Input and design innovation
+[2:08] about alternative input methods like voice control if you need a tutorial screen make one that is very easy to understand and
+[2:15] also sets the right mood for the game although the game looks pretty cool as well have you ever tried making a game where you control both the player as
+[2:24] well as the enemies with the same keys it's very interesting and I see potential for more games to try this take an existing game and turn it into
+
+## Chapter 8: Visual style and polish
+[2:31] something new and original here we have basically Tetris being played in two directions to build a tree pixel art games usually look a lot
+[2:39] better when all of the pixels always have the same size and as you can see here minimalistic characters can look very nice with a good design smoothing
+[2:47] the movement of some objects out of it can have a nice feel to it and having a colored stripe on your walls is a good way to make them more visible
+[2:54] multi-purpose mechanics are always cool in this case shooting is used both for moving around as well as for killing enemies use mechanics that synergize
+
+## Chapter 9: Synergy and sound design
+[3:03] with each other for example in this game you can shoot downwards to increase your jump height make your game sound nice and don't be afraid to use a bit more
+[3:11] abstract sounds a well-balanced difficulty curve is
+
+## Chapter 10: Flow and aesthetic polish
+[3:20] definitely worth a lot this game absolutely managed to get me into a flow State even though it looks so simple you can use music to communicate the current
+[3:28] state of the game also I think being able to bring objects from one level to another is an interesting mechanic and probably something more developers
+[3:36] should play around with it can often look pretty dope to give your black tones a bit of color the black in this game for example isn't really black it's
+[3:43] more of a dark red giving your sprites a simple bouncy squiggle animation is an
+
+## Chapter 11: Animation and color theory
+[3:50] easy and cost-efficient way to animate them and it still makes them feel a lot more alive than having no animation at all only being able to influence certain
+[3:58] objects indirectly can be a very fun challenge using a zig color scheme as one of the best ways to make a zig looking game usually complementary
+[4:06] colors like blue yellow blue orange worked pretty well together being able to edit a level while playing it feels like a pretty damn cool idea
+
+## Chapter 12: Player influence and puzzles
+[4:14] you know why is the influence of the player always limited to the player character let's expand our thinking do not make puzzles heart by making them
+[4:23] big a good puzzle is relatively small in my opinions or you can Z and process all of the information you need at once there's absolutely nothing wrong with
+[4:31] making a super simplistic casual game in fact it might even be smart because these games can be enjoyed pretty much by everybody create every single sprite
+
+## Chapter 13: Universal design advice
+[4:40] out of a coconut doesn't matter which kind of game you're making I think this is some very universally applicable advice it's so cute here we have another
+[4:48] example for a great multi-purpose mechanic we're shooting jumping and running is all on the same button and although it's a pretty nice color scheme
+[4:56] see nothing fancy here just nice colors to face gameplay can be quite fun where you place a couple of objects in phase one and then see how they interact with
+[5:05] each other in Phase two here we once again have great colors a constant size for the pixels multiple characters that complement each other with their
+
+## Chapter 14: Complex interactions
+[5:12] abilities first the player to stay on the move and not just run in circles and if you can make the HP bar part of the enemy design that super cool make
+[5:21] objects interact with each other that's just interesting in this game enemies explode when they collide with each other they can fight each other you can
+[5:28] even merge two items into a new one if there a lot of interesting interactions in your game that means there's a lot to explore you throw away a perfectly good
+
+## Chapter 15: Satisfying game mechanics
+[5:36] hammer into the furnace good job and another contestant for the best color scheme here the interesting thing is that you move all of your pieces in a
+[5:44] row or column at once be smart about the way you implement your tutorial almost anything is better than a giant wall of text having the text on the side here
+[5:52] and letting me try everything out myself feels like a pretty good solution simply making the player create something beautiful can make for a satisfying game
+[6:00] even if it's not all that challenging one interesting movement mechanic can be more than enough to create a super interesting game yes rattling hooks have
+
+## Chapter 16: Movement and progression
+[6:08] existed before but you can just give it your own unique twist to make it your own speaking of grappling hooks they don't even need to be used for movement you
+[6:17] can also use them for puzzle solving get creative big raising numbers are kind of addicting as clicker games have proven time and time again and they give you a
+[6:25] sense of progression health being stored physically in the center of the map instead of showing it in a boring UI interface great idea this character
+
+## Chapter 17: Intuitive design and texture
+[6:33] controls differently depending on how slim or fat he is all of the interactions are pretty intuitive if you even lose a bit of weight when you jump I also like that
+[6:42] there are two losing conditions becoming too fat and becoming too slim both result in you losing using a cool background texture can level up the look
+[6:50] of your game quite a bit and a few objects around you interact with each other and not just with you the game world feels a lot more alive don't underestimate text adventures the
+[6:59] beginning of this one captured me quite a bit actually there are some how is something satisfying about cleaning up and clearing an entire level of dirt
+
+## Chapter 18: Management and jam workflow
+[7:07] having to move multiple objects at once with a limited amount of moves is an interesting challenge it was a three day game jam and one interesting thing I try
+[7:15] to do with my game was to always keep it in a finished state so here you can see after day one you can already play it all the way through the game they -
+[7:23] still a finished game I just added a couple of new mechanics like this light and I improved the tutorial a bit and on day three I just did polishing and
+
+## Chapter 19: Conclusion and future plans
+[7:31] created some custom sound effects this feels like a pretty stress-free way to create your game because you never need to be afraid that you won't be able to
+[7:38] finish this YouTube channel is all about growing as a game developer and help you to grow as a game developer so I'm very happy that I finally got my hands
+[7:46] on a lot of your games gives me a bit of an idea where my audience stands in terms of game development and expect another video where we can address some
+[7:54] of the issues I could see in this gem some of the things we could try to work on together as a team so we can all keep making better and better games there's
+[8:03] Jonas making games with you see you in the next one

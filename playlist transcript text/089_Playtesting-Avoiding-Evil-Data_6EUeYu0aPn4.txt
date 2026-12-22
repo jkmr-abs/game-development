@@ -1,0 +1,251 @@
+Title: Playtesting: Avoiding Evil Data
+Playlist index: 89
+URL: https://www.youtube.com/watch?v=6EUeYu0aPn4
+Segments: 227
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: The problem with play testing
+[0:02] okay so play testing is in my opinion one of the most important topics in game design I find it exhilarating it's the
+[0:11] moment that everything comes together uh or falls apart uh the moment where your banies turn out to be monsters or your
+[0:18] quick fixes turn out to be lovers however most Indies I talk to see play test as a necessary evil a painfully
+[0:25] confronting moment and honestly I don't think the biggest problem here is that it's difficult to receive feedback on something you deeply care about no
+[0:33] that's something I think you can overcome relatively quickly I found that the biggest problem is that a lot of Indies use conventional play testing
+[0:41] methods in finding testers in setting up play tests in gathering feedback and using surveys or using analytics and
+[0:49] they end up with data that is hard to interpret that is confusing or even contradicting itself evil data it's
+[0:57] dangerous data I'll explain how I find it in a bit but it's the stuff that makes G that makes making games only
+[1:05] harder and makes play testing way less appealing so the goal of my talk here today is um to to basically go over some
+[1:15] of the things I found over uh making seven games in the seven games in many years so I've been trying harder and harder to avoid evil data and I've
+[1:24] experimented with play play testing itself a lot I've rebelled against a lot of conventional wisdom uh um sometimes that fill tremendously but I I also
+[1:32] found a lot of these play testing 101 things uh just not to be entirely true and so the goal of my talk really is to
+[1:40] um make you think about how to make your play tests more valuable and how to make the play test easier to organize so on
+[1:48] the schedule is um I'll be talking about what evil data is where it comes from and how to avoid it and how to organize
+[1:55] more valuable play tests uh the talk will get more practical towards the end so bear with me before I start I think I need to remind
+
+## Chapter 2: Defining the core concepts
+[2:02] you that QA is not the same thing as play testing simply put I think QA focuses on getting things to work at all
+[2:09] while play testing is much more about the quality of the things that work um thought I should mention it okay so my
+[2:17] name is Adrian dong uh Adrian in simple English um I'm a game designer I'm from Amsterdam the Netherlands uh I am best
+[2:25] known for the igf nominated fingle which is a finger rubbing game uh which I made with the now closed game muffen I talked
+[2:33] about that this morning um and I'm also known for bounden which I also made with game oven a sort of mobile ballet
+[2:41] dancing game made in collaboration with the Dutch national ballet and I just released hidden folks
+[2:50] yay awesome um thanks a lot so uh this was in collaboration with the illustrator svan t uh in the game
+[2:58] there's a bunch of targets they are hiding behind things or inside of things and the only way to find them is by like unfurling tent flaps or like cutting
+[3:06] through bushes or slamming doors or poking crocodiles um I've been thoroughly testing H folks and all the games before that for more than seven
+[3:14] years now and evil data was lurking all along so to explain to you what evil data is here's an
+
+## Chapter 3: Case study of evil data
+[3:23] anecdote a long time ago I play tested hidden Folks at some event this maybe two years ago and at the third area of
+[3:31] this there was a hint for a a Target that was in the garage most people relatively quickly told me they didn't know how to open the
+[3:40] garage door they like tapped on the door but nothing happened and they couldn't figure out why it wouldn't open and people most people quickly quit after
+[3:47] that so the situation was that you need to drag it open right it's like a simple drag but previously you would only have to tap on things so the next day I
+[3:56] Implement a solution to this problem that the play testers suggested to me which was a tiny hand that shows you how
+[4:04] to open the garage door and this worked really well people know they can open the garage door now they sort of like act like their hand is the small hand
+[4:13] but now the game has become really boring any previous feeling of exploration is completely gone and people feel like the game is treating
+[4:21] them like a baby and this bothers me for like a month or so before I realize I made various mistakes in play testing
+[4:28] and implementing this feature I listened to suggestions from people who didn't understand the problem or did not understand what I wanted to achieve
+[4:36] with the game the uh people at the event weren't really patient enough and so they didn't really take the time to explore hence they didn't really find
+[4:44] out how to open the door so turns out the problem wasn't necessarily that the game did not tell people what to do the
+[4:52] problem was that the game was not telling people what not to do I realized that players would almost always step on the garage door right but in reaction to
+[5:01] that the game did nothing and so what I did after like a month of thinking about this I got rid of the tiny hand and
+[5:08] added that if you tap on an object you're supposed to drag it Wiggles a bit in the direction of where you're supposed to slide it and this worked
+[5:16] like a charm people more easily discovered that you had to slide it open but most important of all it people had a giant smile on their face and they
+[5:24] discovered it by themselves you know um and this is just one example in which the play testing result I got from you know the all the play testing distracted
+[5:32] me from making my game better I was looking for the wrong things and I listened to the wrong ideas and I think this clearly demonstrates that some data
+[5:41] is timec consuming and it can make your game worse and that's evil data so evil data is play testing results that are
+[5:48] distracting that are unclear or that are misleading um and in turn that may lead to you guessing what to do it may lead
+[5:55] to a worse game it may lead to a less unique game longer develop time and you know many other bad
+[6:03] scenarios okay so that's evil data now let's talk about um where it comes from and how to avoid it because I've I've
+
+## Chapter 4: How to avoid evil data
+[6:11] been seeing it in many places and I've been putting more and more time into modeling the play tests
+[6:19] so I can avoid it entirely uh and I I basically distilled this down to eight points um eight things I'm now actively
+[6:27] paying attention to physical location I remember John and Brenda Romero uh at fingles igf Booth uh
+[6:36] my second GDC a couple years ago maybe six years ago gez
+[6:42] um after my like it's like finger sex they reacted all like oh I'm not
+[6:49] doing this this is disgusting who would ever want to do this um and they were saying it in a playful way sure um but
+[6:56] they didn't play it then right um I could have seen this as like a a sort of I could have concluded now oh
+[7:04] you know maybe I work need to work on my pitch um I I should you know maybe make a different game um but I bet that if I
+[7:11] if if they would actually be at home sitting together on their couch that exact same pitch would have probably made their fingers make love
+[7:20] um so the data you gather from play test is hugely influenced by the setting by the the context of the play test a
+[7:29] likewise I found that um people playing hint Folks at events tend to skip the bonus targets more easily and give up discovering the interactions more
+[7:38] quickly than when they would play at home bounden the mobile dancing game I talked about suffered terribly from this
+[7:45] evil data in hindsight the game was was built on the results of hundreds of play tests that happened at events playthroughs that lasted 5 minutes as
+[7:53] opposed to an hour and as a result we designed the game around those first 5 minutes and the rest of the game feels more like a repetition and this graph of
+[8:02] bound in sessions lengths is really painful stuff for me as a designer like nobody 1% not probably like around 1%
+[8:11] has been playing more my game for more than 30 minutes that's painful stuff so I want to avoid
+[8:18] this and to avoid this to avoid this evil data resulting from the setting of the play test you just have to make sure that you play you know you play test in
+[8:26] a setting that fits your game this could be you know some at someone's home at some you know at a party if you're
+[8:34] making a local multiplayer game U wherever it fits your game okay so that's one two
+[8:42] people it is tempting to play test mainly with all the other developers at your office or you know you have this
+[8:49] group of testers the board game night that you're always testing with um but different people have different understandings of games and different
+[8:57] experiences with the vocabulary with controls with conventional game ideas with structures different experiences with prototyping with testing giv
+[9:06] feedback so in an early version of hidden folks we had many of these like dialogue boxes and they appeared above
+[9:13] these these folks these little characters and tapping them would bring up a little joke a very meaningless joke uh to give them uh to give the
+[9:21] characters in the game a little bit more character um so a lot of people who don't really identify as Gamers thought they were actually really funny and then
+[9:28] just continue playing the game but a lot of people who do identify as Gamers really fixated on these these meaningless jokes as if they were like
+[9:36] very important information uh which it was definitely not and it was actually a giant problem and uh uh I gave um these
+[9:44] these actual things gave very young kids the idea um because they couldn't read that they were missing out on a lot of information and I actually had parents
+[9:53] come to me and complain to me about having to explain how the jokes uh would make sense and that was actually very confusing to their kids so it was very
+[10:01] different that like different groups of people perceived this speech bubble thing completely different so generally speaking I think
+[10:08] this may happen to elements in your game as well I can imagine that if you're making a game for young kids it's for instance often played by parents first
+[10:16] so if the parents don't find it like sort of amusing or they don't understand it the kids probably never get to play it and I found that uh people who play a
+[10:25] lot of games all are almost always more impatient than non Gamers and it makes me wonder what the other differences uh
+[10:34] what other difference there might be that influence the way that people perceive and play your game and so yeah because of this I think it's easy to miss bottlenecks entirely depending on
+[10:43] who's testing so how to avoid evil data well never restrict your testers to a specific group of people even if those people are not part of your so-called
+[10:51] target audience uh everyone I think has something to say about the game and you know my my mom has given me amazing advice on the game and she's not a game
+[10:59] designer at all so yeah I mean think about like co-workers other game developers you're into game friends you're not into game friends family young people old people people from
+[11:08] different cultural backgrounds fans online community just like try it with all these different kinds of people and see how they perceive the game uh and
+[11:15] you'll get different kinds of results and it might actually help you understand how different people play your game okay third thing your introduction
+[11:24] this might be a bit of a beginner mistake but a lot of Indies tend to give a full introduction of the game before the testers get to play the idea the
+[11:32] story the controls I think that is a huge huge missed opportunity when people you know buy or download your game they
+[11:40] won't get that introduction and they might hit like numerous bumps that could potentially ruin the experience of the game um so the trick in avoiding evil
+[11:50] data here is to sco the data as little as possible I have learned by far uh most about how to introduce the game the
+
+## Chapter 5: Effective testing techniques
+[11:59] controls the UI and many other elements and even I I even learn a lot about marketing um by just simply throwing people in and seeing where they really
+[12:07] get stuck or what they eventually say to me uh you have to sort of allow people to discover how everything works uh and
+[12:15] how the make game makes sense and do not mistake the time that they need to discover everything as a problem so
+[12:22] don't tell people what to do do not explain the story don't explain what's missing don't explain the controls don't explain the interface just don't explain
+[12:30] anything you'll see where uh the tester will actually hit hit hit any bumps there's maybe one thing I would mention
+[12:38] and that is that the game is not done yet because this gives testers a mental slack for when they you know when they're staring when you know when they
+[12:45] know you are staring at their actions like um while they can't figure out something and uh it sort of incentivizes
+[12:52] them to speak their mind and be you know be honest about and don't feel so awkward of not getting it um okay number
+[13:00] four surface problems for maybe a whole year I pretty much ignored the difficult design
+[13:08] problem that the difficulty of the targets varied very much um actually per player and that some players would get
+[13:15] stuck on finding a required Target and quit the game prematurely I noticed this pretty quickly after introducing the um
+[13:23] required and bonus targets Paradigm but as I didn't know how to solve it immediately I slow slowly started to become blind to it over the months
+[13:32] following and so I call these sorts of problems surface problems they are like really obvious right there on the
+[13:39] surface but you neglect them over time and another example would be that you can focus so much on the details of a
+[13:47] character jump in your four player local multiplayer game that you may forget that not even 1% of the people who would probably like to play your game even
+[13:56] have four controllers now that's a problem you should seriously be thinking about um and it's very easy to sort of like forget about these problems um and
+[14:04] there's actually design things you can do about this so how to avoid evil data coming from these surface problems well keep looking at the player's experience
+[14:13] as a whole don't always test with a specific goal or a hypothesis or subdivide your play test into groups
+[14:20] like concept testing or UI testing or usability testing or level design testing play test um off so often that
+[14:28] you get a lot of data on the whole thing and it becomes harder to neglect uh all these problems okay this might be a little bit
+[14:38] of a controversial one but um we'll see whether you agree with me on that or not because what happened to me super often
+[14:46] in hin folks uh were layering issues making it difficult to see something sometimes because a character animation was randomly assigned and a Target would
+[14:55] like blend with another Bush or something making it very difficult to see or I would like accidentally make a build of the game with the setting
+[15:03] screen on by default so every time you loaded a new area the setting screen would be right there it's like super annoying and the player would have to
+[15:11] close every time and these sorts of tiny issues can have a big effect on the player's experience um and so it also
+[15:18] has a big effect on the data you extrapolate from the play test people might uh quit more more more more quickly um this issue though would
+[15:28] probably take less than 5 Seconds to fix and so what I do and this is really against every advice I've ever received
+[15:36] from other game developers is that I often make changes to the builds in between play tests um and is yeah it's made a lot of my play tests like way
+[15:44] more useful because I wasn't afraid to know then actually move the target a little bit or disable the setting screen um right in between
+[15:52] builds um so yeah that's a that's a thing I do and I can recommend it um okay okay next so what testers say
+
+## Chapter 6: Filtering tester feedback
+[16:01] testers start playing and they start talking the things they like the things they don't like the things they don't understand Etc but it's your job to
+[16:09] filter out all the bull crap that they're saying and distill it to the root of each problem because people are great at saying what's wrong while never
+[16:17] actually saying what's actually wrong um I I encountered this so often it's it's really frustrating the first hidden
+[16:25] folks UI is is a good example um a lot of people told told me I don't want the targets to be on the screen all the time
+[16:32] so I what I made is a thing that made this giant interface in the right disappear so you could press a button and it would like go away
+[16:41] um but then I made that and nobody used it I was like huh what's what and no and also nobody complained anymore so it was
+[16:48] very strange um and later on I figured that the problem wasn't necessarily that the targets were in the screen but that the pedal was simply too big and it was
+[16:56] obstructing like a giant area of the screen duh but but the Dozen people that played it and you know complained about
+[17:04] this um didn't actually mention the penel being in front of everything so nobody said it but everyone was like
+[17:11] sort of like pointing at it um and so secondhand information like what people are saying to me AKA evil data uh can be
+[17:20] a huge huge distraction so what I encounter a lot is that people explain the solution to a problem they don't
+[17:27] fully understand or a problem that might not actually be the problem or people give suggestions based on like this
+[17:35] thing they saw in another game that must be way better than what you have um so yeah on top of this like social structures between you and the tester
+[17:43] can make what people tell you very biased even when it's Anonymous through a survey or something so I think feedback filtering is probably the skill
+[17:51] you'll have to train um to do your place as well so you take in what people say you always consider why why why the hell is he saying
+[18:00] this okay next surveys so surveys are by definition secondhand data um think
+[18:07] about ratings ratings have not ever helped meet pinpoint problems so this one star review is like useless to me I cannot make level three better without
+[18:16] simply guessing what's wrong with it I have to guess oh it's a shitty level okay now what um open questions people
+[18:24] often these open questions with the solutions to problems that are difficult to read in between the lines uh here someone said I didn't like level three
+[18:32] because it was too difficult I would make JN easier to find so you'd say oh maybe JN is the problem but actually it turns out the problem wasn't with JN but the fact that people didn't understand
+[18:41] they could drag a car away that would then make JN appear so I I need to focus on making it clear that you can drag the
+[18:48] car away nothing in this question ever hinted to that and uh yeah that's dangerous I could yeah that's dangerous
+[18:55] stuff so I also discovered that the way way players perceive the game or its features it changes over the course of
+[19:03] the game I know this because when I ask people to record videos of their play sessions and this is something I'll talk about later and compared their videos to
+[19:12] what they emailed me there was a very clear correlation between the emotions and the frustrations that they had at the end of their video and their emails
+[19:21] um I I could see like the tone of their mail was way way more in line with the end of their play session so how do you
+[19:30] avoid evil data with surveys and open questions and like tech walls of text and feedback well my opinion is no
+[19:37] surveys and no questionnaires ever just don't there are other methods to know what people think that might be more
+[19:45] consuming but at least they're way more reliable um next so making video games you've
+[19:54] probably sent over builds of your game to other developers to friends asking for feedback maybe you've done a bet a
+[20:01] beta of your game the results coming from these play tests can be full of evil data uh easily turning your designs and challenges and player obstacles into
+[20:09] guess workor I explored a few ways of getting valuable data uh valuable feedback from from online testers but
+[20:17] each method has their own challenges when it comes to when it comes to avoiding evil data so just asking people
+[20:24] is of course by far the simplest thing but you know it's also the most evil data PR way of gathering feedback for reasons that we've discussed before
+[20:32] you'll get secondhand experiences it's written after the player is done playing and it gives the player time to think about the experience and give give you
+[20:40] their Solutions instead of the problems so I actually don't aim to get feedback from testers this way anymore uh it's just usually too General to act upon
+
+## Chapter 7: Using analytics and videos
+[20:49] using analytics to figure out the things you don't know paradoxically requires you to define a hypothesis and set up Trackers in a way that the accumulated
+[20:58] data will tell you anything useful so how can you prepare for something that you don't know so in this example using
+[21:05] Game analytics which I can recommend if you want to go down this this this route I can see how uh how long it takes on
+[21:13] average to find Targets in the camping area in hin folks so the mushroom in hin folks takes people much longer to find
+[21:21] on average and maybe that's not even bad but this chart doesn't tell me why right I know it's longer but ites doesn't tell
+[21:28] me why and that's so I have to guess why and I think that's evil data so another common analytics method
+[21:36] is using funnels um seeing how many players convert from level to level or menu to menu um or anything that has a
+[21:43] sequence to it what you're seeing here is the level progression uh of hin folks for the players who download the game in
+[21:50] the first week so only 7% of the people uh who bought the game actually reach the end which I've heard is actually a
+[21:57] really big number um so in this funnel also from Google analytics loads of people quit at level three you can see a giant drop um but I
+[22:06] have to guess what it is and again like guessing work very prone to evil data um I might change the game for Worse here
+[22:14] okay heat Maps though are way more spatial than regular analytics data so it's a bit more specific and you can remove some of that guesswork uh what
+[22:22] you're seeing here is Unity analytics running inside the editor and I was I was able to conclude from this image that that people are eager to tap on the
+[22:30] back of the truck and the motorcycles somewhere like in the middle right um and those things were actually missing feedback and so I added those and now
+[22:38] people would have a much more satisfying experience playing the game because more things would react to it so yeah I can do a a little bit of level design based on this it's it's a little less uh guess
+[22:47] work um I can identify some problems but it still doesn't come close to actually seeing people play which brings me to
+[22:55] using gameplay recordings I am super into this right now um I'm not talking about YouTubers or twitchers who try to
+[23:03] entertain their audiences um but I'm talking about people making videos of their play sessions dedicated to me a
+[23:12] lot of the evil data you get from physical play test is still present in these kinds of play tests just to a lesser extent this is currently the
+[23:19] closest you can get to a firsthand experience of the tester through the internet you see what they do when they do it uh you hear what they say when
+[23:28] they say it and they are doing it in their own time at their own pace in a relevant context so evil data still
+[23:36] comes from testers they still give suggestions while never describing what the actual problem is fortunately you can actually see what they're doing so
+[23:44] you can you know it helps you filtering and also see what the actual problem could be um on top of that people are
+[23:51] still very aware that you're watching uh their every move so they they sometime actually most of them just talk to me personally as if hey like ohy Adrian
+[24:00] look at this thing that I see here it's it's it's almost as if we're having a a conversation sometimes um even though it's just a video for me um but my
+[24:09] biggest problem with this method is that it's a hassle to set up so there are people that wouldn't bother doing this uh like my mom which is a problem if you
+[24:17] know the target audience you have in mind isn't that techsavvy so this kind of super this kind of footage is actually super useful to me
+[24:25] in many ways think about timing level flow big things and small things and I think that if you want to avoid evil data this is probably the best starting
+[24:34] point right now but do do keep in mind that this will not save you time over physical play tests you still have to
+[24:41] sit down and watch hours and hours of footage um yeah okay so those are the eight things that I found that you know
+[24:50] evil can uh help you um think about evil data and how to maybe avoid it so how to organize play test with minimal effort
+
+## Chapter 8: Organizing efficient tests
+[24:59] let's talk about how you could do that the thing is if you try hard to play test throughout the development of the game instead of when it's almost done
+[25:08] you'll have a much better grip on the player's experience um you'll save a lot of time because you won't be working on the
+[25:15] wrong things and you'll be able to work towards version one confidently if you play this throughout
+[25:22] the project you will see the nuances of your design for instance we couldn't quite put our finger on what it was that made some of the hin folks areas more
+[25:31] fun than others and it took us I think maybe a year to understand what the parameters were that made the game fun the density of the visuals versus the
+[25:39] density of the interactions the 17 different kinds of hints that we found the different kinds of uh interactions
+[25:46] that we had the uh visual order or the chaos Etc all nuances that we found
+[25:53] because we saw so many people play the game and uh thought about it so long but you can just play test every day right
+[26:00] there's a lot of overhead uh you need to make a working build you need to get people to play for physical play tests you need to be there take notes uh you
+[26:09] have to reflect on your findings and all that before you can get back to make to making the game um so the way I've optimized it is to trigger play tests at
+[26:18] certain moment in my development I try to do a play test when I Implement a major Feature A minor
+[26:25] feature or when there's an event if if any of these things occur I would set an almost automated first step into the
+[26:32] direction of play testing and I would just roll with the the play testing structure that I had in mind um which
+[26:39] I'll explain in a bit um with hint folks we set out to play test with every new theme for instance uh I organized a few
+[26:47] offline play tests with non-developer friends and family uh and online play tests with people who signed up to test on our website and the way I organized
+[26:55] them um was really um uh
+[27:59] I have all these template emails I can pretty much copy paste uh iterate on if needed and uh and just send out uh it's it's really simple and it's surprisingly
+[28:08] effective everyone I ask for physical play test literally everyone just joins me for a session I maybe this is also a social thing but yeah everyone just
+[28:15] likes to do this and about onethird of people I ask uh for online play tests they respond within a week and then
+[28:23] another then another 1 six to a third uh within 2 weeks after I send them another email so with for hin folks this meant
+[28:32] that for 4 months especially during the last uh um development of the game uh
+[28:39] this meant about 20 to 30 hours of super useful gameplay footage this was like my breakfast every morning I would sit down
+[28:47] with someone else playing my game um and these are actually really great numbers for something that I you know I initiate within a couple minutes uh so yeah uh it
+[28:55] all starts with a simple email minimal effort and I had a pretty pretty amazing responses so think about think about doing this it's it's really simple to
+[29:03] inspire you to think about sort of alternative ways um here's three other things I've also tried I play tested Bound in every
+[29:12] other day so we like made a level on day one we play tested it on day two made change it on day three play test on day four very intense to uh to do uh super
+[29:21] fun super fun super motivational um yeah it didn't really give us any insight into level flow though
+[29:28] uh fingle is like a party game you know and all the finger rubbing is just weird and awkward and social so the parties were just really really the perfect
+[29:36] setting for it and I was still a student when I was prototyping it so I just like take the game to parties every weekend uh that was perfect um playtive Club
+[29:46] it's an event I organize for game designers in the Netherlands to come together and play each play test each other's games as all play testers uh as
+[29:53] well attendees are game designers you can really talk about your game design and get feedback in the form of brainstorming together really trying to
+[30:01] understand the design of the game uh and people will play for longer than uh than for instance consumer events they stick around give feedback but this definitely
+[30:09] doesn't replace uh play test with consumers designers tend to see problems that aren't problems yet um so yeah I
+[30:17] hope maybe these three things will uh will inspire you to figure out something for your game so to conclude how to avoid evil
+
+## Chapter 9: Summary of best practices
+[30:25] data play test in the right setting uh make sure you know the location fits your game play this with everyone so
+[30:32] that you don't you don't stare yourself blind to all these surface problems don't explain anything just throw people
+[30:40] in the game see what they uh see where they get stuck always play test the whole experience make those one minute changes
+[30:49] if necessary it might have a big influence on your play testing results filter feedback always uh never just
+[30:56] listen to people and do what they say
+[31:24] [Applause]
+[31:30] [Applause]

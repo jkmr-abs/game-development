@@ -1,0 +1,127 @@
+Title: 3 Devs Race To Make A Horror Level - Godot vs Unity vs Unreal | GameDev Battles
+Playlist index: 92
+URL: https://www.youtube.com/watch?v=kk2VABmqWfA
+Segments: 95
+Source: YouTube 'Show transcript' panel
+
+
+## Chapter 1: What's the battle?
+[0:00] in this game de battle we ask the question which game engine has the best prototyping tools to make a horror game
+[0:06] level in just 60 Minutes go and Cube I'm starting with a landscape because it's the simplest of prototyping tools you
+
+## Chapter 2: Start your engines!
+[0:14] just go plop plop and you've got mountains I'm going to try my best to build a mansion and Hollow it out from the outside in I wonder if this is how
+[0:22] professional level designers do it I don't think anything we're doing will be classed as professional level designers I didn't start with a floor so I'm
+[0:30] having to embarrassedly catch up by making a big circle to stand I'm gonna try to build a Luigi's mansiones sort of
+
+## Chapter 3: Pie in the sky initial designs
+[0:38] mansion I'm not sure exactly how far I'm going to get have one or two rooms in a spooky hallway sort of thing sound spooky my idea was I wanted to make an
+[0:47] interesting shape to show off that I can make an interesting shape so I'm going to make a bridge and Rick has joined the underworld oh I turned all my lights
+[0:55] down to really low so it looks horror is but then when I go into my game to play it I can't actually see anything uh H
+[1:02] made a bridge forgot to put Collision on it fell through Bridge Ram did you build all that in engine the CSG shapes in gdau they aren't actually that good but
+
+## Chapter 4: Comparing engine tools
+[1:11] you can do a lot with them so just a big box uh turn a cylinder sideways cut it out of the bottom and now we've got a bridge with an underpass under it rick
+[1:20] what kind of tools are you using in unreal I'm using the modeling mode what I start off with is just a single box like that just chopped out some holes go
+[1:28] to cube grid I can highlight a certain part and then I can push or pull so I could push push push push push highlight this side push push push push push and
+[1:36] that allows me to just really quickly make these blocks what are you up to there Steven what's so cool about probuilder is you can just immediately create these shapes it doesn't matter if
+[1:45] it's a cylinder or a box or a circle or even like stairs for example it's really quick for prototyping if you actually know how to use it well I'm going to steal your idea and do some stairs that
+[1:53] was proprietary information you are not allowed to use stairs in your game I really struggle to to make
+[2:00] stairs does gon not have like a make a stairs button no it would be really hard I think that should be a requirement of
+[2:08] this battle everyone has to have stairs all right I'll see you guys later I'm out maybe gdau is not as good as everyone thinks it is one thing I'm
+[2:16] trying to do here is put a second floor click on Cube grid and then just highlight along here and then I can just
+[2:23] say uh and then I've got a floor wait it's voice activated when you go D D D D it
+[2:30] yeah sometimes I go b b Bo and it goes backwards so yeah you have to concentrate yours looks like a prison Rick not sure yet whether it's going to
+
+## Chapter 5: Doing some actual work on the levels
+[2:37] be a prison or a mental Asylum see they've got they've got a bed they've got a toilet a stone bed SM out of rocks
+[2:45] hey we're prototype I thought we were prototyping those poor people maybe that's why they're in the Asylum they're like have you tried sleeping on a mattress I'm going to like wander up
+[2:53] along this path I'm just drawing and have the church over here and then make something interesting to wander around team I want want to show you something that I only just figured out how to do
+[3:02] recently that's a Boolean intersection I've got two objects here that I've modeled so 1 2 click on bullan and then
+[3:09] see how it chops out the middle because that's my other object so I can hit accept and now I have a sewer pipe yes
+[3:18] doing the same thing gdau did like 20 minutes ago you're enjoying all of the tools I use to build my bridge that also
+[3:25] hurt the way you said it 20 minutes ago I may or may not be biased as a Jud why did I make my character walk so slow trying to make it horror I can't see
+[3:34] what's going on I just had an idea I'm going to sh shank this you're going to escape through a pipe filled with poop I'm not going to model the poop don't
+[3:42] worry that was awful I wasn't going to say it I'm doing my best to you st is that a roof oh it's trying to be that church is looking good did you make all
+[3:50] that with CSG shapes as well yeah this is just a box this is just a box and then that's just a triangle but
+[3:58] elongated are those poop pipes at your entrance stepen they weren't supposed to be but if it'll get it'll give me extra points they're poop pipes but no they're
+[4:05] supposed to just be cool pillars you know what I'll just take the L if it means I don't have to put poop pipes in looks like the headquarters Cult of the
+[4:13] sun that's where we are oh I keep forgetting that this is speed modeling it's not Precision no one's ever going to run around in this
+[4:22] level and be like why is that thing not line up properly all right I think this is where I'm going to put just like a little a little obstacle that the player has to jump over so I need some 2x4s
+[4:31] does this look like a 2x4 to you make it more two-ish and less 4ish please pulling an audible it's now a 4x4 all right it's a it's an officially a wood
+[4:39] beam here I'll even I'll even rename it in my hierarchy it's a wood beam nailed it Rick is playing The Sims uh prison
+[4:47] Edition all these pipes that have just appeared I didn't put that there I think I might have done something wrong I like how your prison floats Rick all right
+[4:55] moment of truth we're doing it again let's check it out all right we got an obstacle on the top floor we've got some lighting we've got some lighting popping
+
+## Chapter 6: Should probably test the layouts
+[5:02] in through all my artifacts and my beautiful structural building o another artifact right there who cares it's okay and then we're going to see if we can jump over this obstacle yes parkour I
+[5:12] just broke all of my stairs by accidentally attaching all my platforms to my stairs I guess the rule here is you have to pay attention I added the environment with volumetric fog and now
+[5:20] it's all come together he literally made Silent Hill in 30 minutes I went into this challenge knowing that Bram was going to win in the YouTube comments Ram
+[5:29] is a better level designer and game developer than I am you know what and it's okay he deserves to be love your YouTube comments oh that'll get some
+[5:37] comments making comments about the comments I went way too complex with my main building you did have stairs yeah
+[5:44] BR doesn't have stairs no just an entire Forest volumetric fog a bridge a church lighting wait did you model those trees
+
+## Chapter 7: Too early to add atmosphere?
+[5:53] or did you cheat it's a cylinder and a cone on top wow oh my good oh my gosh that's
+[6:01] a if you look at thank you if you look at any one of them they won't be touching the floor because I like copy and pasted like a batch of about 10 at a
+[6:10] time that's great you've got a spooky haunted forest is that a ghost this is my spooky moment you ready for this too spooky right you got the ghosts in the
+[6:18] mirror but you can't see them is that a hot dog man camera it's we're just in a hot dog feel like you built a barn
+[6:26] stepen my haunted Manion is starting a new a barn you got a flashlight Rick got a flashlight God that looks so good that's
+[6:34] the first compliment you've given me in this whole thing that was Unreal Rick that was epic just don't you're banned
+
+## Chapter 8: OMG, terrible jokes!
+[6:41] from all words my guy goes too slow this is going to take forever what are they saying Back to the Future fly you
+[6:48] fools did you just conf back to the future with Lord of the Rings we're going to offend so many people in this
+[6:56] video oh my God yeah I'm offended my artwork on the back of my wall is literally the Shire Rivendell in uh
+[7:03] minth so that an electric fence yeah uh that's just the path that I'm using to make the uh actual walking path from but
+
+## Chapter 9: A Bezier what-now?
+[7:12] uh I kind of set it up like a fool and so I'm having to drag every part of my path down to ground level so it actually Clips through the floor I don't know
+[7:20] quite enough about beia curves to ever use this well you dummy you don't know
+[7:27] about bezi air curves you not know that bus occurs call yourself an instructor I
+[7:34] spin this circle and I don't know what it's doing you guys got 20 minutes left actually have 17 I don't know why I li
+
+## Chapter 10: Scrambling to add details
+[7:43] just well I think we need another 20 minutes cuz you forgot to tell us about 20 minutes I think maybe you should descope a little bit because that might
+[7:51] save you some time there's got to be a way to like make this sort of shape a hot dog right you cut one of the ends
+[7:58] and then you you just stretch it out yeah yeah what he said I am so far ahead I bet he can make a hot dog you make a
+[8:05] hot dog we're not friends anymore just taking taking my Spotlight R what am I looking at there is that an ice cube I want to make it look like a gravestone I
+[8:14] figured oh I'll just throw some noise on it and it will look like mtled but I think that's needlessly cute I think I just need to make it a flat color add
+[8:23] ramp boom there's an add ramp button there's an add ramp button my friend even my ramps aren't that easy I've got to make a polygon and then
+[8:31] extrude it you know what's actually hilarious is I was making fun of you for using bezi air curves and now I'm going to try to use one to Splatter some
+[8:38] mustard on my hot dog and I don't remember how to do it that looks like a half chocolate covered almond it's like a hot dog
+[8:47] pastry Rick has now went from a prison to the entire 17 Acres the prison is built on yeah going a little bit
+[8:55] overboard he's building a corn field uh that's adjacent he's working on the neighbor's house so I've just been littering gravestones all around this
+[9:03] graveyard and just realized this shows a total lack of understanding as to how graveyards work cuz there is no space
+[9:10] for bodies under here Rick did you turn that into a lake house Lakes are creepy aren't they so pretty supposed to be pretty Rick accidentally built a
+[9:18] vacation spot I'm kind of trying to force the player upstairs kind of create some natural obstacles and have this you know what I need I'm going to have
+[9:25] another little light right here to guide the player oh look who's building the forest now I too Can Build A Primitive in unreal is called an arrow so there's
+[9:35] like a paint tool where you can paint those around yeah you just paint them did BR paint his no how long have we
+
+## Chapter 11: Last minute scramble to test
+[9:42] gone 5 minutes and 21 seconds I can make a jump scare in 5 minutes okay okay I haven't actually tested to see if I can walk through my poop pipe oh I've got to
+[9:50] put ground where I need to walk ah disaster you got 2 minutes and 30 seconds so I would definitely test your level make sure it's Collision free all
+[9:57] right testing testing cuz I did actually add some Collision so I'm glad you said that cuz that could have been a disaster
+[10:04] oo that's a pretty good ghost sound 5 4 good enough three two oh my God he
+[10:11] actually added a lake house hands up hands up Rick I can see you cheating that was tough so Bram show us
+
+## Chapter 12: Yes! The final reveals
+[10:19] what you made if we start off we get the first thing I made here which is my bridge as we go through here we'll get to a little pass we'll see some more
+[10:27] lights in the distance and that is our spooky church and there is a note
+[10:34] on the door saying out for lunch key out back XOXO through the graveyard which is speed full of these
+[10:43] Graves and there's a little winding path we can go on trying to make our way to the back to find this key and at the end of the path here wait for
+[10:52] it no way dude that was incredible what I've got going on here is a insane
+[10:59] Asylum this is the road to enter in and got a bit of a lake and and reveal down there so you start off as the player
+[11:06] you've woken up you're in one of the rooms you don't know what's going on you can go upstairs to explore you can go down this way to explore eventually you pick up a flashlight somewhere around
+[11:14] here that's lying on the ground you run downstairs through here this is like a maintenance area you're looking around and you find that there's a pipe sh
+[11:22] Shank Redemption style you're going to walk through the sewage pipe you're like yay freedom and then you find that there's a path out here there's a little
+[11:30] Lake housee you're looking around creepy stuff there's nothing inside of here but when you get outside you turn around and you've got the jump scare that's
+[11:37] terrifying what is that thing not expecting that the interior environment was like complex in a way I'd struggle
+[11:45] to do so we walk in and we see some boxes and some pillars and some benches that we all built with probuilder and I think actually this bottom room kind of came together nicely with a little bit
+[11:53] of texturing then we walk up these spooky stairs and we've got our first obstacle parkour and we jump over this and then we have a little bit of a snack
+[12:01] what is this wow there's a bunch of hot dogs well we turn left and we've got another obstacle we don't see any ghosts in our main camera but what's that you
+[12:10] get to the end and it's not so much of a jump scare but we've got a spooky mirror where you can only see the ghosts in the mirror but not actually in the scene
+[12:17] itself and it turns out you were the ghost after all one thing I wanted to add you see
+
+## Chapter 13: Yikes, that's terrible!
+[12:25] some sort of pig carcass oh God that's terrifying f
