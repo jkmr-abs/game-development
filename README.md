@@ -7,3 +7,5 @@
 ## Topic index
 
 [Game Development Groups](game-development-groups.md) — all videos grouped by topic, with links to each video and its summary.
+
+[Topic Summaries](topic-summaries.md) — one combined summary per topic, with core points and links to the source videos.
