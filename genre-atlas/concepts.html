@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-view="pinboard">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Five interactive designs for Genre Atlas, a game design field guide with 27 genres and 54 gameplay examples.">
+  <title>Genre Atlas · Five design concepts</title>
+  <link rel="stylesheet" href="concepts.css">
+  <script src="genres.js" defer></script>
+  <script src="videos.js" defer></script>
+  <script src="groups.js" defer></script>
+  <script src="concepts.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="review-bar">
+    <div class="review-inner">
+      <div class="review-brand"><span aria-hidden="true">✳</span> Genre Atlas <small>Design review</small></div>
+      <nav id="view-nav" aria-label="Presentation concepts"></nav>
+      <a class="original-link" href="index.html">Original <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    <div id="hero"></div>
+    <section id="library" tabindex="-1" aria-labelledby="library-title">
+      <div class="library-head">
+        <div><div class="kicker" id="library-label"></div><h2 id="library-title"></h2></div>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+          <span class="sr-only">Search by genre or game</span>
+          <input id="query" type="search" placeholder="Search genres or games" autocomplete="off">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+      </div>
+      <div class="filter-bar"><div id="category-filters" role="group" aria-label="Filter by category"></div><p id="matches" class="kicker" role="status"></p></div>
+      <div id="collection"></div>
+      <div id="empty" class="empty" hidden><h3>No matches</h3><p>Try a different genre, game name, or category.</p><button id="reset" class="action" type="button">Clear filters</button></div>
+    </section>
+    <noscript>Enable JavaScript to compare the layouts and read the gameplay notes.</noscript>
+    <footer class="footer"><strong>✳ &nbsp; Genre Atlas</strong><span>Mobile controls may vary. Videos open on YouTube.</span><a href="#main">Back to top ↑</a></footer>
+  </main>
+  <dialog id="notes" aria-labelledby="note-title">
+    <div class="dialog-inner" id="note-body"></div>
+  </dialog>
+</body>
+</html>

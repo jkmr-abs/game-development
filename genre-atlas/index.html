@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A beginner’s guide to 27 game genres with 54 YouTube examples. No game installs needed.">
+  <meta name="theme-color" content="#101214">
+  <title>Genre Atlas · The game design field guide</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="genres.js" defer></script>
+  <script src="videos.js" defer></script>
+  <script src="groups.js" defer></script>
+  <script src="atlas.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#index">Skip to the index</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✦</span> Genre Atlas</a>
+      <nav class="top-links" aria-label="On this page"><a href="#index">Index</a><a href="#examples">Gameplay</a><a href="concepts.html">5 design concepts</a></nav>
+      <button class="surprise" id="surprise" type="button"><span aria-hidden="true">⤨</span> Surprise me</button>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="signal" aria-hidden="true"></span> The game design field guide</div>
+        <h1 id="hero-title">Read games<br> like a <em>designer.</em></h1>
+        <p>See what players do, why they keep going, and how games turn up the difficulty. No installs needed.</p>
+        <div class="hero-action"><a class="primary" href="#index">Explore the index <span aria-hidden="true">↓</span></a></div>
+        <ul class="stats" aria-label="What’s inside"><li><strong>27</strong> genres</li><li><strong>54</strong> gameplay examples</li></ul>
+      </div>
+      <section class="spotlight" aria-labelledby="spotlight-title">
+        <div class="spotlight-head"><h2 id="spotlight-title"><span aria-hidden="true">✦</span> Gameplay spotlight</h2><span id="spotlight-count" aria-hidden="true"></span></div>
+        <div id="spotlight-frame"></div>
+        <div id="spotlight-tabs" class="spotlight-tabs" role="group" aria-label="Choose a featured game"></div>
+      </section>
+    </section>
+    <section class="index" id="index" tabindex="-1" aria-labelledby="index-title">
+      <div class="section-head">
+        <div><p class="eyebrow section-kicker">01 / Browse</p><h2 id="index-title">Genre index</h2></div>
+        <label class="search">
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="5"/><path d="m12.2 12.2 4 4"/></svg>
+          <span class="sr-only">Find a genre or game</span><input id="search" type="search" placeholder="Find a genre or game" autocomplete="off"><kbd aria-hidden="true">/</kbd>
+        </label>
+      </div>
+      <div class="index-toolbar"><div id="index-filters" class="index-filters" role="group" aria-label="Filter genres by category"></div><p id="results" class="results" role="status"></p></div>
+      <div class="index-grid" id="index-groups"></div>
+      <div class="empty" id="empty" hidden><p>No genres or games match those filters.</p><button id="reset" type="button">Clear filters</button></div>
+    </section>
+    <section class="feed" id="examples" tabindex="-1" aria-labelledby="feed-title">
+      <div class="section-head"><div><p class="eyebrow section-kicker">02 / Watch &amp; read</p><h2 id="feed-title">Gameplay examples</h2></div></div>
+      <p class="feed-intro">Open a genre, then swipe the preview or use the arrows to switch games.</p>
+      <div id="feed"></div>
+    </section>
+    <noscript>Turn on JavaScript to read the index and gameplay notes.</noscript>
+    <footer class="site-footer"><span>Genre Atlas <span aria-hidden="true">✦</span></span><small>Controls describe typical mobile presets. Videos open on YouTube.</small><a href="concepts.html">Compare five designs ↗</a><a href="#top">Back to top ↑</a></footer>
+  </main>
+</body>
+</html>
