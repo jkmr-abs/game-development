@@ -2,7 +2,7 @@
 
 ## Game genre field guide
 
-[Genre Atlas](genre-atlas/index.html) — a one-page guide to 27 genres, with a player-activity index, 54 YouTube examples, and beginner-friendly design notes. Compare [five interactive presentation concepts](genre-atlas/concepts.html), or see the [guide README](genre-atlas/README.md) for standalone HTML packaging.
+[Genre Atlas](genre-atlas/index.html) — a one-page guide to 27 genres, with a player-activity index, 54 YouTube examples, and beginner-friendly design notes. Explore the [interactive 3D Game Genre Explorer](genre-atlas/explorer.html), compare [five presentation concepts](genre-atlas/concepts.html), or see the [guide README](genre-atlas/README.md) for standalone HTML packaging.
 
 ## Game research
 

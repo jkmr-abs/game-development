@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b11">
+  <meta name="description" content="Rotate through a 3D universe of 27 game genres. Discover how gameplay works and what each genre takes to build.">
+  <title>Game Genre Explorer — Genre Atlas</title>
+  <link rel="preconnect" href="https://i.ytimg.com">
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link rel="stylesheet" href="explorer.css">
+  <script src="genres.js" defer></script>
+  <script src="videos.js" defer></script>
+  <script src="explorer.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Genre Atlas home"><span class="brand-mark" aria-hidden="true">✳</span><span>GENRE ATLAS<small>INTERACTIVE FIELD GUIDE</small></span></a>
+    <div class="top-meta"><span class="live-dot" aria-hidden="true"></span> 27 WORLDS TO EXPLORE <i></i> GAME DESIGN, IN MOTION</div>
+    <a class="back-link" href="index.html"><span aria-hidden="true">↗</span> Field guide</a>
+  </header>
+
+  <main class="experience">
+    <section class="story-column" aria-live="polite">
+      <div class="story-topline"><span id="genre-index">00 <b>/ 27</b></span><span class="complexity" id="complexity-badge" hidden></span></div>
+      <div class="intro" id="intro">
+        <p class="eyebrow"><span></span> AN INTERACTIVE FIELD GUIDE</p>
+        <h1>GAME GENRE<br><em>EXPLORER</em></h1>
+        <p class="intro-copy">Explore 27 different game genres and understand how their gameplay mechanics and development complexity evolve.</p>
+        <div class="intro-rule"></div>
+        <div class="hint-row"><span class="hint-icon" aria-hidden="true">↔</span><span><strong>Move through the universe</strong><small>Drag, swipe, or choose a screen to begin.</small></span></div>
+        <div class="intro-rule"></div>
+        <div class="mini-stats"><div><strong>27</strong><span>GENRES</span></div><div><strong>06</strong><span>BUILD LEVELS</span></div><div><strong>∞</strong><span>WAYS TO PLAY</span></div></div>
+      </div>
+      <article class="genre-info" id="genre-info" hidden>
+        <p class="eyebrow"><span></span> <span id="genre-focus"></span></p>
+        <h1 id="genre-name"></h1>
+        <p class="game-example"><span>GAMEPLAY EXAMPLE</span><strong id="game-name"></strong></p>
+        <p class="genre-description" id="genre-description"></p>
+        <div class="info-grid">
+          <section class="info-item"><span class="info-icon" aria-hidden="true">◉</span><div><h2>PLAYER LOOP</h2><p id="player-loop"></p></div></section>
+          <section class="info-item"><span class="info-icon" aria-hidden="true">⌘</span><div><h2>MAIN CONTROLS</h2><p id="main-controls"></p></div></section>
+          <section class="info-item"><span class="info-icon" aria-hidden="true">↗</span><div><h2>CORE CHALLENGE</h2><p id="core-challenge"></p></div></section>
+          <section class="info-item"><span class="info-icon" aria-hidden="true">✳</span><div><h2>TRIGGER POINTS</h2><p id="trigger-points"></p></div></section>
+          <section class="info-item"><span class="info-icon" aria-hidden="true">⌁</span><div><h2>REWARDS &amp; PROGRESSION</h2><p id="rewards"></p></div></section>
+          <section class="info-item"><span class="info-icon" aria-hidden="true">✦</span><div><h2>WHY IT ENGAGES</h2><p id="engagement-hook"></p></div></section>
+          <section class="info-item mechanics-item"><span class="info-icon" aria-hidden="true">⌬</span><div><h2>DEVELOPMENT MECHANICS</h2><p id="development-mechanics"></p></div></section>
+        </div>
+      </article>
+      <div class="story-footer">
+        <div class="genre-counter"><span id="selected-count">00</span><span class="counter-slash">/</span><span>27</span><span class="counter-label">GENRES</span></div>
+        <div class="story-controls"><button class="text-button" id="previous" type="button" aria-label="Previous genre">← <span>PREV</span></button><button class="text-button" id="next" type="button" aria-label="Next genre"><span>NEXT</span> →</button></div>
+      </div>
+    </section>
+
+    <section class="universe-column" aria-label="Interactive sphere of game genres">
+      <div class="universe-heading"><div><span class="eyebrow">01 <i></i> THE GENRE UNIVERSE</span><p>Every screen is a world of its own.</p></div><span class="drag-note"><span aria-hidden="true">⤧</span> DRAG TO ROTATE</span></div>
+      <div class="stage" id="stage" role="group" aria-label="Drag to rotate the game genre sphere. Activate a panel to explore its genre.">
+        <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+        <div class="world" id="world">
+          <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="planet" aria-hidden="true"></div>
+          <div class="cards" id="cards"></div>
+        </div>
+        <div class="stage-caption"><span class="orbit-icon" aria-hidden="true">✳</span><span id="stage-caption">27 GAME WORLDS · ROTATE TO DISCOVER</span></div>
+      </div>
+      <div class="sphere-toolbar">
+        <div class="current-world"><span class="current-marker" aria-hidden="true"></span><span id="current-name">NO WORLD SELECTED</span><span class="level-label" id="current-level">—</span></div>
+        <div class="sphere-actions"><button class="watch-button" id="watch-video" type="button" disabled><span aria-hidden="true">▶</span> WATCH GAMEPLAY</button><button class="reset-button" id="reset-view" type="button" aria-label="Reset sphere view"><span aria-hidden="true">⟳</span> RESET VIEW</button></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="video-modal" id="video-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal-card"><header class="modal-header"><div><span class="eyebrow">GAMEPLAY PREVIEW</span><h2 id="modal-title"></h2></div><button type="button" class="modal-close" id="close-modal" aria-label="Close video">×</button></header><div class="video-frame" id="video-frame"><div class="video-loading" id="video-loading"><span class="spinner"></span><span>LOADING GAMEPLAY…</span></div></div><p class="modal-note">Gameplay footage opens from YouTube. Video playback starts only when you choose to watch.</p></section>
+  </div>
+</body>
+</html>

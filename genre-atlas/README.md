@@ -1,5 +1,7 @@
 # Genre Atlas
 
+Open [Game Genre Explorer](explorer.html) for an immersive 3D sphere of all 27 genres, with YouTube gameplay thumbnails, drag and swipe rotation, per-genre design notes, and on-demand video playback.
+
 An install-free field guide to the 27 genres in [the project’s genre list](../game-research/play-store-game-genres.md). Below the gameplay spotlight, the index and gameplay posts are on the same page. Its six groups compare what players mainly do, not how hard a game is to build or play. Genres can overlap; the group names are learning aids, not a formal taxonomy.
 
 - Open `index.html` in a browser (no server or build step required).
@@ -8,13 +10,13 @@ An install-free field guide to the 27 genres in [the project’s genre list](../
 
 ## Five presentation concepts
 
-Open [concepts.html](concepts.html) to compare five working layouts without changing the original guide:
+Open [concepts.html](concepts.html) to start in **Genre Explorer**. The top navigation switches between all five layouts without changing the original guide:
 
 1. **Pinboard** — Pinterest-style masonry with gameplay thumbnails that lift on hover or keyboard focus.
 2. **Screening Room** — a cinema spotlight and horizontally browsable video collections.
 3. **Design Edit** — a magazine-style lead story and a genre index with written summaries.
 4. **Arcade Shelf** — a retro cabinet and an asymmetric grid of game cartridges.
-5. **Genre Explorer** — a compact index and a detail panel showing both example games.
+5. **Genre Explorer** — a searchable genre index with live category counts. Compare two examples side by side by core loop, controls, design hook, or difficulty. Use **Surprise me** to jump to a different genre. Picking a genre adds it to the URL so you can share it.
 
 Search and category filters carry over as you switch concepts. Select a thumbnail to read that genre's notes and switch between both examples. Videos open on YouTube rather than autoplaying. The source site loads existing YouTube thumbnails online.
 

@@ -7,13 +7,14 @@
   const arrow = svg('<path d="M5 12h13m-5-5 5 5-5 5"/>');
   const diagonal = svg('<path d="M6 18 18 6M8 6h10v10"/>');
   const down = svg('<path d="M12 5v13m-5-5 5 5 5-5"/>');
+  const shuffle = svg('<path d="M4 7h2c4 0 5 10 10 10h4m-3-3 3 3-3 3M4 17h2c1.8 0 3.1-2.1 4.2-4.4M13 8.7c.8-1 1.8-1.7 3-1.7h4m-3-3 3 3-3 3"/>');
   const play = '<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M9 5.5v13l10-6.5Z"/></svg>';
   const modes = {
     pinboard: { name: 'Pinboard', label: 'The visual board', heading: 'Explore the board', icon: '<rect x="4" y="4" width="6" height="10" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="17" width="6" height="3" rx="1"/><rect x="14" y="13" width="6" height="7" rx="1"/>' },
     cinema: { name: 'Screening Room', label: 'The gameplay library', heading: 'Browse by collection', icon: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/>' },
     editorial: { name: 'Design Edit', label: 'The genre desk', heading: 'The complete index', icon: '<path d="M4 4h16v16H4zM8 8h8m-8 4h8m-8 4h4"/>' },
     arcade: { name: 'Arcade Shelf', label: 'Select a cartridge', heading: 'The cartridge shelf', icon: '<path d="M8 7h8c3 0 4 2 5 7l.3 2c.2 2-2 3-3.3 1.5l-2-2.5H8l-2 2.5C4.7 19 2.5 18 2.7 16l.3-2c1-5 2-7 5-7Zm0 3v4m-2-2h4m5 0h.01m3-1h.01"/>' },
-    explorer: { name: 'Genre Explorer', label: 'The research desk', heading: 'Find a genre', icon: '<circle cx="12" cy="12" r="8"/><path d="m15.7 8.3-2.3 5.1-5.1 2.3 2.3-5.1 5.1-2.3Z"/>' },
+    explorer: { name: 'Genre Explorer', label: '01 / THE GENRE LIBRARY', heading: 'Find a genre', icon: '<circle cx="12" cy="12" r="8"/><path d="m15.7 8.3-2.3 5.1-5.1 2.3 2.3-5.1 5.1-2.3Z"/>' },
   };
   const catalog = window.GenreAtlas.map((genre, i) => ({
     ...genre,
@@ -30,8 +31,15 @@
   const coverIndex = (g) => featuredGame[g.slug] ?? 0;
   const viewFromURL = () => {
     const key = new URLSearchParams(location.search).get('view');
-    return allKeys.includes(key) ? key : 'pinboard';
+    return allKeys.includes(key) ? key : 'explorer';
   };
+  const genreFromURL = () => bySlug.get(new URLSearchParams(location.search).get('genre'))?.slug ?? 'arcade';
+  const comparisonTopics = [
+    ['loop', 'Core loop', 'What does the player do again and again?'],
+    ['controls', 'Controls', 'How does the player act on screen?'],
+    ['hook', 'Design hook', 'What makes each example interesting?'],
+    ['difficulty', 'Difficulty', 'What changes as the game gets harder?'],
+  ];
   const thumbnail = (id) => window.GenreAtlasThumbnails?.[id] || `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
   const videoURL = (id) => `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
   const image = (game, eager) => `<img src="${esc(thumbnail(game.video.id))}" width="320" height="180"${eager ? '' : ' loading="lazy"'} decoding="async" referrerpolicy="no-referrer" alt="">`;
@@ -50,13 +58,14 @@
   const nav = $('view-nav');
   let view = viewFromURL();
   let activeCategory = 'all';
-  let inspection = 'arcade';
+  let inspection = genreFromURL();
+  let comparisonTopic = 'loop';
   let noteGenre;
   let noteIndex;
   let opener;
 
   nav.innerHTML = allKeys.map((key, i) => `<a href="?view=${key}" data-view-link="${key}">${svg(modes[key].icon, 15)}<span><small>${number(i + 1)}</small> ${modes[key].name}</span></a>`).join('');
-  filterButtons.innerHTML = `<button type="button" data-category="all">All genres</button>${groups.map(({ name }, i) => `<button type="button" data-category="${i}"><span style="--dot: var(--tone-${i})" aria-hidden="true"></span>${esc(name)}</button>`).join('')}`;
+  filterButtons.innerHTML = `<button type="button" data-category="all">All genres <small class="category-count"></small></button>${groups.map(({ name }, i) => `<button type="button" data-category="${i}" data-tone="${i}"><span class="category-dot" aria-hidden="true"></span>${esc(name)} <small class="category-count"></small></button>`).join('')}`;
   const intro = (kicker, heading, description, action = 'Browse the genres') => `<div class="hero-copy"><p class="kicker hero-kicker"><span class="spark" aria-hidden="true">✳</span> ${kicker}</p><h1>${heading}</h1><p class="hero-summary">${description}</p><div class="hero-actions"><a class="action" href="#library">${action} ${down}</a><span class="hero-count">${genreCount} genres <b>·</b> ${gameCount} videos</span></div></div>`;
   function renderHero() {
     const arcade = bySlug.get('arcade');
@@ -84,9 +93,26 @@
         ${intro('Player one / Design lab', 'Pick a genre.<br> <em>Press start.</em>', 'Crack open a cartridge to find two gameplay examples and the design decisions behind them.', 'Start browsing')}
         <div class="arcade-machine"><div class="machine-label"><span>GENRE ATLAS <b>GAMEPLAY LAB</b></span><span>✳ ✳ ✳</span></div><button type="button" class="machine-screen" ${openAttrs(platformer, 0)}>${media(platformer, 0, { eager: true })}<span class="machine-caption"><span>01 / DEMO</span><strong>${esc(platformer.games[0].name)}</strong>${diagonal}</span></button><div class="machine-controls" aria-hidden="true"><span class="dpad">✚</span><i></i><span class="machine-buttons"><b></b><b></b></span></div></div>
       </section>`,
-      explorer: () => `<section class="hero explorer-hero" aria-label="Genre Atlas Explorer">
-        ${intro('Genre Explorer / Research desk', 'Look closer.<br> <em>Compare genres.</em>', 'Pick a genre from the index to preview its two games and see the player decision they share.', 'Open the index')}
-        <div class="explorer-map" aria-hidden="true"><svg viewBox="0 0 320 230" class="map-grid" fill="none"><path d="M16 115h288M160 8v214m-102-32L262 40M58 40l204 150"/><ellipse cx="160" cy="115" rx="117" ry="86"/><ellipse cx="160" cy="115" rx="87" ry="63"/><ellipse cx="160" cy="115" rx="54" ry="39"/><path class="map-shape" d="m160 34 95 48-27 77-68 31-92-39 30-70Z"/><g class="map-points"><circle cx="160" cy="34" r="4"/><circle cx="255" cy="82" r="4"/><circle cx="228" cy="159" r="4"/><circle cx="160" cy="190" r="4"/><circle cx="68" cy="151" r="4"/><circle cx="98" cy="81" r="4"/></g></svg><span class="map-center">✳</span><span class="map-key kicker">Six play patterns<br> One field guide</span></div>
+      explorer: () => `<section class="hero explorer-hero" aria-labelledby="explorer-title">
+        <div class="hero-copy">
+          <p class="kicker hero-kicker"><span class="eyebrow-line" aria-hidden="true"></span> A field guide to game design</p>
+          <h1 id="explorer-title">Explore game<br><em>genres.</em></h1>
+          <p class="hero-summary">Find a genre, then see how two real games put its ideas into play.</p>
+          <div class="hero-actions"><a class="action" href="#library">Browse genres ${down}</a><button class="surprise" type="button" data-surprise>${shuffle} Surprise me</button></div>
+        </div>
+        <div class="explorer-map" aria-hidden="true">
+          <div class="map-caption kicker"><span>Fig. 01</span><span>Play patterns</span></div>
+          <svg viewBox="0 0 384 280" class="map-grid" fill="none">
+            <path class="map-guides" d="M192 9v262M59 140h266M73 71l238 138M73 209 311 71"/>
+            <circle cx="192" cy="140" r="112"/><circle cx="192" cy="140" r="86"/><circle cx="192" cy="140" r="59"/>
+            <path class="map-shape" d="m192 43 86 48-12 91-74 65-87-57 16-91Z"/>
+            <circle class="map-core" cx="192" cy="140" r="25"/>
+            <path class="map-mark" d="M192 124v32m-16-16h32m-27-11 22 22m0-22-22 22"/>
+            ${[[192, 43, 210, 46], [278, 91, 296, 94], [266, 182, 285, 185], [192, 247, 211, 250], [105, 190, 73, 193], [121, 99, 89, 102]].map(([x, y, lx, ly], i) => `<g class="map-node" data-tone="${i}"><circle cx="${x}" cy="${y}" r="10"/><circle cx="${x}" cy="${y}" r="3.5"/><text x="${lx}" y="${ly}">${number(i + 1)}</text></g>`).join('')}
+          </svg>
+          <div class="map-key kicker">${number(groups.length)} genre families</div>
+        </div>
+        <dl class="explorer-stats"><div><dt>Genres</dt><dd>${genreCount}</dd></div><div><dt>Gameplay examples</dt><dd>${gameCount}</dd></div><div><dt>Play patterns</dt><dd>${groups.length}</dd></div></dl>
       </section>`,
     };
     $('hero').innerHTML = sections[view]();
@@ -103,15 +129,55 @@
     }
     return coverIndex(g);
   }
+  function renderComparison(g) {
+    const [, label, question] = comparisonTopics.find(([topic]) => topic === comparisonTopic);
+    $('comparison-question').textContent = question;
+    $('inspection').querySelectorAll('[data-topic]').forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.topic === comparisonTopic));
+    });
+    $('inspection').querySelectorAll('.example-text').forEach((element, i) => {
+      element.querySelector('dt').textContent = label;
+      element.querySelector('dd').textContent = g.games[i][comparisonTopic];
+    });
+  }
   function inspect(g) {
-    $('inspection').innerHTML = `<div class="inspection-top" ${genreAttrs(g)}><span class="kicker"><span class="inspection-dot"></span> ${esc(groups[g.group].name)}</span><span class="kicker">Genre ${number(g.number)}</span></div><h3>${esc(g.name)}</h3><p class="inspection-focus">${esc(g.focus)}</p><p class="inspection-summary">${esc(g.summary)}</p><div class="inspection-games">${g.games.map((_, i) => card(g, i)).join('')}</div>`;
+    $('inspection').innerHTML = `<div class="inspection-intro" ${genreAttrs(g)}><div class="inspection-top"><span class="kicker inspection-group"><span class="inspection-dot" aria-hidden="true"></span>${esc(groups[g.group].name)}</span><span class="kicker">Genre ${number(g.number)} / ${number(genreCount)}</span></div><h3 id="inspection-title" tabindex="-1">${esc(g.name)}</h3><p class="inspection-focus">${esc(g.focus)}</p><p class="inspection-summary">${esc(g.summary)}</p></div>
+      <div class="comparison"><div class="comparison-head"><div><h4>Compare the gameplay</h4><p id="comparison-question"></p></div><div class="comparison-topics" role="group" aria-label="Aspects to compare">${comparisonTopics.map(([topic, label]) => `<button type="button" data-topic="${topic}">${label}</button>`).join('')}</div></div>
+      <div class="inspection-games">${g.games.map((game, i) => `<article class="example-card" aria-labelledby="example-${i}"><button class="example-preview" type="button" ${openAttrs(g, i)} aria-label="Open field notes for ${esc(game.name)}">${media(g, i, { controls: false })}<span class="duration">${esc(game.video.time)}</span></button><div class="example-copy"><p class="kicker">Example ${number(i + 1)}</p><h5 id="example-${i}">${esc(game.name)}</h5><dl class="example-text"><dt class="sr-only"></dt><dd aria-live="polite"></dd></dl><button class="example-notes" type="button" ${openAttrs(g, i)} aria-label="Open field notes for ${esc(game.name)}">Field notes ${arrow}</button></div></article>`).join('')}</div></div>`;
+    renderComparison(g);
+  }
+  function keepIndexOptionVisible(option) {
+    const list = option.parentElement;
+    const top = option.offsetTop;
+    const bottom = top + option.offsetHeight;
+    if (top < list.scrollTop) list.scrollTop = top - 4;
+    else if (bottom > list.scrollTop + list.clientHeight) list.scrollTop = bottom - list.clientHeight + 4;
+  }
+  function revealInspection() {
+    const title = $('inspection-title');
+    title.focus({ preventScroll: true });
+    $('inspection').scrollIntoView({ block: 'start' });
+  }
+  function selectGenre(slug) {
+    inspection = slug;
+    const url = new URL(location.href);
+    if (url.searchParams.get('genre') !== slug) {
+      url.searchParams.set('genre', slug);
+      history.replaceState(history.state, '', url);
+    }
   }
   function renderCollection() {
     const words = tokens();
-    const matching = catalog.filter((g) => (activeCategory === 'all' || g.group === +activeCategory) && fits(`${genreText(g)} ${g.games.map(({ name }) => name).join(' ')}`.toLowerCase(), words));
+    const searchMatches = catalog.filter((g) => fits(`${genreText(g)} ${g.games.map(({ name }) => name).join(' ')}`.toLowerCase(), words));
+    const matching = searchMatches.filter((g) => activeCategory === 'all' || g.group === +activeCategory);
     const ordered = [...features.map((slug) => bySlug.get(slug)).filter((g) => matching.includes(g)), ...matching.filter((g) => !features.includes(g.slug))];
     $('matches').textContent = `${matching.length} ${matching.length === 1 ? 'genre' : 'genres'}`;
-    filterButtons.querySelectorAll('button').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.category === activeCategory)));
+    filterButtons.querySelectorAll('button').forEach((button) => {
+      const category = button.dataset.category;
+      button.setAttribute('aria-pressed', String(category === activeCategory));
+      const count = category === 'all' ? searchMatches.length : searchMatches.filter((g) => g.group === +category).length;
+      button.querySelector('.category-count').textContent = count;
+    });
     $('empty').hidden = !!matching.length;
     if (!matching.length) { collection.replaceChildren(); return; }
     if (view === 'pinboard' || view === 'arcade') {
@@ -139,11 +205,9 @@
         <span class="story-title"><strong>${esc(g.name)}</strong><span>${esc(g.focus)}</span></span><span class="story-summary">${esc(g.summary)}</span><span class="story-more">${g.games.length} gameplay examples ${arrow}</span></button></article>`).join('')}</div>`;
     } else {
       if (!matching.some((g) => g.slug === inspection)) inspection = matching[0].slug;
-      collection.innerHTML = `<div class="explorer-layout"><div class="index-panel"><header class="kicker">Genre index <span>${number(matching.length)}</span></header><div class="genre-list" role="group" aria-label="Choose a genre">${matching.map((g) => `<button type="button" class="index-option" data-inspect="${g.slug}" aria-pressed="${g.slug === inspection}"><span class="index-position">${number(g.number)}</span>${media(g, suggestedGame(g), { controls: false })}<span><strong>${esc(g.name)}</strong><small>${esc(g.focus)}</small></span>${arrow}</button>`).join('')}</div></div><section class="inspection" id="inspection" aria-label="Selected genre" aria-live="polite"></section></div>`;
+      collection.innerHTML = `<div class="explorer-layout"><div class="index-panel"><header class="kicker">Genre index <span>${number(matching.length)}</span></header><p id="index-help" class="sr-only">Use Up and Down to move, then Enter or Space to select.</p><div class="genre-list" role="group" aria-label="Choose a genre" aria-describedby="index-help">${matching.map((g) => `<button type="button" class="index-option" data-inspect="${g.slug}" ${genreAttrs(g)} tabindex="${g.slug === inspection ? 0 : -1}" aria-pressed="${g.slug === inspection}"><span class="index-position" aria-hidden="true">${number(g.number)}</span><span class="index-label"><strong>${esc(g.name)}</strong><small>${esc(g.focus)}</small></span>${arrow}</button>`).join('')}</div></div><section class="inspection" id="inspection" aria-labelledby="inspection-title"></section></div>`;
       inspect(bySlug.get(inspection));
-      const selected = collection.querySelector('[data-inspect][aria-pressed="true"]');
-      const list = selected.parentElement;
-      if (selected.offsetTop + selected.offsetHeight > list.clientHeight) list.scrollTop = selected.offsetTop;
+      keepIndexOptionVisible(collection.querySelector('[data-inspect][aria-pressed="true"]'));
     }
   }
 
@@ -182,11 +246,28 @@
     show(link.dataset.viewLink);
     window.scrollTo(0, 0);
   });
-  window.addEventListener('popstate', () => { if (viewFromURL() !== view) show(viewFromURL()); });
+  window.addEventListener('popstate', () => {
+    const next = viewFromURL();
+    if (next === 'explorer') inspection = genreFromURL();
+    if (next !== view) show(next);
+    else if (view === 'explorer') renderCollection();
+  });
   window.addEventListener('resize', () => {
     collection.querySelectorAll('.reel-track').forEach((track) => track.dispatchEvent(new Event('scroll')));
   });
   query.addEventListener('input', renderCollection);
+  collection.addEventListener('keydown', (event) => {
+    const option = event.target.closest('[data-inspect]');
+    if (!option || !['ArrowUp', 'ArrowDown', 'Home', 'End'].includes(event.key)) return;
+    event.preventDefault();
+    const list = option.parentElement;
+    const next = { ArrowUp: option.previousElementSibling, ArrowDown: option.nextElementSibling, Home: list.firstElementChild, End: list.lastElementChild }[event.key];
+    if (!next || next === option) return;
+    option.tabIndex = -1;
+    next.tabIndex = 0;
+    next.focus({ preventScroll: true });
+    keepIndexOptionVisible(next);
+  });
   filterButtons.addEventListener('click', (event) => {
     const button = event.target.closest('[data-category]');
     if (!button || button.dataset.category === activeCategory) return;
@@ -204,7 +285,7 @@
     if (event.target.matches?.('.media img')) event.target.hidden = true;
   }, true);
   document.addEventListener('click', (event) => {
-    const button = event.target.closest('[data-open], [data-inspect], [data-scroll]');
+    const button = event.target.closest('[data-open], [data-inspect], [data-scroll], [data-topic], [data-surprise]');
     if (!button) return;
     if (button.hasAttribute('data-open')) {
       opener = button;
@@ -213,9 +294,23 @@
       renderNote();
       dialog.showModal();
     } else if (button.hasAttribute('data-inspect')) {
-      inspection = button.dataset.inspect;
-      collection.querySelectorAll('[data-inspect]').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+      selectGenre(button.dataset.inspect);
+      collection.querySelectorAll('[data-inspect]').forEach((item) => {
+        item.setAttribute('aria-pressed', String(item === button));
+        item.tabIndex = item === button ? 0 : -1;
+      });
       inspect(bySlug.get(inspection));
+      if (matchMedia('(max-width: 690px)').matches) revealInspection();
+    } else if (button.hasAttribute('data-topic')) {
+      comparisonTopic = button.dataset.topic;
+      renderComparison(bySlug.get(inspection));
+    } else if (button.hasAttribute('data-surprise')) {
+      const choices = catalog.filter((g) => g.slug !== inspection);
+      selectGenre(choices[Math.floor(Math.random() * choices.length)].slug);
+      activeCategory = 'all';
+      query.value = '';
+      renderCollection();
+      revealInspection();
     } else {
       const track = button.closest('.reel').querySelector('.reel-track');
       track.scrollBy({ left: +button.dataset.scroll * track.clientWidth * .9, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
